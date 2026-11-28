@@ -192,5 +192,15 @@
  "I tapped a run type but it won't start": "running#start-run",
  "go back to a previous question in setup": "start#first-run",
  "where are my routines": "routines#create",
- "make a weekly plan": "coach#hybrid"
+ "make a weekly plan": "coach#hybrid",
+ "training for a faster 10k": "running#goal-pace",
+ "goal pace block": "running#goal-pace",
+ "starting test 2 km x 3": "running#goal-pace",
+ "plan my race strategy": "running#race-strategy",
+ "how much to eat during a marathon": "running#race-strategy",
+ "half marathon pacing plan": "running#race-strategy",
+ "watch buzzes during race": "running#race-day",
+ "lap at km markers": "running#race-day",
+ "log weights separately for each machine": "record#gear",
+ "machine brands feel different": "record#gear"
 }

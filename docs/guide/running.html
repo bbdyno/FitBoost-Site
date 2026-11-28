@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ol><li><a href="#mode">달리기는 어디에 있나요</a></li><li><a href="#start-run">달리기 시작</a></li><li><a href="#during">달리는 중 화면과 음성 안내</a></li><li><a href="#result">결과와 지표 근거</a></li><li><a href="#import">다른 앱 달리기 가져오기</a></li><li><a href="#zones">기준 기록과 페이스 구간</a></li><li><a href="#coach">러닝 코치</a></li><li><a href="#strength">근력과 맞물린 처방</a></li><li><a href="#courses">내 코스 만들기와 가져오기</a></li><li><a href="#share-course">코스 보내고 받기</a></li><li><a href="#privacy-zones">위치 가리기</a></li><li><a href="#watch">시계로 달리기</a></li><li><a href="#plans">러닝의 무료와 유료</a></li></ol></nav>
+<nav class="g-toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ol><li><a href="#mode">달리기는 어디에 있나요</a></li><li><a href="#start-run">달리기 시작</a></li><li><a href="#during">달리는 중 화면과 음성 안내</a></li><li><a href="#result">결과와 지표 근거</a></li><li><a href="#import">다른 앱 달리기 가져오기</a></li><li><a href="#zones">기준 기록과 페이스 구간</a></li><li><a href="#goal-pace">10km 목표 페이스 블록</a></li><li><a href="#race-strategy">대회 전략</a></li><li><a href="#race-day">대회 날 모드</a></li><li><a href="#coach">러닝 코치</a></li><li><a href="#strength">근력과 맞물린 처방</a></li><li><a href="#courses">내 코스 만들기와 가져오기</a></li><li><a href="#share-course">코스 보내고 받기</a></li><li><a href="#privacy-zones">위치 가리기</a></li><li><a href="#watch">시계로 달리기</a></li><li><a href="#plans">러닝의 무료와 유료</a></li></ol></nav>
 <section class="g-sec" id="mode">
 <h2>달리기는 어디에 있나요</h2>
 <p class="lead">러닝 모드는 없고, 달리기는 근력과 같은 화면에 늘 있습니다. <span class="ui"><b>오늘</b></span> 바로가기의 <span class="ui"><b>달리기</b></span>로 시작하고, <span class="ui"><b>오늘</b> → <b>이번 주</b></span> 화면의 <span class="ui"><b>달리기</b></span> 묶음, <span class="ui"><b>기록</b> → <b>분석</b></span>의 <span class="ui"><b>달리기</b></span> 구획, <span class="ui"><b>계획</b> → <b>러닝 코치</b></span>에서 봅니다.</p>
@@ -129,6 +129,40 @@
 <p>페이스는 다니엘스·길버트의 산소 비용 식(VDOT)으로 계산하고, <span class="ui"><b>이 페이스는 어떻게 나왔나</b></span>에서 식과 출처를 봅니다. 기록이 없으면 <span class="ui"><b>기록 재기</b></span>로 재거나, 달리기 결과의 <span class="ui"><b>기준으로 쓰기</b></span>을 누릅니다. 넣은 지 8주가 지나면 다시 재 보라고 알려 줍니다.</p>
 </section>
 
+<section class="g-sec" id="goal-pace">
+<h2>10km 목표 페이스 블록</h2>
+<p class="lead"><span class="ui"><b>나</b> → <b>10km 목표 페이스</b></span>에서 시작점 시험으로 지금 페이스를 찾고, 그 페이스로 세 훈련을 차례로 통제하며 끝내면 10km를 그 페이스로 달릴 준비가 됩니다.</p>
+<ol class="steps">
+<li><span class="ui"><b>나</b> → <b>10km 목표 페이스</b></span>을 엽니다. 달리기 시작 화면 목록의 <span class="ui"><b>10km 목표 페이스</b></span> 줄로도 갑니다.</li>
+<li><span class="ui"><b>시작점 시험 하기</b></span>를 누르면 2km를 세 번, 사이에 60초씩 쉬며 뜁니다. 끝까지 같은 페이스로, 한 번 더 할 수 있을 만큼(자각 강도 8) 뜁니다. 셋 다 지킨 페이스가 블록 페이스가 됩니다. 기준 기록이 있으면 그것으로 시작해도 됩니다.</li>
+<li><span class="ui"><b>다음 할 일</b></span>의 <span class="ui"><b>달리기 시작</b></span>로 1km × 8 → 1.6km × 5 → 2km × 4를 차례로 합니다. 반복마다 목표 ±5초 안으로 뛰고, 쉬는 60초는 걷거나 천천히 뛰어도 됩니다.</li>
+<li>끝나면 달리기 결과에서 <q class="say">쉬는 동안 숨과 심박이 가라앉았나요?</q>에 답하고 자각 강도를 적습니다.</li>
+</ol>
+<p>반복을 다 하고, 반복마다 목표 ±5초 안이고, 쉬는 동안 숨과 심박이 가라앉았고, 자각 강도가 9를 넘지 않았으면 통제하며 끝낸 것이고 다음 훈련으로 넘어갑니다. 지금 할 훈련을 두 번 이어 놓치면 앞 훈련으로 돌아가고, 첫 훈련을 두 번 놓치면 시작점을 다시 재 보라고 알립니다. 셋을 다 하면 <span class="ui"><b>준비됐어요</b></span>가 뜨고, 같은 페이스로 10km 대회 날 모드를 열거나 다음 단계로 당깁니다. 다음 단계는 기록 지수 한 단계(다니엘스, 1km당 5~8초 안팎)와 영상 방법의 15초 가운데 고릅니다. 영국 울트라·마라톤 국가대표 리 그랜섬의 방법을 바탕으로 다른 코치와 연구로 보강했고, <span class="ui"><b>방법과 근거</b></span>에서 출처를 봅니다. 시작점 시험은 무료이고, 세 훈련 안내와 판정은 PRO입니다.</p>
+</section>
+
+<section class="g-sec" id="race-strategy">
+<h2>대회 전략</h2>
+<p class="lead"><span class="ui"><b>나</b> → <b>대회 전략</b></span>에서 거리와 목표를 고르면 구간표·첫 구간·보급·줄이기를 짜고, 같은 목표로 대회 날 모드를 엽니다.</p>
+<ol class="steps">
+<li><span class="ui"><b>나</b> → <b>대회 전략</b></span>을 엽니다. 달리기 시작 화면 목록이나 <span class="ui"><b>대회</b></span> 목표 시트의 <span class="ui"><b>이 목표로 대회 전략 보기</b></span>로도 갑니다.</li>
+<li>5km·10km·<span class="ui"><b>하프</b></span>·<span class="ui"><b>풀코스</b></span> 가운데 고릅니다. 목표는 기준 기록(풀은 최근 기록의 임계 속도)으로 정해지고, <span class="ui"><b>목표 바꾸기</b></span>로 바꿉니다.</li>
+<li><span class="ui"><b>구간표</b></span>·<span class="ui"><b>첫 구간과 무리</b></span>·<span class="ui"><b>줄이기</b></span>·<span class="ui"><b>몸풀기</b></span>·<span class="ui"><b>보급</b></span>을 봅니다.</li>
+<li><span class="ui"><b>준비 훈련 시작</b></span>로 거리별 준비 훈련을, <span class="ui"><b>이 목표로 대회 날 모드 달리기</b></span>으로 대회 날 모드를 엽니다.</li>
+</ol>
+<p>페이스는 고르게 나누는 것이 기본입니다. 5·10km는 첫 1km를 목표보다 6% 넘게 빠르지 않게, 풀은 2~16km 평균을 임계 속도의 94% 아래로 둡니다. 보급은 목표 시간으로 정합니다. 45분 미만은 필요 없고, 75분까지는 조금 마시거나 입을 헹구고, 2.5시간까지는 시간당 탄수화물 30~60g, 그 넘게는 90g까지입니다. 물은 갈증대로 마시고 너무 많이 마시지 않습니다. 줄이기는 5·10km 7~10일, 하프 10~14일, 풀 14~21일입니다. 값마다 근거는 <span class="ui"><b>대회 전략 근거</b></span>에 있습니다. 예상 기록과 더위·보급 안내는 무료이고, 나머지는 PRO입니다.</p>
+</section>
+
+<section class="g-sec" id="race-day">
+<h2>대회 날 모드</h2>
+<p class="lead"><span class="ui"><b>대회</b></span>는 목표 기록을 고르게 나눈 계획보다 몇 초 앞섰는지·뒤졌는지를 진동으로 알립니다.</p>
+<ol class="steps">
+<li>달리기 시작 화면에서 <span class="ui"><b>대회</b></span>를 고르고 거리와 목표 기록을 정한 뒤 <span class="ui"><b>선택</b></span>을 누릅니다. <span class="ui"><b>대회 전략</b></span>에서 <span class="ui"><b>이 목표로 대회 날 모드 달리기</b></span>을 눌러도 됩니다.</li>
+<li>달리는 중 킬로미터 표지판을 지날 때 구간(시계 랩)을 누르면 거리를 공식 거리에 맞춥니다.</li>
+</ol>
+<p>느리면 짧게 세 번, 빠르면 길게 한 번 울리고, 많이 벗어나면 같은 모양을 두 번 울립니다. 계획대로 돌아오면 짧게 한 번, 킬로미터 결산은 중간 한 번입니다. 첫 1km와 따라잡는 중에는 울리지 않습니다. 풀코스는 2km를 지난 뒤 16km까지의 평균이 임계 속도의 94%를 넘으면 따로 알립니다. 휴대폰·Apple Watch·갤럭시 워치·가민이 같은 규칙입니다. 대회 날 모드는 PRO입니다.</p>
+</section>
+
 <section class="g-sec" id="coach">
 <h2>러닝 코치</h2>
 <p class="lead"><span class="ui"><b>계획</b></span>의 <span class="ui"><b>러닝 코치</b></span> 알약을 누르면 러닝 코치가 열립니다. 맨 위에서 오늘 달릴 것과 그렇게 정한 까닭을 보고 바로 <span class="ui"><b>달리기 시작</b></span>을 누릅니다. 무료입니다.</p>
@@ -202,15 +236,15 @@
 <li>달리기 시작 화면의 <span class="ui"><b>재는 기기</b></span>에서 <span class="ui"><b>시계</b></span>를 고르고 <span class="ui"><b>달리기 시작</b></span>를 누릅니다.</li>
 <li>휴대폰에 <q class="say">시계에서 시작해 주세요</q>가 뜨면 시계의 FitBoost에서 시작합니다.</li>
 </ol>
-<p>시계는 페이스 범위·단계·코스 선을 보여 주고, 범위를 벗어나면 진동으로 알립니다. Apple Watch는 다음 단계 5초 전에도 진동합니다. 끝나면 기록이 휴대폰으로 옵니다. 가민 시계의 위성 설정은 <span class="ui"><b>나</b> → <b>달리기 설정</b> → <b>위성 설정 (가민)</b></span>에서 고르고, <span class="ui"><b>최대 정확도</b></span>는 배터리를 더 씁니다. 시계 대기 화면은 휴대폰의 오늘 계획을 따라 달리기 날이면 달리기를 앞세우고, 계획이 없으면 주 종목을 따릅니다.</p>
+<p>시계는 페이스 범위·단계·코스 선을 보여 주고, 범위를 벗어나면 진동으로 알립니다. Apple Watch는 다음 단계 5초 전에도 진동합니다. 끝나면 기록이 휴대폰으로 옵니다. 가민 시계의 위성 설정은 <span class="ui"><b>나</b> → <b>달리기 설정</b> → <b>위성 설정 (가민)</b></span>에서 고르고, <span class="ui"><b>최대 정확도</b></span>는 배터리를 더 씁니다. 시계 대기 화면은 휴대폰의 오늘 계획을 따라 달리기 날이면 달리기를 앞세우고, 계획이 없으면 주 종목을 따릅니다. 대회 날 모드에서는 계획보다 앞서거나 뒤지면 진동합니다(<a href="#race-day">대회 날 모드</a>).</p>
 </section>
 
 <section class="g-sec" id="plans">
 <h2>러닝의 무료와 유료</h2>
 <p class="lead">재기는 모두 무료입니다. PRO는 기록을 해석하는 분석과 구성 훈련을, PRO+는 근력 회복과 맞물린 주간 달리기 계획을 더합니다.</p>
 <ul>
-<li>무료: 휴대폰·시계 세 종류로 재기, 실시간 페이스·심박, 자동 구간과 구간 기록, 기준 기록·페이스 구간·예상 기록, 내 코스(같은 길 알아보기·그리기·파일·받기), 링크·정보무늬·파일로 보내기, GPX 내보내기, 다른 앱 GPX·TCX 달리기 가져오기, 가리는 곳, 건강 앱 쓰기, 한 번 거리 상한, 지표 근거, 러닝 코치(오늘 처방과 까닭·다리 회복·페이스 구간·이번 주 거리).</li>
-<li>PRO: 경사 보정 페이스·심박 흐름·심박 부하·운동 부하·임계 속도, 근력과 합친 체력·피로, 구성 훈련(역치·인터벌·언덕 단계 안내), 대회 날 모드(목표 페이서·결승 예상), 코스 안 내 구간 기록.</li>
+<li>무료: 휴대폰·시계 세 종류로 재기, 실시간 페이스·심박, 자동 구간과 구간 기록, 기준 기록·페이스 구간·예상 기록, 내 코스(같은 길 알아보기·그리기·파일·받기), 링크·정보무늬·파일로 보내기, GPX 내보내기, 다른 앱 GPX·TCX 달리기 가져오기, 가리는 곳, 건강 앱 쓰기, 한 번 거리 상한, 지표 근거, 러닝 코치(오늘 처방과 까닭·다리 회복·페이스 구간·이번 주 거리), 10km 목표 페이스 블록의 시작점 시험, 대회 전략의 예상 기록과 더위·보급 안내.</li>
+<li>PRO: 경사 보정 페이스·심박 흐름·심박 부하·운동 부하·임계 속도, 근력과 합친 체력·피로, 구성 훈련(역치·인터벌·언덕 단계 안내), 대회 날 모드(계획 대비 진동·표지판 구간·결승 예상), 10km 목표 페이스 블록, 대회 전략(구간표·첫 구간·줄이기·몸풀기·준비 훈련), 코스 안 내 구간 기록.</li>
 <li>PRO+: 달리기 중심으로도 짜는 주간 계획(하체 운동 다음 날 쉽게 바꾸기 포함), 러닝 코치의 컨디션 체크.</li>
 </ul>
 <p>잠긴 칸에는 자물쇠가 붙고, 누르면 FitBoost PRO 화면이 열립니다. 구독이 끝나도 이미 잰 기록의 분석 값은 지워지지 않고 가려질 뿐입니다. 달리는 중 화면에는 광고를 넣지 않습니다.</p>

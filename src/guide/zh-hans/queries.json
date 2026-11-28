@@ -191,5 +191,15 @@
  "点了跑步类型没开始": "running#start-run",
  "初次引导回到上一个问题": "start#first-run",
  "我的例行在哪": "routines#create",
- "制定每周计划": "coach#hybrid"
+ "制定每周计划": "coach#hybrid",
+ "提高10公里成绩的训练": "running#goal-pace",
+ "目标配速区块": "running#goal-pace",
+ "起点测试": "running#goal-pace",
+ "制定比赛策略": "running#race-strategy",
+ "马拉松补给多少": "running#race-strategy",
+ "半马配速计划": "running#race-strategy",
+ "比赛中手表振动": "running#race-day",
+ "在公里牌处按分段": "running#race-day",
+ "按器械分别记录重量": "record#gear",
+ "不同品牌器械手感不同": "record#gear"
 }

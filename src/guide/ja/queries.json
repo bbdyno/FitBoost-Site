@@ -191,5 +191,15 @@
  "ランの種類を押しても始まらない": "running#start-run",
  "初回の案内で前の質問に戻る": "start#first-run",
  "マイルーティンはどこ": "routines#create",
- "週間プランを作る": "coach#hybrid"
+ "週間プランを作る": "coach#hybrid",
+ "10kmを速くする練習": "running#goal-pace",
+ "目標ペースブロック": "running#goal-pace",
+ "スタート計測": "running#goal-pace",
+ "レース戦略を立てる": "running#race-strategy",
+ "マラソンの補給量": "running#race-strategy",
+ "ハーフマラソンのペース計画": "running#race-strategy",
+ "大会中にウォッチが振動する": "running#race-day",
+ "キロ表示でラップを押す": "running#race-day",
+ "器具ごとに重量を分けて記録": "record#gear",
+ "マシンのメーカーで重さが違う": "record#gear"
 }

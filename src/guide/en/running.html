@@ -75,6 +75,40 @@
 <p>Paces come from the Daniels and Gilbert oxygen cost formula (VDOT), and {{> runZonesHow}} shows the formula and sources. Without a result, run a {{> runKindTest}} or tap {{> runUseBaseline}} on a run result. After 8 weeks, the app suggests measuring again.</p>
 </section>
 
+<section id="goal-pace" data-ask="I want a faster 10K|What is the goal-pace block|How do I do the starting test|1 km x 8 interval workout|When do I move to the next step|My heart rate doesn't drop during rest" data-keys="goal pace block 10k 40 minutes 45 minutes starting test 2 km 1 km x8 1.6 km x5 2 km x4 60 seconds rest control effort rpe settle next step 15 seconds performance index grantham">
+<h2>10K goal-pace block</h2>
+<p class="lead">In {{> tabMe > goalPaceTitle}}, a starting test finds your current pace; finish three workouts at that pace under control and you're ready to run 10K at it.</p>
+<ol class="steps">
+<li>Open {{> tabMe > goalPaceTitle}}. You can also use the {{> goalPaceTitle}} row in the run start list.</li>
+<li>Tap {{> goalPaceStartTest}} and run 2 km three times with 60 seconds of rest. Hold the same pace to the end, with one more rep left in you (effort 8). The pace you hold on all three becomes your block pace. If you have a reference time, you can start from that instead.</li>
+<li>Use {{> goalPaceStart}} under {{> goalPaceNext}} to do 1 km × 8 → 1.6 km × 5 → 2 km × 4 in order. Keep every rep within ±5 s of target; walk or jog the 60-second rests.</li>
+<li>Afterwards, answer {{" goalPaceSettledQuestion}} on the run result and log your effort.</li>
+</ol>
+<p>If you finished every rep, kept each within ±5 s, settled during rests and rated the effort 9 or less, you finished under control and move to the next workout. Missing the current workout twice in a row takes you back one; missing the first workout twice suggests retesting. After all three, {{> goalPaceReadyTitle}} appears: open 10K race-day mode at that pace or step up. Pick one performance-index step (Daniels, about 5–8 s/km) or the video method's 15 s. It's based on British ultra and marathon international Lee Grantham's method, refined with other coaches and research; see sources in {{> goalPaceEvidenceOpen}}. The starting test is free; the guided workouts and checks are part of PRO.</p>
+</section>
+
+<section id="race-strategy" data-ask="Can it plan my race strategy|Half marathon pacing plan|Marathon split times|How much should I eat during a marathon|How many days to taper|How fast can my first km be" data-keys="race strategy 5k 10k half full marathon splits predicted time first km early pace critical speed pack heat wet bulb fueling gel carbohydrate water sodium caffeine carb loading taper warm-up prep workout">
+<h2>Race strategy</h2>
+<p class="lead">In {{> tabMe > rsTitle}}, pick a distance and goal to get splits, early pacing, fueling and a taper, then open race-day mode with the same goal.</p>
+<ol class="steps">
+<li>Open {{> tabMe > rsTitle}}. You can also use the run start list or {{> rsOpenFromRace}} in the {{> runTitleRace}} goal sheet.</li>
+<li>Pick 5K, 10K, {{> runHalf}} or {{> runFull}}. The goal comes from your reference time (for the full, the critical speed of recent runs); change it with {{> rsGoalEdit}}.</li>
+<li>Check {{> rsSplitsTitle}}, {{> rsPacingTitle}}, {{> rsTaperTitle}}, {{> rsWarmupTitle}} and {{> rsFuelTitle}}.</li>
+<li>Use {{> rsPrepStart}} for a distance-specific prep workout and {{> rsRaceRun}} for race-day mode.</li>
+</ol>
+<p>Even pacing is the default. In the 5K and 10K, keep the first km no more than 6% faster than goal; in the full, keep the 2–16 km average under 94% of critical speed. Fueling follows your goal time: nothing under 45 minutes, a little drink or a mouth rinse up to 75 minutes, 30–60 g of carbohydrate per hour up to 2.5 hours, and up to 90 g beyond that. Drink to thirst and don't overdrink. Taper 7–10 days for 5K and 10K, 10–14 days for the half and 14–21 days for the full. Sources are in {{> rsEvidenceOpen}}. The prediction and heat and fueling guidance are free; the rest is part of PRO.</p>
+</section>
+
+<section id="race-day" data-ask="What does race-day mode do|My watch buzzes during a race|Does it tell me if I'm behind plan|Lap at km markers|My watch distance is longer than the official distance|It says my marathon start is too fast" data-keys="race day mode race pacer goal time ahead behind buzz vibration plan cumulative marker km lap official distance watch distance early pace critical speed finish prediction">
+<h2>Race-day mode</h2>
+<p class="lead">{{> runTitleRace}} buzzes to tell you how many seconds you are ahead of or behind an evenly split plan for your goal time.</p>
+<ol class="steps">
+<li>On the run start screen, pick {{> runTitleRace}}, set the distance and goal time and tap {{> select}}. You can also tap {{> rsRaceRun}} in {{> rsTitle}}.</li>
+<li>While running, lap (watch lap) as you pass each km marker to match the official distance.</li>
+</ol>
+<p>Behind: three short buzzes; ahead: one long buzz; well off plan: the same pattern twice. Back on plan: one short buzz; each km summary: one medium buzz. It stays quiet for the first km and while you're catching up. In the full, it also alerts when the average from 2 km to 16 km is above 94% of critical speed. Phone, Apple Watch, Galaxy Watch and Garmin follow the same rules. Race-day mode is part of PRO.</p>
+</section>
+
 <section id="coach" data-ask="Where is the running coach|Where do I see today's run prescription|Today's run prescription|Why is this run suggested|What is leg recovery|Where did running on the Coach tab go" data-keys="running coach coach tab plan tab plan pill running section section today prescription suggested suggestion reason why leg recovery legs 70% quality this week readiness strength coaching block volume">
 <h2>Running coach</h2>
 <p class="lead">Tap the {{> planCoachRunning}} pill on {{> tabPlan}} to open the running coach. The top shows what to run today and why, and you can tap {{> runStart}} right there. It's free.</p>
@@ -148,15 +182,15 @@
 <li>On the start screen, under {{> runDeviceTitle}}, pick {{> runDeviceWatch}} and tap {{> runStart}}.</li>
 <li>When your phone shows {{" runSourceWatchWaiting}}, start in FitBoost on the watch.</li>
 </ol>
-<p>The watch shows pace ranges, steps, and the course line, and vibrates when you leave the range. Apple Watch also vibrates 5 seconds before the next step. When you finish, the run comes to your phone. Choose satellite settings for Garmin watches in {{> tabMe > runSettingsTitle > runSettingsSatellite}}; {{> runSettingsSatelliteMax}} uses more battery. The watch home screen follows today's plan on your phone and puts running first on run days; with no plan, it follows your main focus.</p>
+<p>The watch shows pace ranges, steps, and the course line, and vibrates when you leave the range. Apple Watch also vibrates 5 seconds before the next step. When you finish, the run comes to your phone. Choose satellite settings for Garmin watches in {{> tabMe > runSettingsTitle > runSettingsSatellite}}; {{> runSettingsSatelliteMax}} uses more battery. The watch home screen follows today's plan on your phone and puts running first on run days; with no plan, it follows your main focus. In race-day mode, it buzzes when you are ahead of or behind plan (<a href="#race-day">race-day mode</a>).</p>
 </section>
 
 <section id="plans" data-ask="Are running features free|What's paid in running|Is run analysis PRO|Which subscription has the weekly running plan" data-keys="free paid pro pro+ subscription running run analysis structured race day plan locked lock">
 <h2>Free and paid in running</h2>
 <p class="lead">Measuring is all free. PRO adds analysis that interprets your runs and structured workouts, and PRO+ adds a weekly running plan that works around strength recovery.</p>
 <ul>
-<li>Free: measuring with your phone or three kinds of watch, live pace and heart rate, auto laps and splits, reference result, pace zones, and predicted times, my courses (same-route detection, drawing, files, receiving), sending by link, QR code, or file, GPX export, importing GPX or TCX runs from other apps, privacy zones, writing to health apps, the single-run limit, metric evidence, and the running coach (today's prescription and reasons, leg recovery, pace zones, this week's distance).</li>
-<li>PRO: grade-adjusted pace, heart-rate drift, heart-rate load, session load, critical speed, fitness and fatigue combined with strength, structured workouts (step-by-step threshold, interval, and hill sessions), race-day mode (goal pacer and finish prediction), and my segment records on courses.</li>
+<li>Free: measuring with your phone or three kinds of watch, live pace and heart rate, auto laps and splits, reference result, pace zones, and predicted times, my courses (same-route detection, drawing, files, receiving), sending by link, QR code, or file, GPX export, importing GPX or TCX runs from other apps, privacy zones, writing to health apps, the single-run limit, metric evidence, and the running coach (today's prescription and reasons, leg recovery, pace zones, this week's distance), the 10K goal-pace starting test, and race strategy predictions with heat and fueling guidance.</li>
+<li>PRO: grade-adjusted pace, heart-rate drift, heart-rate load, session load, critical speed, fitness and fatigue combined with strength, structured workouts (step-by-step threshold, interval, and hill sessions), race-day mode (plan buzzes, km marker laps and finish prediction), the 10K goal-pace block, race strategy (splits, early pace, taper, warm-up and prep workouts), and my segment records on courses.</li>
 <li>PRO+: weekly plans, including running-focused ones (with easing off the day after a leg workout), and the readiness check in the running coach.</li>
 </ul>
 <p>Locked tiles show a lock, and tapping one opens the FitBoost PRO screen. If your subscription ends, analysis values for runs you've already recorded aren't deleted, only hidden. There are no ads on the running screen.</p>

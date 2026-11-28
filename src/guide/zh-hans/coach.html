@@ -108,7 +108,7 @@
 <li>填写 {{> raceResultTotalLabel}}，再按所选比赛的分段顺序，把知道的 {{> raceResultSplitsTitle}} 填上。不知道的可以留空。</li>
 <li>点 {{> raceResultSave}}。</li>
 </ol>
-<p>分析依次是一行结论、完赛时间、分段条、损失时间最多的分段、{{> raceAnalysisSegmentsTitle}} 和下一个目标。有完赛者分布数据的比赛，会显示与同组别完赛者相比的百分位，并可用 {{> raceCoachSetGoal}} 把下一个目标设为比赛目标。没有分布数据的比赛，不会编造百分位和下一个目标，而是与同一比赛中你过去的成绩对比。没有分段成绩时，只按完赛时间来看。成绩网站收录的比赛，可在 {{> raceResultModeLink}} 中粘贴自己的成绩链接，只读取这一条。录入的成绩和过去的练习会累积在 {{> tabRace}} 的 {{> racePastTitle}} 中，点一下即可再次打开。</p>
+<p>分析依次是一行结论、完赛时间、分段条、损失时间最多的分段、{{> raceAnalysisSegmentsTitle}} 和下一个目标。有完赛者分布数据的比赛，会显示与同组别完赛者相比的百分位，并可用 {{> raceCoachSetGoal}} 把下一个目标设为比赛目标。没有分布数据的比赛，不会编造百分位和下一个目标，而是与同一比赛中你过去的成绩对比。没有分段成绩时，只按完赛时间来看。成绩网站收录的比赛，可在 {{> raceResultModeLink}} 中粘贴自己的成绩链接，只读取这一条。录入的成绩和过去的练习会累积在 {{> tabRace}} 的 {{> racePastTitle}} 中，点一下即可再次打开。 要修改或删除结果，在{{> raceAnalysisTitle}}的⋯中点按{{> raceResultMenuEdit}}或{{> raceResultMenuDelete}}。由混合竞速记录生成的结果，用重命名、{{> hybridRacingEdit}}和{{> deleteWorkoutRecord}}来修改；在比赛练习摘要的⋯中也可以命名或删除记录。</p>
 </section>
 
 <section id="race-team" data-ask="双人比赛练习|接力组别备赛|和搭档分配项目|混合双人用什么重量|接力谁跑哪一段" data-keys="双人 doubles 搭档 接力 relay 4人 团队 混合 分工 分配 交替 轮换 策略 队员 测试 一起跑 跑者 分段 负责">

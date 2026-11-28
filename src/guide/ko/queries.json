@@ -199,5 +199,15 @@
  "달리기 종류를 눌렀는데 시작이 안 돼요": "running#start-run",
  "처음 안내에서 앞 질문으로 돌아가기": "start#first-run",
  "내 루틴 어디 있어요": "routines#create",
- "주간 계획 만들기": "coach#hybrid"
+ "주간 계획 만들기": "coach#hybrid",
+ "10km 기록 올리는 훈련": "running#goal-pace",
+ "목표 페이스 블록": "running#goal-pace",
+ "시작점 시험": "running#goal-pace",
+ "대회 전략 짜기": "running#race-strategy",
+ "마라톤 보급 얼마나": "running#race-strategy",
+ "하프 마라톤 페이스 계획": "running#race-strategy",
+ "대회에서 시계가 진동해요": "running#race-day",
+ "킬로미터 표지판에서 구간 누르기": "running#race-day",
+ "기구별로 무게 따로 기록": "record#gear",
+ "머신 회사마다 무게감이 달라요": "record#gear"
 }

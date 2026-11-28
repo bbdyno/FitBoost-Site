@@ -220,7 +220,7 @@
     },
     "run": {
       "title": "Strength and running in one app",
-      "body": "Strength and running live in one app. The Today tab leads with the one thing to do today, and the shortcuts right below start strength, a run, a circuit or race practice; your main focus only sets the order, and nothing is hidden. In the Race tab, pick one of 11 hybrid race formats or build your own, and practice timing each segment. Track runs on your phone, Apple Watch, Galaxy Watch or Garmin, and one reference result sets your pace zones and predicted times. A single run is kept within 110% of your longest in the last 30 days, and the weekly plan (PRO+) spreads strength, circuits and runs across the week and turns a quality run the day after legs into an easy run.",
+      "body": "Strength and running live in one app. The Today tab leads with the one thing to do today, and the shortcuts right below start strength, a run, a circuit or race practice; your main focus only sets the order, and nothing is hidden. In the Race tab, pick one of 11 hybrid race formats or build your own, and practice timing each segment. Track runs on your phone, Apple Watch, Galaxy Watch or Garmin, and one reference result sets your pace zones and predicted times. A single run is kept within 110% of your longest in the last 30 days, and the weekly plan (PRO+) spreads strength, circuits and runs across the week and turns a quality run the day after legs into an easy run. Race strategy plans splits, fueling and taper from 5K to the marathon, and the 10K goal-pace block builds your pace from a starting test through three workouts.",
       "c1": "Mostly strength",
       "c2": "Strength and running",
       "c3": "Mostly running",
@@ -316,7 +316,7 @@
         "Personal 1–15 rep load curve",
         "Weekly coaching report",
         "Unlimited routines and exercises",
-        "Run analysis, structured runs, race-day mode",
+        "Run analysis, structured runs, race-day mode, race strategy, 10K goal pace",
         "Assessment results applied to your plan, video replay",
         "Cardio fitness sessions and 6–8 week blocks",
         "Pro editing, 22 fonts, my templates"

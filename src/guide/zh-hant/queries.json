@@ -191,5 +191,15 @@
  "點了跑步類型沒開始": "running#start-run",
  "初次引導回到上一個問題": "start#first-run",
  "我的例行在哪": "routines#create",
- "制定每週計畫": "coach#hybrid"
+ "制定每週計畫": "coach#hybrid",
+ "提高10公里成績的訓練": "running#goal-pace",
+ "目標配速區塊": "running#goal-pace",
+ "起點測試": "running#goal-pace",
+ "制定比賽策略": "running#race-strategy",
+ "馬拉松補給多少": "running#race-strategy",
+ "半馬配速計畫": "running#race-strategy",
+ "比賽中手錶震動": "running#race-day",
+ "在公里牌處按分段": "running#race-day",
+ "依器械分別記錄重量": "record#gear",
+ "不同品牌器械手感不同": "record#gear"
 }
