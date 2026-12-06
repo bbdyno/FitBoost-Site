@@ -1,0 +1,6109 @@
+{
+ "version": 1,
+ "items": {
+  "catalog-231": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 34775
+  },
+  "catalog-232": {
+   "source": "template:wrist_curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 15054
+  },
+  "catalog-233": {
+   "source": "template:wrist_curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 15076
+  },
+  "catalog-236": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 23056
+  },
+  "catalog-3001": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 29362
+  },
+  "catalog-3004": {
+   "source": "template:rollout",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 20111
+  },
+  "catalog-3007": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 25333
+  },
+  "catalog-3020": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 36805
+  },
+  "catalog-3021": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 31435
+  },
+  "catalog-3022": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 28328
+  },
+  "catalog-3023": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 26688
+  },
+  "catalog-3024": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 39958
+  },
+  "catalog-3026": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 43481
+  },
+  "catalog-3027": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "catalog-3028": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 26688
+  },
+  "catalog-3029": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 37176
+  },
+  "catalog-3031": {
+   "source": "template:oblique_crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35781
+  },
+  "catalog-3033": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 24525
+  },
+  "catalog-3036": {
+   "source": "template:hinge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 46783
+  },
+  "catalog-3037": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 38041
+  },
+  "catalog-3039": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 40161
+  },
+  "catalog-3040": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 40439
+  },
+  "catalog-3042": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 35583
+  },
+  "catalog-3047": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28645
+  },
+  "catalog-3049": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28232
+  },
+  "catalog-3050": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28232
+  },
+  "catalog-3051": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 33064
+  },
+  "catalog-3052": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27240
+  },
+  "catalog-3053": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22736
+  },
+  "catalog-3054": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 22193
+  },
+  "catalog-3055": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 24525
+  },
+  "catalog-3059": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 19044
+  },
+  "catalog-3060": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 25779
+  },
+  "catalog-3069": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 29987
+  },
+  "catalog-3071": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 28815
+  },
+  "catalog-3077": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 24083
+  },
+  "catalog-3078": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 31465
+  },
+  "catalog-3081": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 34045
+  },
+  "catalog-3082": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29531
+  },
+  "catalog-3083": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28411
+  },
+  "catalog-3085": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 24382
+  },
+  "catalog-3087": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 24382
+  },
+  "catalog-3089": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29075
+  },
+  "catalog-3092": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34807
+  },
+  "catalog-3093": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 33851
+  },
+  "catalog-3097": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41646
+  },
+  "catalog-3098": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41002
+  },
+  "catalog-3099": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36666
+  },
+  "catalog-3100": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 35338
+  },
+  "catalog-3102": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 34447
+  },
+  "catalog-3104": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 20923
+  },
+  "catalog-3105": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 37538
+  },
+  "catalog-3106": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38811
+  },
+  "catalog-3107": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33773
+  },
+  "catalog-3108": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 23132
+  },
+  "catalog-3109": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 24024
+  },
+  "catalog-3110": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 36131
+  },
+  "catalog-15001": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 33594
+  },
+  "catalog-15004": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30649
+  },
+  "catalog-15009": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 38208
+  },
+  "catalog-15011": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 25729
+  },
+  "catalog-15015": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38979
+  },
+  "catalog-15016": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29284
+  },
+  "catalog-15018": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29075
+  },
+  "catalog-15019": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 37580
+  },
+  "catalog-15023": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 27225
+  },
+  "catalog-15024": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 37504
+  },
+  "catalog-15025": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 43481
+  },
+  "catalog-15026": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28411
+  },
+  "catalog-15027": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 31465
+  },
+  "catalog-15031": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 18052
+  },
+  "catalog-15035": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38446
+  },
+  "catalog-15036": {
+   "source": "template:bird_dog",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27590
+  },
+  "catalog-15037": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 24912
+  },
+  "catalog-15039": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 23914
+  },
+  "catalog-15042": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35057
+  },
+  "catalog-15044": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30685
+  },
+  "catalog-15045": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41646
+  },
+  "catalog-15048": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38148
+  },
+  "catalog-15049": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35028
+  },
+  "catalog-15050": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28232
+  },
+  "catalog-15051": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 22098
+  },
+  "catalog-15052": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 18940
+  },
+  "catalog-15053": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 27225
+  },
+  "catalog-15062": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 40904
+  },
+  "catalog-15063": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35726
+  },
+  "catalog-15066": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38185
+  },
+  "catalog-15069": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 24382
+  },
+  "catalog-15103": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "catalog-15104": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 34672
+  },
+  "catalog-15105": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 36805
+  },
+  "catalog-15106": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "catalog-15107": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32642
+  },
+  "catalog-15108": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28232
+  },
+  "catalog-15109": {
+   "source": "template:russian_twist",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28729
+  },
+  "catalog-15110": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 23914
+  },
+  "catalog-15112": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 42663
+  },
+  "catalog-15113": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 33703
+  },
+  "catalog-15114": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29075
+  },
+  "catalog-15117": {
+   "source": "template:dead_hang",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 14980
+  },
+  "catalog-15119": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 29507
+  },
+  "catalog-15120": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 37504
+  },
+  "catalog-15121": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 43481
+  },
+  "catalog-15123": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 27936
+  },
+  "catalog-15124": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27283
+  },
+  "catalog-15125": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29337
+  },
+  "catalog-15126": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 48414
+  },
+  "catalog-15128": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35028
+  },
+  "catalog-15129": {
+   "source": "template:shrug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 15507
+  },
+  "catalog-15132": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38062
+  },
+  "catalog-15134": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 45069
+  },
+  "catalog-15137": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 40564
+  },
+  "catalog-15142": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 28328
+  },
+  "catalog-15143": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 31435
+  },
+  "catalog-15145": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 31644
+  },
+  "catalog-15149": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35652
+  },
+  "catalog-15150": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 34493
+  },
+  "catalog-15152": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 29952
+  },
+  "catalog-15153": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56703
+  },
+  "catalog-15154": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 22098
+  },
+  "catalog-15155": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 22098
+  },
+  "catalog-15156": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 22098
+  },
+  "catalog-15161": {
+   "source": "template:pullover",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 35532
+  },
+  "catalog-15163": {
+   "source": "template:plank",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 12100
+  },
+  "catalog-15164": {
+   "source": "template:ball_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 17036
+  },
+  "catalog-15165": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 24382
+  },
+  "catalog-15166": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36666
+  },
+  "catalog-15167": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36666
+  },
+  "catalog-15168": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 28232
+  },
+  "catalog-15169": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 41480
+  },
+  "catalog-15170": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28411
+  },
+  "catalog-15171": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28411
+  },
+  "catalog-15172": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38185
+  },
+  "catalog-15173": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27719
+  },
+  "catalog-15174": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27575
+  },
+  "catalog-15175": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 29392
+  },
+  "catalog-15180": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 47449
+  },
+  "catalog-15181": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 41480
+  },
+  "catalog-200201": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 27225
+  },
+  "catalog-200202": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27719
+  },
+  "catalog-200204": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 17786
+  },
+  "catalog-200205": {
+   "source": "template:scissor",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 20662
+  },
+  "catalog-200207": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 23299
+  },
+  "catalog-200208": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 65113
+  },
+  "catalog-200210": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 18254
+  },
+  "catalog-200212": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27428
+  },
+  "catalog-200213": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 38122
+  },
+  "catalog-200215": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41002
+  },
+  "catalog-200217": {
+   "source": "template:high_knees",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49131
+  },
+  "catalog-200220": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 34909
+  },
+  "catalog-200221": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 35900
+  },
+  "catalog-200225": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 36624
+  },
+  "catalog-200226": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 39528
+  },
+  "catalog-200228": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 29495
+  },
+  "catalog-200231": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 51674
+  },
+  "catalog-200234": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 18254
+  },
+  "catalog-200235": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 24229
+  },
+  "catalog-200236": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28292
+  },
+  "catalog-200238": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32932
+  },
+  "fn-row-intervals": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 34432
+  },
+  "fn-ski-intervals": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 24423
+  },
+  "fn-sprint-intervals": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.83,
+   "bytes": 55279
+  },
+  "fn-db-man-maker": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48618
+  },
+  "fn-db-hang-clean": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40294
+  },
+  "fn-slam-ball-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28457
+  },
+  "fn-plate-ground-to-overhead": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 30931
+  },
+  "fn-burpee-over-bar": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fn-hand-release-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fn-burpee-over-dumbbell": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fn-groiner": {
+   "source": "template:groiner",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38613
+  },
+  "fn-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 40416
+  },
+  "fn-box-step-over": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25028
+  },
+  "fn-sprawl": {
+   "source": "template:sprawl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45364
+  },
+  "fn-plank-jack": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 17208
+  },
+  "fn-kb-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26038
+  },
+  "fn-kb-gorilla-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28737
+  },
+  "fn-kb-rdl": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 36004
+  },
+  "fn-plank-to-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40437
+  },
+  "fn-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 14601
+  },
+  "fn-kb-american-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43754
+  },
+  "fn-slam-ball-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 24091
+  },
+  "fn-slam-ball-burpee-over": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fn-half-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fn-kb-high-pull": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 33755
+  },
+  "fn-db-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 43689
+  },
+  "fn-db-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 37838
+  },
+  "fn-kb-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 34549
+  },
+  "fn-kb-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44197
+  },
+  "fn-plank-shoulder-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30427
+  },
+  "fn-plate-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 35870
+  },
+  "fn-slam-ball-toss": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 32329
+  },
+  "fn-jumping-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29682
+  },
+  "fn-bridge-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 15209
+  },
+  "fn-db-farmers-carry": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 24560
+  },
+  "fn-box-power-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25028
+  },
+  "fn-db-hang-clean-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44856
+  },
+  "fn-db-overhead-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 12152
+  },
+  "fn-db-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43508
+  },
+  "fn-slam-ball-jack-press": {
+   "source": "template:ball_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 25471
+  },
+  "fn-slam-ball-squat-clean": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22430
+  },
+  "fn-plate-sit-up-press": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34494
+  },
+  "fn-slam-ball-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29613
+  },
+  "fn-slam-ball-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 25014
+  },
+  "fn-kb-clean": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46153
+  },
+  "fn-burpee-renegade-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54468
+  },
+  "fn-db-cluster": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48123
+  },
+  "fn-plate-halo": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33639
+  },
+  "fn-dead-hang": {
+   "source": "template:dead_hang",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 14980
+  },
+  "fx-db-two-arm-standing-overhead-tricep-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 28966
+  },
+  "fx-star-plank": {
+   "source": "template:plank_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 13950
+  },
+  "fx-sb-zercher-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29613
+  },
+  "fx-double-kb-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38546
+  },
+  "fx-pl-extended-range-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41220
+  },
+  "fx-db-undergrip-row-to-alt-curl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45594
+  },
+  "fx-sb-hold-jump-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 42170
+  },
+  "fx-seated-db-alt-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 31699
+  },
+  "fx-bb-quarter-squat-speed-up": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38062
+  },
+  "fx-pl-overhead-tricep-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 18901
+  },
+  "fx-squat-to-calf-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41853
+  },
+  "fx-plate-superman": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 27730
+  },
+  "fx-single-db-split-squat-same-side": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30591
+  },
+  "fx-single-front-rack-kb-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38000
+  },
+  "fx-kb-double-clean-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52377
+  },
+  "fx-db-single-arm-arnold-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 20434
+  },
+  "fx-double-db-bench-arnold-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 27575
+  },
+  "fx-double-db-lunge-to-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39997
+  },
+  "fx-single-db-burpee-and-thruster": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47620
+  },
+  "fx-kb-russian-swing-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58669
+  },
+  "fx-seated-db-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38398
+  },
+  "fx-sb-mountain-climber-and-slam": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43794
+  },
+  "fx-burpee-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48928
+  },
+  "fx-seated-bench-double-db-lateral-raise-and-under-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52077
+  },
+  "fx-burpee-bear-crawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50564
+  },
+  "fx-one-arm-lm-standing-shoulder-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 30438
+  },
+  "fx-double-db-uppercut-press": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.04,
+   "bytes": 23391
+  },
+  "fx-squat-pulse-and-pulse": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 34543
+  },
+  "fx-high-knee-and-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55689
+  },
+  "fx-box-sb-hip-thrust": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 45594
+  },
+  "fx-single-front-rack-kb-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38355
+  },
+  "fx-pl-standing-twist": {
+   "source": "template:standing_twist",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22196
+  },
+  "fx-single-db-front-hold-good-morning-and-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49239
+  },
+  "fx-double-kb-alternating-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38546
+  },
+  "fx-db-back-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 33289
+  },
+  "fx-db-scaption": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 31670
+  },
+  "fx-db-front-raise-hold": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32821
+  },
+  "fx-sb-diagonal-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 27660
+  },
+  "fx-jump-squat-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55626
+  },
+  "fx-double-db-shoulder-press-single-top-hold": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32157
+  },
+  "fx-kb-american-swing-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58669
+  },
+  "fx-single-db-stiff-leg-deadlift-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42076
+  },
+  "fx-kb-alt-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26038
+  },
+  "fx-seated-db-alt-lateral-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30296
+  },
+  "fx-single-kb-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 37050
+  },
+  "fx-double-db-tricep-kickback": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 35442
+  },
+  "fx-single-db-split-squat-opposite-side": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30591
+  },
+  "fx-lunge-to-reach-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 65113
+  },
+  "fx-seated-band-alt-row": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44880
+  },
+  "fx-pl-wide-and-narrow-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44484
+  },
+  "fx-6-pulse-squat-and-1-squat-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44135
+  },
+  "fx-double-db-attached-curl-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44578
+  },
+  "fx-seated-twist-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56703
+  },
+  "fx-ab-3-way-wheel-rollout": {
+   "source": "template:rollout",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 20111
+  },
+  "fx-kb-american-swing-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47302
+  },
+  "fx-push-up-and-knee-to-elbow": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42441
+  },
+  "fx-hollow-to-dead-bug": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 24456
+  },
+  "fx-sb-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29889
+  },
+  "fx-double-db-curtsy-lunge-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47859
+  },
+  "fx-kb-switch-2-swing-and-6-groiner": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59493
+  },
+  "fx-double-kettlebell-neutral-grip-alternating-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38546
+  },
+  "fx-barbell-underhand-grip-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 43487
+  },
+  "fx-good-morning-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29624
+  },
+  "fx-kettlebell-goblet-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27166
+  },
+  "fx-dumbbell-incline-twist-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35726
+  },
+  "fx-dumbbell-standing-press-and-neutral-grip-front-negative": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32157
+  },
+  "fx-dumbbell-curl-to-arnold-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44578
+  },
+  "fx-barbell-sumo-deadlift-high-pull": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 43498
+  },
+  "fx-seated-dumbbell-alternating-neutral-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33102
+  },
+  "fx-double-plate-reverse-fly": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 33912
+  },
+  "fx-double-dumbbell-uppercut-squat": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 37829
+  },
+  "fx-kettlebell-russian-swing-and-6-groiners": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59487
+  },
+  "fx-slam-ball-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29774
+  },
+  "fx-dumbbell-alternating-underhand-front-raise": {
+   "source": "template:raise_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27703
+  },
+  "fx-double-dumbbell-squat-and-push-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48482
+  },
+  "fx-dumbbell-arnold-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 26290
+  },
+  "fx-plank-jack-and-knee-tuck": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.92,
+   "bytes": 27557
+  },
+  "fx-hip-band-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 36524
+  },
+  "fx-slam-ball-lunge-twist-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 34649
+  },
+  "fx-plyo-box-step-down": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25028
+  },
+  "fx-band-biceps-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 30953
+  },
+  "fx-plate-back-loaded-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 30488
+  },
+  "fx-plate-extended-range-push-up": {
+   "source": "template:pushup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 36364
+  },
+  "fx-single-arm-burpee-and-jumping-mountain-climber": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48029
+  },
+  "fx-hip-band-shuffle-squat": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 32752
+  },
+  "fx-double-dumbbell-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 35192
+  },
+  "fx-low-back-stretch-and-toe-touch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29624
+  },
+  "fx-double-dumbbell-alternating-uppercut-press": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.04,
+   "bytes": 23391
+  },
+  "fx-6-jumping-lunges-and-2-jumping-jacks": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.38,
+   "bytes": 50030
+  },
+  "fx-seated-dumbbell-single-arm-arnold-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 24467
+  },
+  "fx-slam-ball-slam-and-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.75,
+   "bytes": 37164
+  },
+  "fx-dumbbell-alternating-snatch-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52253
+  },
+  "fx-dumbbell-alternating-triceps-kickback": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 31324
+  },
+  "fx-double-kettlebell-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 36766
+  },
+  "fx-dumbbell-seated-press-and-neutral-grip-front-negative": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38798
+  },
+  "fx-dumbbell-bear-crawl": {
+   "source": "template:bear_crawl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 28473
+  },
+  "fx-dumbbell-push-up-and-2-renegade-rows": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57612
+  },
+  "fx-dumbbell-deadlift-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45018
+  },
+  "fx-prisoner-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27575
+  },
+  "fx-incline-bench-kettlebell-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28903
+  },
+  "fx-double-kettlebell-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 25740
+  },
+  "fx-seated-db-45-degree-side-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 36135
+  },
+  "fx-double-kb-suitcase-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40787
+  },
+  "fx-double-db-lying-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34929
+  },
+  "fx-low-push-up-position-jumping-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29682
+  },
+  "fx-db-underhand-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32821
+  },
+  "fx-band-assisted-dips": {
+   "source": "template:dips",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 31235
+  },
+  "fx-plate-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 23120
+  },
+  "fx-seated-db-side-raise-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52077
+  },
+  "fx-alt-overhead-triceps-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30581
+  },
+  "fx-hip-band-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 41214
+  },
+  "fx-single-db-front-rack-bench-curtsy-step-down": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 32028
+  },
+  "fx-vinyasa-flow-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 36964
+  },
+  "fx-bb-front-back-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34807
+  },
+  "fx-sb-halo-slam-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50459
+  },
+  "fx-power-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58981
+  },
+  "fx-single-db-snatch-front-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45512
+  },
+  "fx-plate-lunge-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28089
+  },
+  "fx-double-db-deadlift-romanian-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45675
+  },
+  "fx-double-kb-alt-lateral-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41730
+  },
+  "fx-single-db-t-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 31993
+  },
+  "fx-db-bent-over-row-rear-delt-fly": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 62164
+  },
+  "fx-single-kb-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 28944
+  },
+  "fx-kb-russian-swing-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47213
+  },
+  "fx-kb-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 36581
+  },
+  "fx-sb-alt-staggered-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 30963
+  },
+  "fx-db-flutter-kick": {
+   "source": "template:flutter",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 25734
+  },
+  "fx-landmine-t-bar-wide-grip-row": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 37580
+  },
+  "fx-double-db-hammer-curl-to-biceps-curl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32500
+  },
+  "fx-bb-box-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 48264
+  },
+  "fx-kb-shrug": {
+   "source": "template:shrug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 14170
+  },
+  "fx-speed-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 40904
+  },
+  "fx-reverse-bear-crawl": {
+   "source": "template:bear_crawl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 25737
+  },
+  "fx-db-clean-2-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56124
+  },
+  "fx-single-db-overhead-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 30453
+  },
+  "fx-plate-glute-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36422
+  },
+  "fx-plate-bent-over-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30827
+  },
+  "fx-sb-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 31073
+  },
+  "fx-single-kb-kneeling-woodchopper": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 32695
+  },
+  "fx-push-up-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50623
+  },
+  "fx-pulse-squat-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 51090
+  },
+  "fx-push-up-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56046
+  },
+  "fx-db-front-rack-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 13079
+  },
+  "fx-single-db-under-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-db-goblet-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30105
+  },
+  "fx-double-db-hammer-curl-to-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44578
+  },
+  "fx-sb-halo-and-slam": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39525
+  },
+  "fx-pl-overhead-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27306
+  },
+  "fx-seated-box-double-db-lateral-raise-and-under-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52077
+  },
+  "fx-sb-shoulder-clean-and-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42669
+  },
+  "fx-lm-lunge-to-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47588
+  },
+  "fx-double-db-curl-and-alt-uppercut-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43306
+  },
+  "fx-single-db-suitcase-bench-curtsy-step-down": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 33046
+  },
+  "fx-single-sb-single-leg-rack-anchored-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29169
+  },
+  "fx-db-floor-pullover": {
+   "source": "template:pullover",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 39488
+  },
+  "fx-6-mountain-climber-and-db-snatch": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50023
+  },
+  "fx-double-kb-banded-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 35440
+  },
+  "fx-hip-band-low-squat-side-to-side-step": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 32752
+  },
+  "fx-bb-staggered-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 39963
+  },
+  "fx-db-alt-neutral-grip-front-raise": {
+   "source": "template:raise_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27679
+  },
+  "fx-kb-one-arm-swing-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45590
+  },
+  "fx-bb-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46838
+  },
+  "fx-band-squat-side-shuffle": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 32752
+  },
+  "fx-semicircle-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29682
+  },
+  "fx-seated-torso-rotation-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56703
+  },
+  "fx-pike-push-up-and-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 53442
+  },
+  "fx-2-groiner-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55793
+  },
+  "fx-db-skier-swing-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43572
+  },
+  "fx-1-squat-and-1-squat-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43853
+  },
+  "fx-kb-goblet-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 32385
+  },
+  "fx-decline-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 26942
+  },
+  "fx-seated-db-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 40828
+  },
+  "fx-sb-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42032
+  },
+  "fx-alt-fast-feet-lateral-travel": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 30243
+  },
+  "fx-db-hip-thrust": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 48683
+  },
+  "fx-push-up-hold": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 16096
+  },
+  "fx-alt-db-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 25296
+  },
+  "fx-kb-single-clean-lunge-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 36702
+  },
+  "fx-kb-offset-reverse-lunge-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 36999
+  },
+  "fx-single-pl-front-rack-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39189
+  },
+  "fx-burpee-and-tuck-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 51406
+  },
+  "fx-db-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 31806
+  },
+  "fx-single-arm-kb-overhead-carry": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 20992
+  },
+  "fx-db-front-rack-squat-and-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55571
+  },
+  "fx-standing-kb-balance-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 17003
+  },
+  "fx-alt-superman": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 25729
+  },
+  "fx-wingbo-alt-d-grip-low-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30079
+  },
+  "fx-kb-alt-pendlay-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28737
+  },
+  "fx-hip-band-bridge-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 14480
+  },
+  "fx-2-push-up-and-2-knee-tuck": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42441
+  },
+  "fx-push-up-jack": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41760
+  },
+  "fx-pl-halo-squat": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.92,
+   "bytes": 35955
+  },
+  "fx-db-box-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 26290
+  },
+  "fx-db-deadlift-and-calf-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38091
+  },
+  "fx-one-side-kneeling-arm-cross-stretch": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30197
+  },
+  "fx-incline-bench-undergrip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 32644
+  },
+  "fx-double-db-neutral-grip-alternating-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26919
+  },
+  "fx-lm-3-point-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-lm-push-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 33330
+  },
+  "fx-cross-leg-glute-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36889
+  },
+  "fx-db-wide-and-normal-front-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42667
+  },
+  "fx-db-seated-neutral-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 40828
+  },
+  "fx-vertical-jump": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 39528
+  },
+  "fx-double-kb-offset-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40787
+  },
+  "fx-db-crucifix-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-db-alternating-strict-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26919
+  },
+  "fx-db-side-raise-and-front-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43531
+  },
+  "fx-db-alternating-half-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 25296
+  },
+  "fx-db-fly-and-crush-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57902
+  },
+  "fx-barbell-rdl-to-bent-over-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 51741
+  },
+  "fx-slam-ball-goblet-banded-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29613
+  },
+  "fx-db-close-grip-incline-bench-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35726
+  },
+  "fx-plate-overhead-carry": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 19742
+  },
+  "fx-hip-band-floor-touch-squat-jump": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 41214
+  },
+  "fx-plate-ground-to-overhead-and-push-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38017
+  },
+  "fx-double-kb-cluster": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43500
+  },
+  "fx-slam-ball-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 30963
+  },
+  "fx-single-plate-front-hold-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 30488
+  },
+  "fx-double-db-lateral-raise-and-underhand-front-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43531
+  },
+  "fx-burpee-box-step-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45698
+  },
+  "fx-barbell-hip-band-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41060
+  },
+  "fx-alternating-running-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42210
+  },
+  "fx-plate-hammer-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 25713
+  },
+  "fx-kb-deadlift-and-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39284
+  },
+  "fx-slam-ball-squat-clean-and-slam": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39882
+  },
+  "fx-plate-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22702
+  },
+  "fx-hip-band-bicycle-crunch": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 23193
+  },
+  "fx-high-plank-jack-and-jumping-jack": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54915
+  },
+  "fx-wingbo-alternating-side-lateral-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 27110
+  },
+  "fx-plate-squat-reach": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28211
+  },
+  "fx-db-push-up-clean-and-jerk": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 65213
+  },
+  "fx-push-up-hand-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30427
+  },
+  "fx-plyo-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58981
+  },
+  "fx-slam-ball-staggered-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 30963
+  },
+  "fx-barbell-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 43158
+  },
+  "fx-plate-side-bend": {
+   "source": "template:side_bend",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27786
+  },
+  "fx-double-db-neutral-grip-alternating-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 48414
+  },
+  "fx-double-db-standing-close-grip-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 31806
+  },
+  "fx-single-db-snatch-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45045
+  },
+  "fx-db-neutral-grip-bench-press": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 36805
+  },
+  "fx-db-close-grip-bench-press": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 36805
+  },
+  "fx-6-mountain-climber-and-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39061
+  },
+  "fx-hanging-knee-raise": {
+   "source": "template:hanging_raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 25399
+  },
+  "fx-kb-one-arm-swing-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55362
+  },
+  "fx-6-squat-and-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43853
+  },
+  "fx-double-db-attached-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-double-kb-offset-forward-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33288
+  },
+  "fx-slam-ball-close-grip-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 31965
+  },
+  "fx-step-box-step-down": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25028
+  },
+  "fx-high-knee-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55689
+  },
+  "fx-db-neutral-grip-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32821
+  },
+  "fx-6-pulse-squat-and-2-squat-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44135
+  },
+  "fx-2-burpee-and-2-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48928
+  },
+  "fx-db-split-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 35140
+  },
+  "fx-double-plate-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41220
+  },
+  "fx-plank-hand-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30427
+  },
+  "fx-landmine-standing-shoulder-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 34909
+  },
+  "fx-dumbbell-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 36768
+  },
+  "fx-dumbbell-sit-up-and-press": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32373
+  },
+  "fx-slam-ball-kneeling-slam": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29050
+  },
+  "fx-two-push-ups-and-two-sprawls": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56046
+  },
+  "fx-plate-back-loaded-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38230
+  },
+  "fx-hip-band-dumbbell-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 31982
+  },
+  "fx-dumbbell-alternating-forward-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43905
+  },
+  "fx-plate-alternating-forward-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42378
+  },
+  "fx-dumbbell-one-arm-box-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-single-dumbbell-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 34640
+  },
+  "fx-kettlebell-tall-kneeling-alternating-rotational-press": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26401
+  },
+  "fx-single-arm-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 40883
+  },
+  "fx-squat-and-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52347
+  },
+  "fx-air-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 26161
+  },
+  "fx-plate-overhead-alternating-forward-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35709
+  },
+  "fx-dumbbell-stiff-leg-deadlift-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39169
+  },
+  "fx-kettlebell-one-arm-swing-and-six-groiners": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59809
+  },
+  "fx-barbell-hip-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 48264
+  },
+  "fx-one-push-up-one-burpee-and-tuck-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 53059
+  },
+  "fx-two-renegade-rows-and-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55164
+  },
+  "fx-dumbbell-incline-neutral-grip-bench-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35726
+  },
+  "fx-leg-crossover-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22154
+  },
+  "fx-alternating-worlds-greatest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57742
+  },
+  "fx-double-dumbbell-burpee-and-swing": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56612
+  },
+  "fx-kettlebell-alternating-forward-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42342
+  },
+  "fx-dumbbell-alternating-neutral-grip-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 31660
+  },
+  "fx-plate-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 34524
+  },
+  "fx-seated-dumbbell-alternating-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33112
+  },
+  "fx-wingbo-face-pull-with-d-grip": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 22206
+  },
+  "fx-dumbbell-goblet-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 12250
+  },
+  "fx-slam-ball-v-up": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35642
+  },
+  "fx-dumbbell-underhand-row-to-curl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54900
+  },
+  "fx-kettlebell-one-arm-swing-and-high-pull": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56346
+  },
+  "fx-band-pull-apart": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 28967
+  },
+  "fx-hip-band-kettlebell-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32494
+  },
+  "fx-side-shuffle-and-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.04,
+   "bytes": 38572
+  },
+  "fx-double-dumbbell-burpee-and-thruster": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50415
+  },
+  "fx-incline-dumbbell-fly-and-crush-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52738
+  },
+  "fx-kettlebell-renegade-row-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52086
+  },
+  "fx-landmine-hip-band-three-point-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-double-kettlebell-curtsy-lunge-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48281
+  },
+  "fx-one-push-up-and-one-jumping-jack": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54948
+  },
+  "fx-dumbbell-front-rack-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27715
+  },
+  "fx-reverse-grip-push-up": {
+   "source": "template:pushup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 34190
+  },
+  "fx-pike-push-up-and-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58821
+  },
+  "fx-dumbbell-cross-body-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-kettlebell-switch-swing-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47302
+  },
+  "fx-slam-ball-hold-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39791
+  },
+  "fx-dumbbell-offset-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43291
+  },
+  "fx-seal-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58981
+  },
+  "fx-dumbbell-one-arm-half-curl": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 20768
+  },
+  "fx-rack-anchored-band-single-kettlebell-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 33675
+  },
+  "fx-lateral-shuffle-and-two-air-squats": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54636
+  },
+  "fx-dumbbell-one-arm-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 28858
+  },
+  "fx-dumbbell-standing-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32157
+  },
+  "fx-alternating-deep-glute-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55420
+  },
+  "fx-one-side-overhead-triceps-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30522
+  },
+  "fx-double-plate-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41493
+  },
+  "fx-sb-halo": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 33600
+  },
+  "fx-cross-body-jumping-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58981
+  },
+  "fx-band-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 28209
+  },
+  "fx-jump-lunge-drop-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63968
+  },
+  "fx-6-high-knee-6-mountain-climber": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57080
+  },
+  "fx-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 31949
+  },
+  "fx-double-plate-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 29392
+  },
+  "fx-jumping-jack-and-tuck-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.92,
+   "bytes": 59481
+  },
+  "fx-seated-45-degree-db-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38798
+  },
+  "fx-plate-reverse-lunge-and-twist": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46374
+  },
+  "fx-hip-band-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 15559
+  },
+  "fx-triceps-childs-pose-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 23132
+  },
+  "fx-sb-rotational-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44003
+  },
+  "fx-db-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 31166
+  },
+  "fx-kb-double-arm-swing-and-high-pull": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57858
+  },
+  "fx-landmine-curtsy-lunge": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 35202
+  },
+  "fx-bodyweight-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 27626
+  },
+  "fx-single-leg-rdl-to-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58649
+  },
+  "fx-db-push-up-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63022
+  },
+  "fx-hip-band-db-goblet-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 12250
+  },
+  "fx-double-kb-neutral-grip-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38546
+  },
+  "fx-knee-triceps-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 29987
+  },
+  "fx-db-2-snatch-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 48817
+  },
+  "fx-plate-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 26500
+  },
+  "fx-double-kb-stiff-leg-deadlift-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42112
+  },
+  "fx-single-kb-stiff-leg-deadlift-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40700
+  },
+  "fx-db-burpee-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47095
+  },
+  "fx-landmine-hip-band-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-landmine-hip-band-pulse-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-kb-upright-row": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 37088
+  },
+  "fx-alternating-db-fly": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 37795
+  },
+  "fx-db-rotation-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-double-db-seated-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38398
+  },
+  "fx-jumping-lunge-to-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57700
+  },
+  "fx-kneeling-single-db-arnold-press": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 24833
+  },
+  "fx-deficit-bb-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 40161
+  },
+  "fx-standing-45-degree-db-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32157
+  },
+  "fx-jumping-jack-and-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 56490
+  },
+  "fx-yogi-squat-reach-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45410
+  },
+  "fx-downward-dog-to-plank": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 36964
+  },
+  "fx-standing-quad-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 34041
+  },
+  "fx-kb-switch-swing-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58669
+  },
+  "fx-sit-up-and-twist": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57419
+  },
+  "fx-cobra-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27276
+  },
+  "fx-incline-db-alternating-press-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 36660
+  },
+  "fx-burpee-and-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 53290
+  },
+  "fx-single-kb-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39620
+  },
+  "fx-lunge-hold": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32139
+  },
+  "fx-frog-leg-cobra-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 27240
+  },
+  "fx-sb-kneeling-twist-slam": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39779
+  },
+  "fx-db-alternating-underhand-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32054
+  },
+  "fx-hip-band-kb-goblet-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 12684
+  },
+  "fx-landmine-hip-band-squat-hold-knee-out": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-lunge-with-tap-in-between": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32139
+  },
+  "fx-bb-wide-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 42663
+  },
+  "fx-double-db-underhand-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 48414
+  },
+  "fx-double-db-curl-and-uppercut-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43306
+  },
+  "fx-childs-pose-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 23132
+  },
+  "fx-single-dumbbell-goblet-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39659
+  },
+  "fx-seated-single-dumbbell-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 31903
+  },
+  "fx-slam-ball-squat-clean-and-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42669
+  },
+  "fx-barbell-squat-to-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59734
+  },
+  "fx-chest-to-bar-pull-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 28961
+  },
+  "fx-double-kettlebell-alternating-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28737
+  },
+  "fx-dumbbell-wide-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-dumbbell-push-up-and-renegade-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57612
+  },
+  "fx-double-dumbbell-underhand-alternating-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 48414
+  },
+  "fx-barbell-quarter-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 38062
+  },
+  "fx-landmine-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-double-dumbbell-standing-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 28941
+  },
+  "fx-kettlebell-russian-and-american-swing": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46809
+  },
+  "fx-deep-squat-thoracic-rotation": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45410
+  },
+  "fx-double-kettlebell-box-step-over": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 27164
+  },
+  "fx-dumbbell-mountain-climber-and-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46586
+  },
+  "fx-dumbbell-one-arm-swing-and-snatch": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50320
+  },
+  "fx-2-burpees-and-2-jumping-lunges": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55798
+  },
+  "fx-incline-alternating-dumbbell-curl": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35235
+  },
+  "fx-pull-up-hold": {
+   "source": "template:dead_hang",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 14980
+  },
+  "fx-single-kettlebell-one-arm-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29854
+  },
+  "fx-dumbbell-push-up-and-clean": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63951
+  },
+  "fx-kettlebell-staggered-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32494
+  },
+  "fx-single-kettlebell-high-low-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44135
+  },
+  "fx-hip-band-dumbbell-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 39870
+  },
+  "fx-band-push-up": {
+   "source": "template:pushup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 39193
+  },
+  "fx-hip-band-squat-hold-knee-out": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 15559
+  },
+  "fx-high-knee-pull-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30808
+  },
+  "fx-dumbbell-close-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-single-kettlebell-one-arm-overhead-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 37569
+  },
+  "fx-band-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 30559
+  },
+  "fx-double-kettlebell-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28569
+  },
+  "fx-shoulder-tap-and-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45506
+  },
+  "fx-burpee-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42210
+  },
+  "fx-flat-bench-lying-dumbbell-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 32644
+  },
+  "fx-jumping-lunge-to-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 76787
+  },
+  "fx-single-kettlebell-clean-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49446
+  },
+  "fx-single-plate-overhead-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 10343
+  },
+  "fx-slam-ball-hold-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39216
+  },
+  "fx-dumbbell-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 35140
+  },
+  "fx-slam-ball-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 27769
+  },
+  "fx-pull-up-one-and-a-half-rep": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 28961
+  },
+  "fx-band-single-arm-push-down": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 18155
+  },
+  "fx-landmine-pulse-and-pulse-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-kettlebell-push-up-and-deadlift": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 58801
+  },
+  "fx-twisting-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47511
+  },
+  "fx-dumbbell-deadlift-and-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44957
+  },
+  "fx-double-plate-lateral-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 29847
+  },
+  "fx-lean-back-bicycle": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 22193
+  },
+  "fx-cable-cross-upright-row": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29531
+  },
+  "fx-db-box-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 36014
+  },
+  "fx-pl-squat-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28211
+  },
+  "fx-double-db-lying-curl": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 30516
+  },
+  "fx-single-db-box-one-arm-row-wide-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-db-uppercut-lunge": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39109
+  },
+  "fx-hip-jumping-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 79191
+  },
+  "fx-wingbo-face-pull-bar-grip": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 22206
+  },
+  "fx-lying-db-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 32644
+  },
+  "fx-db-one-arm-bent-over-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-kb-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 25740
+  },
+  "fx-single-db-jumping-lunge-to-overhead-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 54742
+  },
+  "fx-single-kb-box-under-grip-row-wide-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30691
+  },
+  "fx-band-overhead-tricep-extension": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 16095
+  },
+  "fx-long-side-step-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41002
+  },
+  "fx-single-db-lunge-right": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42050
+  },
+  "fx-stand-chest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 24024
+  },
+  "fx-standing-behind-arm-chest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 23966
+  },
+  "fx-kb-jump-squat-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45747
+  },
+  "fx-sb-headlock-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29613
+  },
+  "fx-one-side-band-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 35703
+  },
+  "fx-walking-lunge-lean-forward": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42210
+  },
+  "fx-step-box-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22038
+  },
+  "fx-db-rear-delt-flys": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 34977
+  },
+  "fx-cable-chest-fly": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27719
+  },
+  "fx-bench-supported-undergrip-db-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 31296
+  },
+  "fx-db-one-leg-bridge": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 41354
+  },
+  "fx-double-db-floor-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 40855
+  },
+  "fx-seated-shell-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 23534
+  },
+  "fx-kneeling-cable-crunch-with-rope": {
+   "source": "template:cable_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 27493
+  },
+  "fx-double-db-alt-forward-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43905
+  },
+  "fx-squat-and-overhead-reach": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45410
+  },
+  "fx-single-dumbbell-box-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 27873
+  },
+  "fx-plank-knee-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.08,
+   "bytes": 17979
+  },
+  "fx-deep-glute-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 55420
+  },
+  "fx-single-kettlebell-box-step-over": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25646
+  },
+  "fx-single-dumbbell-front-rack-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27837
+  },
+  "fx-hip-band-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 38051
+  },
+  "fx-single-dumbbell-box-supported-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-single-dumbbell-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42050
+  },
+  "fx-slam-ball-crunch-and-butterfly-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 33352
+  },
+  "fx-double-mountain-climber-and-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49822
+  },
+  "fx-dumbbell-hammer-tension-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-kettlebell-jump-lunge-and-jump-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 70866
+  },
+  "fx-single-dumbbell-goblet-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 27192
+  },
+  "fx-lunge-to-step-up-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 35467
+  },
+  "fx-kneeling-chest-opener-stretch": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 23491
+  },
+  "fx-double-dumbbell-diamond-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 35192
+  },
+  "fx-single-leg-seated-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63241
+  },
+  "fx-mountain-climber-to-sprawl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49822
+  },
+  "fx-slam-ball-shoulder-clean": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 22430
+  },
+  "fx-dumbbell-lateral-lunge-and-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 60692
+  },
+  "fx-bench-supported-single-arm-kettlebell-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28222
+  },
+  "fx-double-dumbbell-offset-forward-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40666
+  },
+  "fx-slam-ball-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 26789
+  },
+  "fx-double-kettlebell-deadlift-to-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47991
+  },
+  "fx-plank-into-knee-up": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29682
+  },
+  "fx-double-dumbbell-ironman-lateral-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 29014
+  },
+  "fx-single-dumbbell-lunge-arnold-press": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42050
+  },
+  "fx-dumbbell-bent-elbow-pullover": {
+   "source": "template:pullover",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 35257
+  },
+  "fx-incline-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 37967
+  },
+  "fx-dumbbell-unilateral-incline-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 25003
+  },
+  "fx-single-dumbbell-lateral-lunge-and-high-pull": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59416
+  },
+  "fx-single-dumbbell-jumping-lunge-slayer": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 39544
+  },
+  "fx-standing-toe-touch-kick-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30003
+  },
+  "fx-sb-lunge-wood-chopper": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.83,
+   "bytes": 40009
+  },
+  "fx-single-kb-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 35069
+  },
+  "fx-wingbo-squat-hold": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 14601
+  },
+  "fx-plate-deficit-barbell-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 39963
+  },
+  "fx-single-db-crush-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 44149
+  },
+  "fx-double-kb-clean-and-squat": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 49573
+  },
+  "fx-double-kb-step-box-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 36004
+  },
+  "fx-single-db-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 34784
+  },
+  "fx-cable-squat-bar-grip": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34531
+  },
+  "fx-kb-squat-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 28491
+  },
+  "fx-kb-overhead-alt-forward-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38114
+  },
+  "fx-plate-deficit-single-kb-sumo-deadlift": {
+   "source": "template:hinge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 33920
+  },
+  "fx-wingbo-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 34543
+  },
+  "fx-single-kb-box-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 26971
+  },
+  "fx-db-in-out-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 30278
+  },
+  "fx-wingbo-rear-delt-fly": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32240
+  },
+  "fx-sb-twist-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 31926
+  },
+  "fx-db-y-raise": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 31670
+  },
+  "fx-double-db-front-rack-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 38373
+  },
+  "fx-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 43952
+  },
+  "fx-landmine-thruster": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 37176
+  },
+  "fx-db-iso-hold-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 32821
+  },
+  "fx-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29670
+  },
+  "fx-single-db-sit-up-twist": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57633
+  },
+  "fx-wingbo-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27575
+  },
+  "fx-double-db-front-rack-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 28143
+  },
+  "fx-cable-alt-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26017
+  },
+  "fx-push-up-and-plank-to-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50303
+  },
+  "fx-sb-head-lock-rack-anchored-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 29169
+  },
+  "fx-lower-back-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29624
+  },
+  "fx-rack-anchored-band-double-kb-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 36004
+  },
+  "fx-double-db-reverse-lunge-clean-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47471
+  },
+  "fx-db-jump-squat-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 42382
+  },
+  "fx-kb-front-rack-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 27164
+  },
+  "fx-pl-twist-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 40704
+  },
+  "fx-cable-platform-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 40439
+  },
+  "fx-cable-platform-crossover-raise": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27719
+  },
+  "fx-kneeling-cable-twist": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32943
+  },
+  "fx-kettlebell-step-box-deficit-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 36004
+  },
+  "fx-slam-ball-push-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28457
+  },
+  "fx-double-db-forward-lunge-clean-to-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46088
+  },
+  "fx-db-hammer-curl-to-side-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 42783
+  },
+  "fx-sb-180-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28457
+  },
+  "fx-db-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32373
+  },
+  "fx-one-side-front-leg-swing-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30029
+  },
+  "fx-double-db-deadlift-to-row": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52303
+  },
+  "fx-single-dumbbell-sumo-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.88,
+   "bytes": 29871
+  },
+  "fx-bb-alt-back-single-leg-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 48264
+  },
+  "fx-db-front-flutter-kick": {
+   "source": "template:flutter",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 25717
+  },
+  "fx-double-dumbbell-skier-swing-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 36014
+  },
+  "fx-lying-db-alt-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 32054
+  },
+  "fx-sb-shoulder-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29613
+  },
+  "fx-single-db-jump-squat-and-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 45614
+  },
+  "fx-one-leg-bridge-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 16379
+  },
+  "fx-double-kettlebell-deadlift-and-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39284
+  },
+  "fx-sb-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 19936
+  },
+  "fx-side-leg-swing-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27651
+  },
+  "fx-double-db-lying-fly-and-inner-chest-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 57902
+  },
+  "fx-dumbbell-bench-kroc-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 31296
+  },
+  "fx-incline-db-arnold-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32157
+  },
+  "fx-narrow-grip-chin-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 27999
+  },
+  "fx-db-one-arm-narrow-stance-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 34784
+  },
+  "fx-kb-bench-bulgarian-squat-swing": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 35440
+  },
+  "fx-alternating-seated-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63241
+  },
+  "fx-db-flip-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 32274
+  },
+  "fx-rack-anchored-band-single-leg-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 36017
+  },
+  "fx-db-lunge-and-lateral-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43560
+  },
+  "fx-standing-leg-in-and-out-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27651
+  },
+  "fx-slam-ball-standing-twist": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 26989
+  },
+  "fx-bb-pulse-and-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 41060
+  },
+  "fx-kb-box-supported-underhand-one-arm-row-narrow-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27039
+  },
+  "fx-db-alternating-press-and-double-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 37278
+  },
+  "fx-dynamic-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 36889
+  },
+  "fx-kb-rack-anchored-band-single-leg-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 28569
+  },
+  "fx-band-lateral-step": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.17,
+   "bytes": 32752
+  },
+  "fx-standing-side-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38811
+  },
+  "fx-mountain-climber-3-ways": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29682
+  },
+  "fx-shuffle-and-jumping-jack": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.71,
+   "bytes": 48731
+  },
+  "fx-lunge-to-squat-and-jump": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 46157
+  },
+  "fx-db-one-leg-bridge-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 15657
+  },
+  "fx-kb-goblet-wide-squat-pulse-and-pulse": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 27908
+  },
+  "fx-shoulder-roll-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 17444
+  },
+  "fx-cable-deadlift-and-row-bar-grip": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 52871
+  },
+  "fx-single-db-bench-supported-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 34640
+  },
+  "fx-bb-3-pause-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 48264
+  },
+  "fx-eq-bar-neutral-grip-inverted-row-tucked": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 31659
+  },
+  "fx-db-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 12715
+  },
+  "fx-slam-ball-shoulder-rack-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39392
+  },
+  "fx-db-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 33289
+  },
+  "fx-standing-piriformis-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59907
+  },
+  "fx-speed-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 34543
+  },
+  "fx-single-db-front-raise": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 22998
+  },
+  "fx-overhead-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39205
+  },
+  "fx-chin-up-hold": {
+   "source": "template:dead_hang",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 14980
+  },
+  "fx-single-db-incline-bench-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 34784
+  },
+  "fx-kb-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 29550
+  },
+  "fx-db-box-supported-one-arm-row-narrow-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-dumbbell-snatch-and-front-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45512
+  },
+  "fx-slam-ball-overhead-jack": {
+   "source": "template:ball_jack",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 25471
+  },
+  "fx-hands-alternating-rotational-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 42178
+  },
+  "fx-dumbbell-band-resisted-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.67,
+   "bytes": 37637
+  },
+  "fx-hands-tap-and-hand-release-push-up": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45506
+  },
+  "fx-double-kettlebell-alternating-bent-over-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28737
+  },
+  "fx-wingbo-hip-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 40904
+  },
+  "fx-single-leg-bridge-thrust": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 38208
+  },
+  "fx-dumbbell-dead-bug": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 26994
+  },
+  "fx-slam-ball-shoulder-rack-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39791
+  },
+  "fx-hip-opener-lunge-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 65113
+  },
+  "fx-one-push-up-and-one-groiner": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 50123
+  },
+  "fx-slam-ball-standing-twist-and-slam": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40835
+  },
+  "fx-slam-ball-lateral-lunge-slam": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 40244
+  },
+  "fx-front-to-back-leg-swing": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 30003
+  },
+  "fx-single-dumbbell-burpee-and-swing": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 53978
+  },
+  "fx-cable-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 34531
+  },
+  "fx-floor-lying-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 40855
+  },
+  "fx-wingbo-bar-grip-pulldown": {
+   "source": "template:cable_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.25,
+   "bytes": 36182
+  },
+  "fx-v-up-to-behind-tap": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 37221
+  },
+  "fx-narrow-grip-pull-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 27999
+  },
+  "fx-hollow-scissor": {
+   "source": "template:scissor",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 20662
+  },
+  "fx-slam-ball-rotational-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 37027
+  },
+  "fx-cable-shoulder-press-with-bar-grip": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 35599
+  },
+  "fx-double-db-snatch-reverse-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 51191
+  },
+  "fx-db-lateral-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 25392
+  },
+  "fx-scissor-kick": {
+   "source": "template:scissor",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.42,
+   "bytes": 20662
+  },
+  "fx-landmine-lunge-position-shoulder-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 37176
+  },
+  "fx-db-reverse-lunge-to-curl": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47285
+  },
+  "fx-kb-high-pull-and-half-burpee": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 45317
+  },
+  "fx-double-db-wide-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 40427
+  },
+  "fx-box-one-arm-kb-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27039
+  },
+  "fx-plate-forward-lunge-to-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28089
+  },
+  "fx-double-db-bench-supported-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 37838
+  },
+  "fx-sb-headlock-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39791
+  },
+  "fx-2-burpee-walking-lunge": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 47255
+  },
+  "fx-db-single-leg-bridge-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 15657
+  },
+  "fx-double-plate-chest-squeeze-press": {
+   "source": "template:ball_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 15721
+  },
+  "fx-db-alternating-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 48414
+  },
+  "fx-plate-pinch-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30827
+  },
+  "fx-dead-bug-hold": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 24912
+  },
+  "fx-lying-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 38590
+  },
+  "fx-sb-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 38063
+  },
+  "fx-double-db-lying-curl-and-lateral-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44050
+  },
+  "fx-double-kb-offset-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44197
+  },
+  "fx-plate-reach-crunch": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.21,
+   "bytes": 23780
+  },
+  "fx-6-mountain-climber-2-groiner": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39821
+  },
+  "fx-single-db-lunge-to-step-up-jump-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43805
+  },
+  "fx-single-kb-one-arm-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27039
+  },
+  "fx-hamstring-to-kneeling-lunge-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 65113
+  },
+  "fx-slam-ball-jump-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27600
+  },
+  "fx-elevated-bicycle": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 22193
+  },
+  "fx-wingbo-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 27575
+  },
+  "fx-kb-american-swing-and-6-groiner": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 59493
+  },
+  "fx-landmine-hip-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-slam-ball-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.54,
+   "bytes": 33978
+  },
+  "fx-single-plate-front-hold-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 41493
+  },
+  "fx-slam-ball-in-and-out-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 28457
+  },
+  "fx-slam-ball-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 11558
+  },
+  "fx-slam-ball-slam-and-2-half-burpees": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 44484
+  },
+  "fx-slam-ball-headlock-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39216
+  },
+  "fx-dumbbell-front-and-lateral-raise": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 43227
+  },
+  "fx-slam-ball-squat-and-press": {
+   "source": "template:seq",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 29035
+  },
+  "fx-landmine-reverse-lunge": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 53069
+  },
+  "fx-single-dumbbell-decline-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 38230
+  },
+  "fx-dumbbell-bicycle-crunch": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.0,
+   "bytes": 21110
+  },
+  "fx-one-side-seated-hamstring-and-torso-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 63241
+  },
+  "fx-cable-bent-over-row-with-bar-grip": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 35028
+  },
+  "fx-single-kettlebell-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 39865
+  },
+  "fx-hip-band-donkey-kick": {
+   "source": "template:donkey_kick",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.92,
+   "bytes": 29388
+  },
+  "fx-wide-stance-stretch-down": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 29531
+  },
+  "fx-landmine-t-bar-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.33,
+   "bytes": 42279
+  },
+  "fx-kettlebell-hold": {
+   "source": "template:hold",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 12547
+  },
+  "fx-alternating-side-leg-swing": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27651
+  },
+  "fx-dumbbell-unilateral-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 25541
+  },
+  "fx-slam-ball-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.5,
+   "bytes": 33352
+  },
+  "fx-dumbbell-single-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.46,
+   "bytes": 30411
+  },
+  "fx-band-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.58,
+   "bytes": 35703
+  },
+  "fx-inhale-exhale": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 3.0,
+   "bytes": 27646
+  },
+  "fx-kb-goblet-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-06",
+   "seconds": 2.29,
+   "bytes": 27083
+  }
+ }
+}
