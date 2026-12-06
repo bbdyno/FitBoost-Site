@@ -210,5 +210,15 @@
  "用照片填寫體組成": "record#body",
  "體組成結果單文字辨識": "record#body",
  "能看動作影片嗎": "routines#exercise-list",
- "動作示範影片": "routines#exercise-list"
+ "動作示範影片": "routines#exercise-list",
+ "能出聲幫我數次數嗎": "record#rep-count",
+ "計數器": "record#rep-count",
+ "忘記結束訓練了": "record#finish",
+ "關掉螢幕也有語音提示嗎": "record#voice",
+ "訓練中加入熱身組": "record#sets",
+ "訓練評分是什麼": "stats#score",
+ "訓練階段 累計訓練天數": "stats#score",
+ "關閉重新開始提醒": "settings#notifications",
+ "沒有網路能用嗎": "start#account",
+ "設定第一次訓練的日子": "start#first-run"
 }

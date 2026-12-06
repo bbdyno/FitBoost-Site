@@ -1,14 +1,15 @@
-<section id="first-run" data-ask="安装后要做什么|第一次打开应用|怎么开始使用|一开始要填什么|在初次引导中回到上一个问题" data-keys="第一次 安装 开始 引导 初次引导 个人资料 我的信息 昵称 性别 出生年份 身高 体重 经验 目标 深蹲 地点 次数 没有的器械 返回 上一步">
+<section id="first-run" data-ask="安装后要做什么|第一次打开应用|怎么开始使用|一开始要填什么|在初次引导中回到上一个问题|设定第一次训练的日子|第一次训练什么时候做" data-keys="第一次 安装 开始 引导 初次引导 个人资料 我的信息 昵称 性别 出生年份 身高 体重 经验 目标 深蹲 地点 次数 没有的器械 返回 上一步 第一次训练 什么时候 明天 马上 以后 日程">
 <h2>第一次打开时</h2>
-<p class="lead">翻过三页介绍，再一页一页选好个人信息、主要项目和经验、训练目标，就可以开始记录了。主要项目包含力量时还多一页。</p>
+<p class="lead">翻过三页介绍，再一页一页选好个人信息、主要项目和经验、训练目标和第一次训练的日子，就可以开始记录了。主要项目包含力量时还多一页。没有注册或付费页面。</p>
 <ol class="steps">
 <li>翻过三页介绍，在最后一页点击 {{> onboardingStart}}。</li>
 <li>在 {{" obProfileTitle}} 一页一次填好昵称、性别、出生年份、身高和体重。出生年份、身高和体重点各自那一行来选择。</li>
 <li>在{{> obModeTitle}}中选择{{> trainingMixStrength}}、{{> trainingMixHybrid}}或{{> trainingMixRunning}}，并在同一页下方选择训练经验（{{> trainingMixRunning}}时为跑步经验）。主要项目包含跑步且练过的话，还可以在它下面填写最近的跑步成绩，没有就留空。主要项目只决定先显示什么，力量和跑步的功能都能用，之后可以在<a href="#mix">{{> trainingMixTitle}}</a>中更改。</li>
-<li>选择<a href="#goal">训练目标</a>。接近主要项目的目标排在前面，列表上方会显示所选目标的默认值（{{> obGoalFxProgram}}、{{> obGoalFxCardio}}、{{> obGoalDiet}}）。{{> trainingMixRunning}}到这里结束。</li>
+<li>选择<a href="#goal">训练目标</a>。接近主要项目的目标排在前面，列表上方会显示所选目标的默认值（{{> obGoalFxProgram}}、{{> obGoalFxCardio}}、{{> obGoalDiet}}）。</li>
 <li>主要项目包含力量时还多一页。选了 {{> obExpShortFirst}} 的人选择在哪里训练和每周几次（在健身房时还要选 {{> gymMissingTitle}}），并得到按所选目标生成的第一个例行。练过的人填写预估的深蹲 1RM，不知道就点 {{> notSure}} 或 {{> obSquatFromLift}}。</li>
+<li>在最后一页 {{" obFirstTitle}} 中，从 {{> obFirstNow}}（首页会准备好今天的训练）、明天的某个时间（到时提醒）、{{> obFirstLater}}（不提醒）中选择。选明天会在那个时间加一项日程，并请求通知权限。没有例行训练的人会得到不限项目的第一次训练日程，开始时与从首页开始的流程相同。</li>
 </ol>
-<p>每个问题页都可以用左上角的 {{> actionBack}} 按钮回到上一页修改，已选的值会保留。在最后一页点 {{> onboardingStart}} 即完成。这些信息用于推荐重量和估算消耗的热量。重量单位（kg 或 lb）跟随设备的地区设置，之后可以<a href="settings.html#units">在设置中更改</a>。</p>
+<p>每个问题页都可以用左上角的 {{> actionBack}} 按钮回到上一页修改，已选的值会保留。在最后一页点 {{> onboardingStart}} 即完成，之后也不会弹出付费页面。只有点到锁定的功能时才会打开订阅页面。如果推迟了第一次训练，会在选定日期的第二天提醒一次（<a href="settings.html#notifications">{{> setNotifyComeback}}</a>）。这些信息用于推荐重量和估算消耗的热量。重量单位（kg 或 lb）跟随设备的地区设置，之后可以<a href="settings.html#units">在设置中更改</a>。</p>
 </section>
 
 <section id="goal" data-ask="在哪里更改训练目标|想把目标改成减脂|力量和增肌怎么选|设定目标后有什么变化" data-keys="目标 训练目标 力量 增肌 减脂 减肥 增肌减脂 肌肉耐力 混合训练 体能 健康 更改">
@@ -37,10 +38,11 @@
 <p>主要项目和<a href="#goal">训练目标</a>是两回事。目标是你想要什么（增肌、减脂等），主要项目是你做什么。1.9.0 及以前的力量模式和跑步模式已经取消。第一次打开 1.9.1 时，会按你以前用的模式设定一次主要项目，并在 {{> tabToday}} 显示一次 {{" oneAppNotice}}。</p>
 </section>
 
-<section id="account" data-ask="需要注册吗|需要创建账户吗|在哪里登录|我的记录保存在哪里" data-keys="注册 账户 账号 登录 密码 保存 服务器">
+<section id="account" data-ask="需要注册吗|需要创建账户吗|在哪里登录|我的记录保存在哪里|没有网络能用吗|离线也能记录吗" data-keys="注册 账户 账号 登录 密码 保存 服务器 网络 联网 离线 断网 流量 无线 飞行模式">
 <h2>不需要账户</h2>
-<p class="lead">无需注册或登录。记录保存在这台设备上。</p>
-<p>昵称可在 {{> tabMe > menuAccountPill > editProfile}} 中修改。记录不会发送到我们的服务器，为了在设备丢失时也能保住记录，请使用<a href="sync.html#sync">设备间同步</a>或<a href="sync.html#backup">备份文件</a>。</p>
+<p class="lead">无需注册或登录。记录保存在这台设备上，断网时也能记录训练。</p>
+<p>昵称可在 {{> tabMe > menuAccountPill > editProfile}} 中修改。记录不会发送到我们的服务器，为了在设备丢失时也能保住记录，请使用<a href="sync.html#sync">设备间同步</a>或<a href="sync.html#backup">备份文件</a>。同步免费，iPhone 和 iPad 使用你自己的 iCloud，Android 使用你自己的 Google 云端硬盘。</p>
+<p>记录每组、休息计时、语音提示和应用内置的动作视频都无需联网。只有同步、下载还没看过的动作视频、地图、Garmin Connect、购买订阅这类与外部交换数据的功能才需要网络。训练中切到其他应用或应用被关闭，回来后进行中的训练仍然保留。</p>
 </section>
 
 <section id="tabs" data-ask="画面结构是怎样的|底部有哪些标签|东西都在哪里|标签变了|菜单标签去哪了|今天页的快捷入口是什么|显示今天休息|首页的分组在哪里" data-keys="标签 标签页 画面 结构 今天 计划 比赛 记录 我的 首页 统计 教练 菜单 分析 本周 分组 分区 快捷入口 五个 休息日 今天休息 恢复地图 结构条 分段线 今年 齿轮 ipad duo 两栏 2.0.0 改版">

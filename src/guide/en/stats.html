@@ -42,3 +42,14 @@
 
 <p>Run share cards and the editor are covered in <a href="sharing.html">Sharing and customizing</a>.</p>
 </section>
+
+<section id="score" data-ask="What is the workout score|How is the score calculated|What are training stages|How are total training days counted|It says I reached a new stage" data-keys="workout score score 100 points training stage stage total training days medal trend average basis level">
+<h2>Workout score and training stages</h2>
+<p class="lead">Each finished workout gets a {{> workoutScoreTitle}} from 0 to 100, and the days you've trained add up to your {{> trainingRankTitle}}.</p>
+<ul>
+<li>{{> workoutScoreTitle}}: shown on the workout summary and run results. It picks only the items that fit that workout (planned sets completed, versus last time, planned distance or time, target pace, and so on), averages them with equal weight, and shows each value with its basis.</li>
+<li>{{> workoutScoreTrend}}: in the {{> sectionStrength}} and {{> sectionRunning}} sections of {{> tabRecord > recordsViewAnalysis}}, see your last eight scores and their average.</li>
+<li>{{> trainingRankTitle}}: seven stages based on the number of days you finished a workout ({{> trainingRankDays}}), counting strength, circuits, and runs alike. Two workouts on one day count as one day. See your stage and the days to the next one at the top of the {{> todayWeek}} screen in {{> tabToday}}, and a line at the top of the finish screen on the day you move up.</li>
+</ul>
+<p>Scores and stages aren't stored; they're recounted from your log each time, so editing or deleting a past workout updates them. Stage thresholds are app rules based on time spent training, not research. Both are free.</p>
+</section>

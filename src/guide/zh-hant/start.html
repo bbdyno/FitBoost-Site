@@ -1,14 +1,15 @@
-<section id="first-run" data-ask="安裝後要做什麼|第一次開啟 App|怎麼開始使用|一開始要填什麼|在初次引導中回到上一個問題" data-keys="第一次 安裝 開始 引導 初次引導 個人資料 我的資訊 暱稱 性別 出生年份 身高 體重 經驗 目標 深蹲 地點 次數 沒有的器材 返回 上一步">
+<section id="first-run" data-ask="安裝後要做什麼|第一次開啟 App|怎麼開始使用|一開始要填什麼|在初次引導中回到上一個問題|設定第一次訓練的日子|第一次訓練什麼時候做" data-keys="第一次 安裝 開始 引導 初次引導 個人資料 我的資訊 暱稱 性別 出生年份 身高 體重 經驗 目標 深蹲 地點 次數 沒有的器材 返回 上一步 第一次訓練 什麼時候 明天 馬上 以後 日程">
 <h2>第一次開啟時</h2>
-<p class="lead">翻過三頁介紹，再一頁一頁選好個人資訊、主要項目和經驗、訓練目標，就可以開始記錄了。主要項目包含力量時還多一頁。</p>
+<p class="lead">翻過三頁介紹，再一頁一頁選好個人資訊、主要項目和經驗、訓練目標和第一次訓練的日子，就可以開始記錄了。主要項目包含力量時還多一頁。沒有註冊或付費頁面。</p>
 <ol class="steps">
 <li>翻過三頁介紹，在最後一頁點選 {{> onboardingStart}}。</li>
 <li>在 {{" obProfileTitle}} 一頁一次填好暱稱、性別、出生年份、身高和體重。出生年份、身高和體重點選各自那一行來選擇。</li>
 <li>在{{> obModeTitle}}中選擇{{> trainingMixStrength}}、{{> trainingMixHybrid}}或{{> trainingMixRunning}}，並在同一頁下方選擇訓練經驗（{{> trainingMixRunning}}時為跑步經驗）。主要項目包含跑步且練過的話，還可以在它下面填寫最近的跑步成績，沒有就留空。主要項目只決定先顯示什麼，力量和跑步的功能都能用，之後可以在<a href="#mix">{{> trainingMixTitle}}</a>中更改。</li>
-<li>選擇<a href="#goal">訓練目標</a>。接近主要項目的目標排在前面，列表上方會顯示所選目標的預設值（{{> obGoalFxProgram}}、{{> obGoalFxCardio}}、{{> obGoalDiet}}）。{{> trainingMixRunning}}到這裡結束。</li>
+<li>選擇<a href="#goal">訓練目標</a>。接近主要項目的目標排在前面，列表上方會顯示所選目標的預設值（{{> obGoalFxProgram}}、{{> obGoalFxCardio}}、{{> obGoalDiet}}）。</li>
 <li>主要項目包含力量時還多一頁。選了 {{> obExpShortFirst}} 的人選擇在哪裡訓練和每週幾次（在健身房時還要選 {{> gymMissingTitle}}），並得到依所選目標產生的第一個例行。練過的人填寫預估的深蹲 1RM，不知道就點選 {{> notSure}} 或 {{> obSquatFromLift}}。</li>
+<li>在最後一頁 {{" obFirstTitle}} 中，從 {{> obFirstNow}}（首頁會準備好今天的訓練）、明天的某個時間（到時提醒）、{{> obFirstLater}}（不提醒）中選擇。選明天會在那個時間加一項日程，並請求通知權限。沒有例行訓練的人會得到不限項目的第一次訓練日程，開始時與從首頁開始的流程相同。</li>
 </ol>
-<p>每個問題頁都可以用左上角的 {{> actionBack}} 按鈕回到上一頁修改，已選的值會保留。在最後一頁點選 {{> onboardingStart}} 即完成。這些資訊用於推薦重量和估算消耗的熱量。重量單位（kg 或 lb）跟隨裝置的地區設定，之後可以<a href="settings.html#units">在設定中更改</a>。</p>
+<p>每個問題頁都可以用左上角的 {{> actionBack}} 按鈕回到上一頁修改，已選的值會保留。在最後一頁點選 {{> onboardingStart}} 即完成，之後也不會跳出付費頁面。只有點到鎖定的功能時才會開啟訂閱頁面。如果延後了第一次訓練，會在選定日期的隔天提醒一次（<a href="settings.html#notifications">{{> setNotifyComeback}}</a>）。這些資訊用於推薦重量和估算消耗的熱量。重量單位（kg 或 lb）跟隨裝置的地區設定，之後可以<a href="settings.html#units">在設定中更改</a>。</p>
 </section>
 
 <section id="goal" data-ask="在哪裡更改訓練目標|想把目標改成減脂|力量和增肌怎麼選|設定目標後有什麼變化" data-keys="目標 訓練目標 力量 增肌 減脂 減肥 增肌減脂 肌肉耐力 混合訓練 體能 健康 更改">
@@ -37,10 +38,11 @@
 <p>主要項目和<a href="#goal">訓練目標</a>是兩回事。目標是你想要什麼（增肌、減脂等），主要項目是你做什麼。1.9.0 及以前的力量模式和跑步模式已經取消。第一次開啟 1.9.1 時，會按你以前用的模式設定一次主要項目，並在 {{> tabToday}} 顯示一次 {{" oneAppNotice}}。</p>
 </section>
 
-<section id="account" data-ask="需要註冊嗎|需要建立帳戶嗎|在哪裡登入|我的記錄儲存在哪裡" data-keys="註冊 帳戶 帳號 登入 密碼 儲存 伺服器">
+<section id="account" data-ask="需要註冊嗎|需要建立帳戶嗎|在哪裡登入|我的記錄儲存在哪裡|沒有網路能用嗎|離線也能記錄嗎" data-keys="註冊 帳戶 帳號 登入 密碼 儲存 伺服器 網路 連網 離線 斷網 行動數據 無線 飛航模式">
 <h2>不需要帳戶</h2>
-<p class="lead">無需註冊或登入。記錄儲存在這台裝置上。</p>
-<p>暱稱可在 {{> tabMe > menuAccountPill > editProfile}} 中修改。記錄不會傳送到我們的伺服器，為了在裝置丟失時也能保住記錄，請使用<a href="sync.html#sync">裝置間同步</a>或<a href="sync.html#backup">備份檔案</a>。</p>
+<p class="lead">無需註冊或登入。記錄儲存在這台裝置上，斷網時也能記錄訓練。</p>
+<p>暱稱可在 {{> tabMe > menuAccountPill > editProfile}} 中修改。記錄不會傳送到我們的伺服器，為了在裝置丟失時也能保住記錄，請使用<a href="sync.html#sync">裝置間同步</a>或<a href="sync.html#backup">備份檔案</a>。同步免費，iPhone 和 iPad 使用你自己的 iCloud，Android 使用你自己的 Google 雲端硬碟。</p>
+<p>記錄每組、休息計時、語音提示和 App 內建的動作影片都不需要連網。只有同步、下載還沒看過的動作影片、地圖、Garmin Connect、購買訂閱這類與外部交換資料的功能才需要網路。訓練中切到其他 App 或 App 被關閉，回來後進行中的訓練仍然保留。</p>
 </section>
 
 <section id="tabs" data-ask="畫面結構是怎樣的|底部有哪些標籤|東西都在哪裡|標籤變了|選單標籤去哪了|今天頁的快捷入口是什麼|顯示今天休息|首頁的分組在哪裡" data-keys="標籤 分頁 畫面 結構 今天 計畫 比賽 紀錄 記錄 我的 首頁 統計 教練 選單 分析 本週 分組 分區 快捷入口 五個 休息日 今天休息 恢復地圖 結構條 分段線 今年 齒輪 ipad duo 兩欄 2.0.0 改版">

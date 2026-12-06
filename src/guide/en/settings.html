@@ -37,9 +37,10 @@
 <p>To keep the screen from turning off mid-workout, turn on {{> setKeepAwake}} in {{> settingsGeneral}}. Set how much the weight steps up in {{> setWeightStep}} under {{> settingsKeyboard}}.</p>
 </section>
 
-<section id="notifications" data-ask="Get workout reminders|Scheduled workout reminders|Turn off notifications" data-keys="notifications push reminders schedule timer alerts permission">
+<section id="notifications" data-ask="Get workout reminders|Scheduled workout reminders|Turn off notifications|Turn off comeback reminders|I got a reminder after a week off" data-keys="notifications push reminders schedule timer alerts permission comeback restart week off">
 <h2>Notifications</h2>
-<p class="lead">Turn {{> setNotifyBackgroundTimer}} and {{> setNotifySchedule}} on or off in {{> tabMe > setAppSettings > settingsNotification}}.</p>
+<p class="lead">Turn {{> setNotifySchedule}} and {{> setNotifyComeback}} on or off in {{> tabMe > setAppSettings > settingsNotification}}. {{> setBackgroundTimer}} is turned on or off in <a href="#rest-timer">rest timer settings</a>.</p>
+<p>{{> setNotifyComeback}} sends one reminder if you put off the first workout you set during setup, or if you log nothing for a week. It's on by default, comes only to devices where you've allowed notifications, and opens {{> tabToday}} when tapped. The reminders are scheduled on your device.</p>
 <p>If notifications don't arrive, check that FitBoost notifications are allowed in your device settings.</p>
 </section>
 

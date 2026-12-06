@@ -37,9 +37,10 @@
 <p>운동 중 화면이 꺼지지 않게 하려면 {{> settingsGeneral}}의 {{> setKeepAwake}}를 켭니다. 무게를 몇 단위씩 올릴지는 {{> settingsKeyboard}}의 {{> setWeightStep}}에서 정합니다.</p>
 </section>
 
-<section id="notifications" data-ask="운동 알림 받기|운동 일정 알림|알림 끄기" data-keys="알림 푸시 일정 리마인더 타이머 알림 권한">
+<section id="notifications" data-ask="운동 알림 받기|운동 일정 알림|알림 끄기|다시 시작 알림 끄기|일주일 쉬었더니 알림이 와요" data-keys="알림 푸시 일정 리마인더 타이머 알림 권한 다시시작 복귀 쉬었더니 일주일">
 <h2>알림</h2>
-<p class="lead">{{> tabMe > setAppSettings > settingsNotification}}에서 {{> setNotifyBackgroundTimer}}와 {{> setNotifySchedule}}을 켜고 끕니다.</p>
+<p class="lead">{{> tabMe > setAppSettings > settingsNotification}}에서 {{> setNotifySchedule}}과 {{> setNotifyComeback}}을 켜고 끕니다. {{> setBackgroundTimer}}은 <a href="#rest-timer">휴식 타이머 설정</a>에서 켜고 끕니다.</p>
+<p>{{> setNotifyComeback}}은 처음 안내에서 정한 첫 운동을 미뤘거나 일주일 동안 운동을 적지 않았을 때 한 번씩 알리고, 처음부터 켜져 있습니다. 알림을 허락한 기기에만 오고, 누르면 {{> tabToday}}이 열립니다. 알림은 기기 안에서 잡습니다.</p>
 <p>알림이 오지 않으면 기기 설정에서 FitBoost 알림이 허용되어 있는지 확인하세요.</p>
 </section>
 

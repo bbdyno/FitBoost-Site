@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#overview">分析タブで見られること</a></li><li><a href="#recovery">筋肉の回復マップ</a></li><li><a href="#balance">筋力バランス</a></li><li><a href="#weight-guide">スマート重量ガイド</a></li><li><a href="#weekly-report">週間コーチングレポート PRO</a></li><li><a href="#share">記録カードの共有</a></li></ol></nav>
+<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#overview">分析タブで見られること</a></li><li><a href="#recovery">筋肉の回復マップ</a></li><li><a href="#balance">筋力バランス</a></li><li><a href="#weight-guide">スマート重量ガイド</a></li><li><a href="#weekly-report">週間コーチングレポート PRO</a></li><li><a href="#share">記録カードの共有</a></li><li><a href="#score">ワークアウトスコアとトレーニング段階</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>分析タブで見られること</h2>
 <p class="lead"><span class="ui"><b>記録</b></span>の上で<span class="ui"><b>分析</b></span>を選び、<span class="ui"><b>筋トレ</b></span>・<span class="ui"><b>ランニング</b></span>・<span class="ui"><b>からだ</b></span>のセクションを選びます。2.0.0で統計タブがここに移りました。<span class="ui"><b>筋トレ</b></span>には、いちばん上に今週のボリュームと先週と比べたひとことが大きく表示され、その下に筋肉の回復、筋力バランス、ボリュームの推移が順に並んでいます。</p>
@@ -68,7 +68,7 @@
 <section class="g-sec" id="recovery">
 <h2>筋肉の回復マップ</h2>
 <p class="lead">部位ごとの回復具合を体の図で表示します。無料です。</p>
-<p>余裕を4回以下しか残さなかったきついセットを数え、主働筋は1セット、一緒に使った筋肉は0.5セットとして入れます。<a href="health.html#what">ヘルスケア</a>から取り込んだ睡眠が6時間より短いと回復を遅めに見積もります。痛むところは<span class="ui"><b>痛みを記録</b></span>で記録できます。<span class="ui"><b>筋肉の回復マップ</b></span>画面の<span class="ui"><b>今日の体調で新しく組む</b></span>で、回復していない部位を避けた<a href="routines.html#today-builder">今日の筋トレ</a>を組みます。</p>
+<p>余裕を4回以下しか残さなかったきついセットを数え、主働筋は1セット、一緒に使った筋肉は0.5セットとして入れます。<a href="health.html#what">ヘルスケア</a>から取り込んだ睡眠が6時間より短いと回復を遅めに見積もります。痛むところは<span class="ui"><b>痛みを記録</b></span>で記録できます。<span class="ui"><b>筋肉の回復マップ</b></span>画面の<span class="ui"><b>今日の運動を作る</b></span>で、回復していない部位を避けた<a href="routines.html#today-builder">今日の筋トレ</a>を組みます。</p>
 </section>
 
 <section class="g-sec" id="balance">
@@ -95,6 +95,17 @@
 <p>1回のワークアウトをテキストで送るには、<span class="ui"><b>記録</b></span>で記録の⋯ → <span class="ui"><b>共有用にコピー</b></span>を使います。</p>
 
 <p>ランの共有カードと編集画面は<a href="sharing.html">記録の共有とカスタマイズ</a>にあります。</p>
+</section>
+
+<section class="g-sec" id="score">
+<h2>ワークアウトスコアとトレーニング段階</h2>
+<p class="lead">終えたワークアウトごとに<span class="ui"><b>ワークアウトスコア</b></span>を0〜100で付け、トレーニングした日を数えて<span class="ui"><b>トレーニング段階</b></span>を表示します。</p>
+<ul>
+<li><span class="ui"><b>ワークアウトスコア</b></span>：ワークアウトのまとめとランの結果にあります。その記録に合う項目（予定したセットの完了、前回比、予定の距離・時間、目標ペースなど）だけを選んで同じ重みで平均し、項目ごとに値と根拠を示します。</li>
+<li><span class="ui"><b>ワークアウトスコアの推移</b></span>：<span class="ui"><b>記録</b> → <b>分析</b></span>の<span class="ui"><b>筋トレ</b></span>・<span class="ui"><b>ランニング</b></span>の区分で、最近8回のスコアと平均を見ます。</li>
+<li><span class="ui"><b>トレーニング段階</b></span>：筋トレ・サーキット・ランを問わず、ワークアウトを終えた日数（<span class="ui"><b>累計トレーニング日数</b></span>）で7段階に分けます。同じ日の2回は1日です。<span class="ui"><b>今日</b></span>の<span class="ui"><b>今週</b></span>画面の一番上で今の段階と次の段階までの残り日数を見て、段階が上がった日は終了画面の一番上に1行が出ます。</li>
+</ul>
+<p>スコアと段階は保存せず、記録からその都度数え直します。過去の記録を直したり削除したりすると一緒に変わります。段階の境目は研究ではなく、アプリが決めた利用期間の段階です。どちらも無料です。</p>
 </section>
 <nav class="g-pager" aria-label="ほかのトピック"><a class="g-pager__prev" href="assessment.html"><small>前へ</small>動作評価</a><a class="g-pager__next" href="body.html"><small>次へ</small>体組成と心肺フィットネス</a></nav>
 <p class="g-contact">解決しない場合は <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a> までご連絡ください。機種とアプリのバージョンを添えていただくと早く確認できます。</p>

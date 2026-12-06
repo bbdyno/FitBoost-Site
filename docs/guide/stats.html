@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ol><li><a href="#overview">분석 칸에서 보는 것</a></li><li><a href="#recovery">근육 회복 지도</a></li><li><a href="#balance">근력 균형</a></li><li><a href="#weight-guide">스마트 중량 가이드</a></li><li><a href="#weekly-report">주간 코칭 리포트 PRO</a></li><li><a href="#share">기록 카드 공유</a></li></ol></nav>
+<nav class="g-toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ol><li><a href="#overview">분석 칸에서 보는 것</a></li><li><a href="#recovery">근육 회복 지도</a></li><li><a href="#balance">근력 균형</a></li><li><a href="#weight-guide">스마트 중량 가이드</a></li><li><a href="#weekly-report">주간 코칭 리포트 PRO</a></li><li><a href="#share">기록 카드 공유</a></li><li><a href="#score">운동 점수와 훈련 단계</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>분석 칸에서 보는 것</h2>
 <p class="lead"><span class="ui"><b>기록</b></span> 위쪽에서 <span class="ui"><b>분석</b></span>을 고르고 <span class="ui"><b>근력</b></span>·<span class="ui"><b>달리기</b></span>·<span class="ui"><b>몸</b></span> 구획을 고릅니다. 2.0.0에서 통계 탭이 이 칸으로 옮겨 왔습니다. <span class="ui"><b>근력</b></span>에는 맨 위에 이번 주 볼륨과 지난주에 견준 한 줄이 크게 보이고, 그 아래 근육 회복, 근력 균형, 볼륨 추세가 차례로 있습니다.</p>
@@ -68,7 +68,7 @@
 <section class="g-sec" id="recovery">
 <h2>근육 회복 지도</h2>
 <p class="lead">부위마다 얼마나 회복됐는지 몸 그림으로 보여 줍니다. 무료입니다.</p>
-<p>여유를 4회 이하로 남긴 힘든 세트를 세어, 주동근은 한 세트, 함께 쓴 근육은 반 세트로 넣습니다. <a href="health.html#what">건강 앱</a>에서 가져온 수면이 6시간보다 짧으면 회복을 늦게 잡습니다. 아픈 곳은 <span class="ui"><b>통증 기록</b></span>으로 남길 수 있습니다. <span class="ui"><b>근육 회복 지도</b></span> 화면의 <span class="ui"><b>오늘 몸 상태로 새로 짜기</b></span>로 덜 풀린 부위를 피한 <a href="routines.html#today-builder">오늘 근력 운동</a>을 짭니다.</p>
+<p>여유를 4회 이하로 남긴 힘든 세트를 세어, 주동근은 한 세트, 함께 쓴 근육은 반 세트로 넣습니다. <a href="health.html#what">건강 앱</a>에서 가져온 수면이 6시간보다 짧으면 회복을 늦게 잡습니다. 아픈 곳은 <span class="ui"><b>통증 기록</b></span>으로 남길 수 있습니다. <span class="ui"><b>근육 회복 지도</b></span> 화면의 <span class="ui"><b>오늘 운동 만들기</b></span>로 덜 풀린 부위를 피한 <a href="routines.html#today-builder">오늘 근력 운동</a>을 짭니다.</p>
 </section>
 
 <section class="g-sec" id="balance">
@@ -95,6 +95,17 @@
 <p>한 번의 운동을 글로 보내려면 <span class="ui"><b>기록</b></span>에서 기록의 ⋯ → <span class="ui"><b>공유용 복사</b></span>를 씁니다.</p>
 
 <p>달리기 기록 카드와 꾸미기 편집기는 <a href="sharing.html">기록 공유와 꾸미기</a>에 있습니다.</p>
+</section>
+
+<section class="g-sec" id="score">
+<h2>운동 점수와 훈련 단계</h2>
+<p class="lead">끝낸 운동마다 <span class="ui"><b>운동 점수</b></span>를 0~100으로 매기고, 운동한 날을 세어 <span class="ui"><b>훈련 단계</b></span>를 보여 줍니다.</p>
+<ul>
+<li><span class="ui"><b>운동 점수</b></span>: 운동 요약과 달리기 결과에 있습니다. 그 기록에 맞는 항목(계획한 세트 완료, 지난번 대비, 계획 거리·시간, 목표 페이스 등)만 골라 같은 비중으로 평균하고, 항목마다 값과 근거를 적습니다.</li>
+<li><span class="ui"><b>운동 점수 추이</b></span>: <span class="ui"><b>기록</b> → <b>분석</b></span>의 <span class="ui"><b>근력</b></span>·<span class="ui"><b>달리기</b></span> 구획에서 최근 여덟 번의 점수와 평균을 봅니다.</li>
+<li><span class="ui"><b>훈련 단계</b></span>: 근력·서킷·달리기를 가리지 않고 운동을 끝낸 날 수(<span class="ui"><b>누적 운동일</b></span>)로 일곱 단계를 가릅니다. 같은 날 두 번은 하루입니다. <span class="ui"><b>오늘</b></span>의 <span class="ui"><b>이번 주</b></span> 화면 맨 위에서 지금 단계와 다음 단계까지 남은 날을 보고, 단계가 오른 날에는 끝 화면 맨 위에 한 줄이 뜹니다.</li>
+</ul>
+<p>점수와 단계는 따로 저장하지 않고 기록에서 그때그때 다시 셉니다. 지난 기록을 고치거나 지우면 함께 바뀝니다. 단계 경계는 연구가 아니라 앱이 정한 사용 기간 단계입니다. 둘 다 무료입니다.</p>
 </section>
 <nav class="g-pager" aria-label="다른 주제"><a class="g-pager__prev" href="assessment.html"><small>이전</small>움직임 평가</a><a class="g-pager__next" href="body.html"><small>다음</small>체성분과 심폐 체력</a></nav>
 <p class="g-contact">그래도 해결되지 않으면 <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a>으로 보내 주세요. 기기 종류와 앱 버전을 함께 적어 주시면 빨리 찾을 수 있습니다.</p>

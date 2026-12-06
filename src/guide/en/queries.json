@@ -211,5 +211,15 @@
  "fill body composition from a photo": "record#body",
  "body composition printout": "record#body",
  "Can I watch an exercise video": "routines#exercise-list",
- "exercise motion demo": "routines#exercise-list"
+ "exercise motion demo": "routines#exercise-list",
+ "Can it count my reps out loud": "record#rep-count",
+ "rep counter": "record#rep-count",
+ "I forgot to finish my workout": "record#finish",
+ "voice coach with the screen off": "record#voice",
+ "add a warm-up set mid-workout": "record#sets",
+ "What is the workout score": "stats#score",
+ "training stage total training days": "stats#score",
+ "turn off comeback reminders": "settings#notifications",
+ "Can I use it without internet": "start#account",
+ "pick a day for my first workout": "start#first-run"
 }

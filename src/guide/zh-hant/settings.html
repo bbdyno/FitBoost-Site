@@ -37,9 +37,10 @@
 <p>想在訓練中保持螢幕常亮，請開啟 {{> settingsGeneral}} 的 {{> setKeepAwake}}。重量每次增加多少，在 {{> settingsKeyboard}} 的 {{> setWeightStep}} 中設定。</p>
 </section>
 
-<section id="notifications" data-ask="接收訓練提醒|訓練計畫提醒|關閉通知" data-keys="通知 推送 日程 提醒 計時 權限">
+<section id="notifications" data-ask="接收訓練提醒|訓練計畫提醒|關閉通知|關閉重新開始提醒|休息一週後收到了通知" data-keys="通知 推送 日程 提醒 計時 權限 重新開始 回歸 一週 休息">
 <h2>通知</h2>
-<p class="lead">在 {{> tabMe > setAppSettings > settingsNotification}} 中開關 {{> setNotifyBackgroundTimer}} 和 {{> setNotifySchedule}}。</p>
+<p class="lead">在 {{> tabMe > setAppSettings > settingsNotification}} 中開關 {{> setNotifySchedule}} 和 {{> setNotifyComeback}}。{{> setBackgroundTimer}} 在<a href="#rest-timer">休息計時設定</a>中開關。</p>
+<p>{{> setNotifyComeback}} 會在你延後了初次引導中定下的第一次訓練、或一週沒有記錄訓練時各提醒一次，預設開啟。只傳給允許通知的裝置，點開會進入{{> tabToday}}。通知在裝置內安排。</p>
 <p>收不到通知時，請在裝置設定中確認已允許 FitBoost 的通知。</p>
 </section>
 

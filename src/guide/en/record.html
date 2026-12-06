@@ -9,13 +9,16 @@
 <p>You can also start a routine straight from {{> tabPlan > homeMyRoutines}}, or go to {{> tabRecord > histAddWorkout > workoutStart}}. To build a new one from your recovery, time, and place instead of a routine, pick {{> todayBuilderEntry}} from the ⋯ next to {{> actionStart}} (<a href="routines.html#today-builder">{{> todayBuilderTitle}}</a>).</p>
 </section>
 
-<section id="sets" data-ask="How do I log a set|Check off a set|Mark warm-up or drop sets|Set a different rest for one set" data-keys="set sets check complete weight reps warm-up warmup drop failure grip set type">
+<section id="sets" data-ask="How do I log a set|Check off a set|Mark warm-up or drop sets|Set a different rest for one set|Add a warm-up set mid-workout|What is the suggested weight line" data-keys="set sets check complete weight reps warm-up warmup drop failure grip set type warm-up chip estimate suggested weight train at">
 <h2>Logging sets</h2>
 <p class="lead">Enter the weight and reps, then tap the check on the set row to finish that set.</p>
 <ul>
 <li>The weight and reps of the set you're on are shown large, and the − and + buttons beside them change them one step at a time. Tap a number to edit it in detail.</li>
 <li>To finish them all at once, tap {{> completeAllSets}}.</li>
 <li>Tap the set number to open the set details. Choose the set type (warm-up, drop, failure, and more), grip, effort, and a rest time for that set only.</li>
+<li>For an exercise you've logged before, a line such as “From your history: 82.5 kg for 5 reps · RIR 2” sits under the big weight and reps. Free shows the closest of 3, 5, 8, or 10 reps to the set you're on; PRO shows the exact rep count. Tap it to open {{> smartWeightGuide}}. The <a href="coach.html#next-weight">in-workout coach</a> that resets your next weight after every set is PRO.</li>
+<li>Tap the exercise's {{> warmupChip}} chip to add warm-up sets. With no warm-ups yet, it adds steps up to your working weight; otherwise it adds one set after the last warm-up. It's free for everyone (planning warm-ups in routines ahead of time and auto-fill are PRO+).</li>
+<li>To have reps counted out loud, tap <a href="#rep-count">{{> repCountChip}}</a>.</li>
 <li>To add drop or back-off sets, or plan the remaining sets at once, see <a href="#drop-backoff">Drop sets, back-off sets, and set plans</a>.</li>
 </ul>
 </section>
@@ -71,7 +74,7 @@
 <p>Switching machines changes unfinished sets to that machine's weights. Records, auto progression and weight guidance count only the same machine's history; muscle recovery, weekly sets and volume combine all machines. With several gyms, each gym remembers its own last machine. Deleting a machine keeps its records and shows them with {{> gearNone}}. See each machine's last sets and best in {{> gearSectionTitle}} on the exercise detail. Watches show the machine name under the exercise name.</p>
 </section>
 
-<section id="finish" data-ask="How do I finish a workout|Difference between finish and end|How do I save my workout|I finished but my workout is missing" data-keys="finish end done save complete summary rating notes missing lost">
+<section id="finish" data-ask="How do I finish a workout|Difference between finish and end|How do I save my workout|I finished but my workout is missing|I forgot to finish my workout|My workout lasted hours by mistake" data-keys="finish end done save complete summary rating notes missing lost forgot forgotten last set duration hours still open">
 <h2>Finishing a workout</h2>
 <p class="lead">Your workout is saved only when you tap {{> finishWorkout}} at the bottom.</p>
 <ol class="steps">
@@ -80,6 +83,7 @@
 <li>If you started from a routine, choose whether to save your changes to the routine.</li>
 <li>On the summary, review volume, time, and muscles used, and add a rating and {{> workoutNotes}}.</li>
 </ol>
+<p>If you finish more than an hour after your last set with nothing logged since, the finish sheet shows {{> finishAtLastSetSwitch}} turned on ({{> finishAtLastLogSwitch}} if you only logged cardio). Save with it on and the workout ends at your last set, so only that time goes to your log, summary, and health app; turn it off to end now. If the workout stays open an hour after your last set, you get one {{" notifOpenWorkoutTitle}} notification. It never asks or notifies during a run your phone or watch is tracking. Finishing on Apple Watch, Galaxy Watch, or Garmin asks the same.</p>
 <p class="tip">{{> workoutFinish}} in the top menu discards the workout. If you see {{" endThisWorkout}} {{" currentRecordWonTBeSaved}}, cancel and tap {{> finishWorkout}} instead.</p>
 </section>
 
@@ -114,8 +118,19 @@
 <p>For notes you'll keep coming back to, like form cues, open the exercise in {{> homeExerciseList}} and use {{> addExerciseNote}}. You can attach photos or videos and pin notes to the top. See every note in {{> tabMe > menuAllMemos}}.</p>
 </section>
 
-<section id="voice" data-ask="Can it read my next set out loud|voice cue when rest ends|turn on voice coach|ten seconds left announcement" data-keys="voice audio spoken coach rest next set record earphones">
+<section id="voice" data-ask="Can it read my next set out loud|voice cue when rest ends|turn on voice coach|ten seconds left announcement|Does voice coach work with the screen off|Voice cues while listening to music" data-keys="voice audio spoken coach rest next set record earphones music screen off locked background other app">
 <h2>Voice coach for lifts</h2>
 <p class="lead">With it on, your next set's weight and reps are read out at 10 seconds left and when rest ends, and new records are called out.</p>
-<p>Turn it on in {{> tabMe > setAppSettings > setVoiceCoach}}. The first time you rest, a one-row offer also appears above Done. It speaks only while the app is open; otherwise you get a notification. Watches buzz once at 10 seconds.</p>
+<p>Turn it on in {{> tabMe > setAppSettings > setVoiceCoach}}. It's free. The first time you rest, a one-row offer also appears above Done. It speaks over your music without pausing it, and lowers the music while speaking only if {{> circuitSettingDuck}} is on. It keeps talking with the screen off or another app open; if your device can't keep the app running, you get a notification as before. Watches buzz once at 10 seconds.</p>
+</section>
+
+<section id="rep-count" data-ask="Can it count my reps out loud|What is count reps aloud|Count reps to a tempo|rep counter" data-keys="count reps aloud rep counter counting tempo beat numbers spoken each side pill">
+<h2>Counting reps out loud</h2>
+<p class="lead">Tap the {{> repCountChip}} pill on the exercise card and it counts your reps out loud to that exercise's tempo, stopping at the set's rep count. It's free.</p>
+<ol class="steps">
+<li>On an exercise logged by weight and reps, tap {{> repCountChip}} before your set.</li>
+<li>It says you're about to start, calls the start three seconds later, then counts 1, 2… at the end of each lift.</li>
+<li>At the target it says you're done and stops. You finish the set yourself.</li>
+</ol>
+<p>The tempo matches the motion demo's lowering, pause, and lifting. Change the reps with − and + while counting and it counts to the new number; tap the pill again or finish the set to stop. For one-side-at-a-time exercises it counts the other side after the first. Timed exercises like planks and moves where you set the speed, such as jump rope or swings, have no pill. It speaks over your music and keeps counting to the end with the screen off or another app open (it stops if your device can't keep the app running). A tip points at the pill the first time you see it.</p>
 </section>

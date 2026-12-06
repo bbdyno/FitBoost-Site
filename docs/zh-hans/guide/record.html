@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#start-workout">开始训练</a></li><li><a href="#sets">记录每组</a></li><li><a href="#drop-backoff">递减组、回退组与组安排</a></li><li><a href="#effort">记录每组强度</a></li><li><a href="#rest-timer">休息计时</a></li><li><a href="#exercise-menu">动作菜单</a></li><li><a href="#gear">按器械分别记录</a></li><li><a href="#finish">结束训练</a></li><li><a href="#past">记录已完成的训练</a></li><li><a href="#edit">编辑或删除过去的记录</a></li><li><a href="#body">记录体重和照片</a></li><li><a href="#notes">备注</a></li><li><a href="#voice">力量训练语音提示</a></li></ol></nav>
+<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#start-workout">开始训练</a></li><li><a href="#sets">记录每组</a></li><li><a href="#drop-backoff">递减组、回退组与组安排</a></li><li><a href="#effort">记录每组强度</a></li><li><a href="#rest-timer">休息计时</a></li><li><a href="#exercise-menu">动作菜单</a></li><li><a href="#gear">按器械分别记录</a></li><li><a href="#finish">结束训练</a></li><li><a href="#past">记录已完成的训练</a></li><li><a href="#edit">编辑或删除过去的记录</a></li><li><a href="#body">记录体重和照片</a></li><li><a href="#notes">备注</a></li><li><a href="#voice">力量训练语音提示</a></li><li><a href="#rep-count">语音计数</a></li></ol></nav>
 <section class="g-sec" id="start-workout">
 <h2>开始训练</h2>
 <p class="lead">在 <span class="ui"><b>今天</b></span> 最上方今天训练的下面点击 <span class="ui"><b>开始</b></span>。没有例行训练时会以空白训练开始，可以自由记录。</p>
@@ -60,7 +60,7 @@
 <li>想换一个例行训练，点 <span class="ui"><b>开始</b></span> 旁的 ⋯ 选择 <span class="ui"><b>选择例行训练</b></span>。</li>
 <li>添加动作并记录每组。</li>
 </ol>
-<p>也可以从 <span class="ui"><b>计划</b> → <b>我的例行</b></span> 直接开始例行训练，或通过 <span class="ui"><b>记录</b> → <b>添加训练记录</b> → <b>开始训练</b></span> 开始。想不用例行训练、按当天的恢复、时间和地点重新安排，可在 <span class="ui"><b>开始</b></span> 旁的 ⋯ 中选择 <span class="ui"><b>按今天的身体状态重新安排</b></span>（<a href="routines.html#today-builder"><span class="ui"><b>生成今日训练</b></span></a>）。</p>
+<p>也可以从 <span class="ui"><b>计划</b> → <b>我的例行</b></span> 直接开始例行训练，或通过 <span class="ui"><b>记录</b> → <b>添加训练记录</b> → <b>开始训练</b></span> 开始。想不用例行训练、按当天的恢复、时间和地点重新安排，可在 <span class="ui"><b>开始</b></span> 旁的 ⋯ 中选择 <span class="ui"><b>生成今日训练</b></span>（<a href="routines.html#today-builder"><span class="ui"><b>生成今日训练</b></span></a>）。</p>
 </section>
 
 <section class="g-sec" id="sets">
@@ -70,6 +70,9 @@
 <li>当前要做的这一组的重量和次数会大字显示，用旁边的 − ＋ 按钮一格一格地调整。点数字可以详细修改。</li>
 <li>想一次全部完成，点 <span class="ui"><b>完成所有组</b></span>。</li>
 <li>点组号会打开该组的详细编辑。可以设置组类型（热身、递减、力竭等）、握法、强度和这一组单独的休息时间。</li>
+<li>以前记录过的动作，大字重量和次数下方会显示一行，例如“按以往记录：5次建议重量 82.5kg · RIR 2”。免费版取 3、5、8、10 次中最接近当前组次数的一项，PRO 按当前次数给出重量。点它会打开 <span class="ui"><b>智能重量指南</b></span>。每组结束后重新调整下一组重量的<a href="coach.html#next-weight">训练中教练</a>属于 PRO。</li>
+<li>点动作的 <span class="ui"><b>热身</b></span> 标签即可加入热身组。还没有热身组时，会加入逐步升到正式重量的几组；已有热身组时，在最后一组热身后再加一组。所有人都能免费使用（在例行训练中预先安排热身、自动填写属于 PRO+）。</li>
+<li>想让应用出声数次数，点<a href="#rep-count"><span class="ui"><b>语音计数</b></span></a>。</li>
 <li>想添加递减组、回退组，或一次安排剩下的组，请看<a href="#drop-backoff">递减组、回退组与组安排</a>。</li>
 </ul>
 </section>
@@ -134,6 +137,7 @@
 <li>如果是从例行训练开始的，选择是否把改动同步到例行训练。</li>
 <li>在总结页查看训练量、时长和用到的肌肉，并留下评分和 <span class="ui"><b>训练备注</b></span>。</li>
 </ol>
+<p>如果最后一组之后超过 1 小时没有任何记录再结束，结束面板会显示已打开的 <span class="ui"><b>在最后一组时结束</b></span>（只记录了有氧、没有力量组时为 <span class="ui"><b>在最后一次记录时结束</b></span>）。保持打开并保存，训练就按最后一组的时间结束，记录、总结和健康应用里只记入这段时间；关闭则按现在的时间结束。训练一直开着、最后一组之后满 1 小时时，会收到一次 <q class="say">训练还没有结束</q> 通知。用手机或手表测量跑步时既不询问也不通知。在 Apple Watch、Galaxy Watch、Garmin 上结束时也会同样询问。</p>
 <p class="tip">顶部菜单的 <span class="ui"><b>不保存并结束</b></span> 会直接丢弃训练。看到 <q class="say">要结束训练吗？</q><q class="say">当前记录将不会保存。</q> 时请取消，改点 <span class="ui"><b>完成训练</b></span>。</p>
 </section>
 
@@ -171,7 +175,18 @@
 <section class="g-sec" id="voice">
 <h2>力量训练语音提示</h2>
 <p class="lead">开启后，会在休息剩 10 秒和结束时读出下一组的重量和次数，创新纪录时也会提醒。</p>
-<p>在<span class="ui"><b>我的</b> → <b>应用设置</b> → <b>力量训练语音提示</b></span>中开启。第一次休息时，完成按钮上方也会出现一行开启提示。只在打开应用时播报，应用在后台时用通知提醒。手表会在剩 10 秒时短振一次。</p>
+<p>在<span class="ui"><b>我的</b> → <b>应用设置</b> → <b>力量训练语音提示</b></span>中开启，免费。第一次休息时，完成按钮上方也会出现一行开启提示。播报会叠加在其他应用的音乐上，不会让音乐暂停；只有打开 <span class="ui"><b>提示音时降低音乐音量</b></span> 时，播报期间才会调低音乐。关掉屏幕或打开其他应用也会继续播报；设备无法让应用保持运行时，和以前一样用通知提醒。手表会在剩 10 秒时短振一次。</p>
+</section>
+
+<section class="g-sec" id="rep-count">
+<h2>语音计数</h2>
+<p class="lead">点动作卡片上的 <span class="ui"><b>语音计数</b></span>，会按该动作的节奏出声数次数，数到当前组的次数就停。免费。</p>
+<ol class="steps">
+<li>在按重量和次数记录的动作中，做这一组之前点 <span class="ui"><b>语音计数</b></span>。</li>
+<li>先提示马上开始，3 秒后报开始，之后每次举起完成就数 1、2……</li>
+<li>到达目标次数时报结束并停止。这一组由你自己完成。</li>
+</ol>
+<p>节奏与动作视频的下放、停顿、举起相同。计数中用 − ＋ 改次数，会数到改后的次数；再点一次或完成这一组就会停止。单侧动作数完一侧后接着数另一侧。平板支撑这类按时间记录的动作，以及跳绳、摆动这类自己决定快慢的动作没有这个按钮。计数叠加在音乐上播报，关掉屏幕或打开其他应用也会数到最后（设备无法让应用保持运行时会停止）。第一次看到时会有一个指向按钮的提示气泡。</p>
 </section>
 <nav class="g-pager" aria-label="其他主题"><a class="g-pager__prev" href="running.html"><small>上一篇</small>跑步</a><a class="g-pager__next" href="routines.html"><small>下一篇</small>例行训练与计划</a></nav>
 <p class="g-contact">仍未解决？请发送邮件至 <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a>，并附上设备型号和应用版本。</p>

@@ -42,3 +42,14 @@
 
 <p>달리기 기록 카드와 꾸미기 편집기는 <a href="sharing.html">기록 공유와 꾸미기</a>에 있습니다.</p>
 </section>
+
+<section id="score" data-ask="운동 점수는 뭔가요|점수는 어떻게 매기나요|훈련 단계는 뭔가요|누적 운동일은 어떻게 세나요|단계가 올랐다고 떠요" data-keys="운동점수 점수 100점 만점 훈련단계 단계 누적 운동일 메달 추이 평균 근거">
+<h2>운동 점수와 훈련 단계</h2>
+<p class="lead">끝낸 운동마다 {{> workoutScoreTitle}}를 0~100으로 매기고, 운동한 날을 세어 {{> trainingRankTitle}}를 보여 줍니다.</p>
+<ul>
+<li>{{> workoutScoreTitle}}: 운동 요약과 달리기 결과에 있습니다. 그 기록에 맞는 항목(계획한 세트 완료, 지난번 대비, 계획 거리·시간, 목표 페이스 등)만 골라 같은 비중으로 평균하고, 항목마다 값과 근거를 적습니다.</li>
+<li>{{> workoutScoreTrend}}: {{> tabRecord > recordsViewAnalysis}}의 {{> sectionStrength}}·{{> sectionRunning}} 구획에서 최근 여덟 번의 점수와 평균을 봅니다.</li>
+<li>{{> trainingRankTitle}}: 근력·서킷·달리기를 가리지 않고 운동을 끝낸 날 수({{> trainingRankDays}})로 일곱 단계를 가릅니다. 같은 날 두 번은 하루입니다. {{> tabToday}}의 {{> todayWeek}} 화면 맨 위에서 지금 단계와 다음 단계까지 남은 날을 보고, 단계가 오른 날에는 끝 화면 맨 위에 한 줄이 뜹니다.</li>
+</ul>
+<p>점수와 단계는 따로 저장하지 않고 기록에서 그때그때 다시 셉니다. 지난 기록을 고치거나 지우면 함께 바뀝니다. 단계 경계는 연구가 아니라 앱이 정한 사용 기간 단계입니다. 둘 다 무료입니다.</p>
+</section>

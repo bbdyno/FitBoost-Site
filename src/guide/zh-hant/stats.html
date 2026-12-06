@@ -42,3 +42,14 @@
 
 <p>跑步分享卡片和裝飾編輯器見<a href="sharing.html">紀錄分享與裝飾</a>。</p>
 </section>
+
+<section id="score" data-ask="訓練評分是什麼|評分怎麼算|訓練階段是什麼|累計訓練天數怎麼算|提示升到了新階段" data-keys="訓練評分 評分 分數 100分 滿分 訓練階段 階段 累計 訓練天數 獎牌 趨勢 平均 依據">
+<h2>訓練評分與訓練階段</h2>
+<p class="lead">每次完成的訓練都會得到 0–100 的{{> workoutScoreTitle}}，並依訓練過的天數顯示{{> trainingRankTitle}}。</p>
+<ul>
+<li>{{> workoutScoreTitle}}：顯示在訓練總結和跑步結果中。只挑選適合這次紀錄的項目（計畫組數完成度、與上次相比、計畫距離或時間、目標配速等），以相同權重平均，並逐項寫出數值和依據。</li>
+<li>{{> workoutScoreTrend}}：在{{> tabRecord > recordsViewAnalysis}}的{{> sectionStrength}}、{{> sectionRunning}}分區檢視最近 8 次評分和平均值。</li>
+<li>{{> trainingRankTitle}}：不分力量、循環、跑步，依完成訓練的天數（{{> trainingRankDays}}）分為七個階段。同一天練兩次算一天。在{{> tabToday}}的{{> todayWeek}}頁面頂部檢視目前階段和距下一階段還差幾天；升階段的那天，結束頁面頂部會顯示一行。</li>
+</ul>
+<p>評分和階段不另外儲存，每次都從紀錄重新計算，修改或刪除過去的紀錄會一起變化。階段的分界不是研究結論，而是 App 設定的使用時長階段。兩者都免費。</p>
+</section>

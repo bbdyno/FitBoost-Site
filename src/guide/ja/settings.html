@@ -37,9 +37,10 @@
 <p>ワークアウト中に画面が消えないようにするには、{{> settingsGeneral}}の{{> setKeepAwake}}をオンにします。重量をいくつずつ上げるかは{{> settingsKeyboard}}の{{> setWeightStep}}で決めます。</p>
 </section>
 
-<section id="notifications" data-ask="ワークアウトの通知を受け取りたい|ワークアウト予定の通知|通知をオフにしたい" data-keys="通知 プッシュ 予定 リマインダー タイマー 権限">
+<section id="notifications" data-ask="ワークアウトの通知を受け取りたい|ワークアウト予定の通知|通知をオフにしたい|再開のお知らせをオフにしたい|1週間休んだら通知が来た" data-keys="通知 プッシュ 予定 リマインダー タイマー 権限 再開 復帰 休んだ 1週間">
 <h2>通知</h2>
-<p class="lead">{{> tabMe > setAppSettings > settingsNotification}}で{{> setNotifyBackgroundTimer}}と{{> setNotifySchedule}}をオン・オフします。</p>
+<p class="lead">{{> tabMe > setAppSettings > settingsNotification}}で{{> setNotifySchedule}}と{{> setNotifyComeback}}をオン・オフします。{{> setBackgroundTimer}}は<a href="#rest-timer">休憩タイマーの設定</a>でオン・オフします。</p>
+<p>{{> setNotifyComeback}}は、最初の案内で決めた最初のワークアウトを先延ばしにしたときや、1週間ワークアウトを記録しなかったときに一度ずつ知らせ、最初からオンになっています。通知を許可した端末にだけ届き、タップすると{{> tabToday}}が開きます。通知は端末の中で予約します。</p>
 <p>通知が届かないときは、端末の設定でFitBoostの通知が許可されているか確認してください。</p>
 </section>
 

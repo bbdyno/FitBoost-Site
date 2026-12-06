@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#overview">分析欄能看到什麼</a></li><li><a href="#recovery">肌肉恢復圖</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#weight-guide">智慧重量指南</a></li><li><a href="#weekly-report">每週教練報告 PRO</a></li><li><a href="#share">分享記錄卡片</a></li></ol></nav>
+<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#overview">分析欄能看到什麼</a></li><li><a href="#recovery">肌肉恢復圖</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#weight-guide">智慧重量指南</a></li><li><a href="#weekly-report">每週教練報告 PRO</a></li><li><a href="#share">分享記錄卡片</a></li><li><a href="#score">訓練評分與訓練階段</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>分析欄能看到什麼</h2>
 <p class="lead">在 <span class="ui"><b>記錄</b></span> 上方選擇 <span class="ui"><b>分析</b></span>，再選擇<span class="ui"><b>力量</b></span>、<span class="ui"><b>跑步</b></span>、<span class="ui"><b>身體</b></span>分區。2.0.0 把統計頁移到了這一欄。<span class="ui"><b>力量</b></span>最上方大字顯示本週訓練量和與上週對比的一行，下面依次是肌肉恢復、力量平衡和訓練量趨勢。</p>
@@ -68,7 +68,7 @@
 <section class="g-sec" id="recovery">
 <h2>肌肉恢復圖</h2>
 <p class="lead">用人體圖顯示各部位的恢復程度。免費。</p>
-<p>統計餘力不超過 4 次的高強度組，主要肌肉算一組，協同肌算半組。如果從<a href="health.html#what">健康 App</a>讀取的睡眠少於 6 小時，會把恢復估算得慢一些。疼痛的地方可以用 <span class="ui"><b>記錄疼痛</b></span> 記錄。用 <span class="ui"><b>肌肉恢復地圖</b></span> 畫面中的 <span class="ui"><b>按今天的身體狀態重新安排</b></span>，可以避開尚未恢復的部位安排<a href="routines.html#today-builder">今天的力量訓練</a>。</p>
+<p>統計餘力不超過 4 次的高強度組，主要肌肉算一組，協同肌算半組。如果從<a href="health.html#what">健康 App</a>讀取的睡眠少於 6 小時，會把恢復估算得慢一些。疼痛的地方可以用 <span class="ui"><b>記錄疼痛</b></span> 記錄。用 <span class="ui"><b>肌肉恢復地圖</b></span> 畫面中的 <span class="ui"><b>產生今日訓練</b></span>，可以避開尚未恢復的部位安排<a href="routines.html#today-builder">今天的力量訓練</a>。</p>
 </section>
 
 <section class="g-sec" id="balance">
@@ -95,6 +95,17 @@
 <p>想用文字分享一次訓練，可在 <span class="ui"><b>記錄</b></span> 中點該記錄的 ⋯ → <span class="ui"><b>複製以分享</b></span>。</p>
 
 <p>跑步分享卡片和裝飾編輯器見<a href="sharing.html">紀錄分享與裝飾</a>。</p>
+</section>
+
+<section class="g-sec" id="score">
+<h2>訓練評分與訓練階段</h2>
+<p class="lead">每次完成的訓練都會得到 0–100 的<span class="ui"><b>訓練評分</b></span>，並依訓練過的天數顯示<span class="ui"><b>訓練階段</b></span>。</p>
+<ul>
+<li><span class="ui"><b>訓練評分</b></span>：顯示在訓練總結和跑步結果中。只挑選適合這次紀錄的項目（計畫組數完成度、與上次相比、計畫距離或時間、目標配速等），以相同權重平均，並逐項寫出數值和依據。</li>
+<li><span class="ui"><b>訓練評分趨勢</b></span>：在<span class="ui"><b>記錄</b> → <b>分析</b></span>的<span class="ui"><b>力量</b></span>、<span class="ui"><b>跑步</b></span>分區檢視最近 8 次評分和平均值。</li>
+<li><span class="ui"><b>訓練階段</b></span>：不分力量、循環、跑步，依完成訓練的天數（<span class="ui"><b>累計訓練天數</b></span>）分為七個階段。同一天練兩次算一天。在<span class="ui"><b>今天</b></span>的<span class="ui"><b>本週</b></span>頁面頂部檢視目前階段和距下一階段還差幾天；升階段的那天，結束頁面頂部會顯示一行。</li>
+</ul>
+<p>評分和階段不另外儲存，每次都從紀錄重新計算，修改或刪除過去的紀錄會一起變化。階段的分界不是研究結論，而是 App 設定的使用時長階段。兩者都免費。</p>
 </section>
 <nav class="g-pager" aria-label="其他主題"><a class="g-pager__prev" href="assessment.html"><small>上一篇</small>動作評估</a><a class="g-pager__next" href="body.html"><small>下一篇</small>體組成與心肺適能</a></nav>
 <p class="g-contact">仍未解決？請寄信至 <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a>，並附上裝置型號和 App 版本。</p>

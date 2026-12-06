@@ -210,5 +210,15 @@
  "用照片填写体成分": "record#body",
  "体成分结果单文字识别": "record#body",
  "能看动作视频吗": "routines#exercise-list",
- "动作示范视频": "routines#exercise-list"
+ "动作示范视频": "routines#exercise-list",
+ "能出声帮我数次数吗": "record#rep-count",
+ "计数器": "record#rep-count",
+ "忘记结束训练了": "record#finish",
+ "关掉屏幕也有语音提示吗": "record#voice",
+ "训练中加入热身组": "record#sets",
+ "训练评分是什么": "stats#score",
+ "训练阶段 累计训练日": "stats#score",
+ "关闭重新开始提醒": "settings#notifications",
+ "没有网络能用吗": "start#account",
+ "设定第一次训练的日子": "start#first-run"
 }

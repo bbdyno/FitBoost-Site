@@ -218,5 +218,15 @@
  "체성분 결과지 찍어서 기록": "record#body",
  "인바디 종이 스캔": "record#body",
  "운동 동작 영상 볼 수 있나요": "routines#exercise-list",
- "운동 자세 영상": "routines#exercise-list"
+ "운동 자세 영상": "routines#exercise-list",
+ "횟수를 소리로 세 주나요": "record#rep-count",
+ "반복 횟수 카운트": "record#rep-count",
+ "운동 끝내기를 깜빡했어요": "record#finish",
+ "화면 꺼도 음성 안내": "record#voice",
+ "운동 중에 웜업 세트 넣기": "record#sets",
+ "운동 점수는 뭔가요": "stats#score",
+ "훈련 단계 누적 운동일": "stats#score",
+ "다시 시작 알림 끄기": "settings#notifications",
+ "인터넷 없이 쓸 수 있나요": "start#account",
+ "첫 운동 날짜 정하기": "start#first-run"
 }

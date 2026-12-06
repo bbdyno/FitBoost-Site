@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "Next set.<br>How much?",
-    "lede": "Finish a set, log how hard it was, and FitBoost works out your next weight. Your workout records are free, with no cap.",
+    "lede": "Finish a set, log how hard it was, and FitBoost works out your next weight (PRO). Start right away with no sign-up or payment screen, and keep free workout records with no cap.",
     "tagRir": "2 reps left in the tank",
     "tagNext": "Next set",
     "tagRest": "Rest"
@@ -38,7 +38,7 @@
     },
     "s2": {
       "title": "Rest that fits",
-      "body": "The harder that set was, the longer you rest. A notification calls you back."
+      "body": "The harder that set was, the longer you rest. A notification calls you back, and the free voice coach reads your next set over your music without pausing it."
     },
     "s3": {
       "title": "Knows when you're done",
@@ -208,7 +208,7 @@
     },
     "sets": {
       "title": "Warm-ups, drops, back-offs and supersets",
-      "body": "Plan warm-up sets apart from working sets, and get suggested weights and reps for every drop and back-off set. Pair two exercises as a superset, and log planks in seconds.",
+      "body": "Plan warm-up sets apart from working sets, and add warm-ups mid-workout for free. Get suggested weights and reps for every drop and back-off set. Pair two exercises as a superset, log planks in seconds, and tap Count aloud to have reps counted to a tempo.",
       "pair": "Pull-up + Dip",
       "plank": "Plank"
     },
@@ -242,7 +242,7 @@
     },
     "sync": {
       "title": "Sync across devices",
-      "body": "No sign-up needed. iCloud or Google Drive keeps your devices in sync, for free.",
+      "body": "No sign-up needed. iCloud or Google Drive keeps your devices in sync, for free. Records live on your device, so you can log workouts offline, and a workout in progress stays put when you switch to another app.",
       "file": "Backup file"
     },
     "units": {
@@ -269,7 +269,7 @@
   "watch": {
     "label": "Watch",
     "title": "Finish the set on your wrist.",
-    "body": "Finish a set and pick the effort. The rest timer starts, and a tap on your wrist says when it's time to go. Timed moves like planks show in seconds, and you can adjust them right on the watch.",
+    "body": "Finish a set and pick the effort. The rest timer starts, and a tap on your wrist says when it's time to go. Timed moves like planks show in seconds, and you can adjust them right on the watch. The Apple Watch, Galaxy Watch and Garmin apps are all free.",
     "rest": "Rest",
     "next": "Next",
     "effort": "Reps left?",
@@ -279,7 +279,7 @@
   "lib": {
     "label": "Exercise library",
     "title": "All 1,690 exercises come with a picture and a guide.",
-    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included."
+    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included. 1,166 exercises have mannequin motion demos that shade the muscles they work, for free."
   },
   "price": {
     "label": "Pricing",
@@ -290,10 +290,10 @@
       "price": "$0",
       "items": [
         "Unlimited workout records",
-        "1,690 exercises with guides",
+        "1,690 exercises with guides, 1,166 motion demos",
         "Recovery map and pain notes",
         "Program builder, today's workout builder",
-        "Drop and back-off sets with a set plan",
+        "Drop and back-off sets with a set plan, warm-ups added mid-workout",
         "Plate calculator",
         "Device sync and backup files",
         "Run tracking, pace zones, my courses",
@@ -301,6 +301,9 @@
         "Body composition trend, filling body records from a result sheet photo, cardio fitness tests, Garmin Connect linking",
         "Share cards, editor layouts, stickers and saving to Photos",
         "Movement assessment tests, results and result cards",
+        "Voice coach for lifts and counting reps aloud",
+        "Apple Watch, Galaxy Watch and Garmin apps",
+        "Workout score and training stages",
         "3 routines, 5 custom exercises"
       ]
     },
@@ -323,7 +326,7 @@
       ]
     },
     "plus": {
-      "price": "$5.99/mo or $44.99/yr",
+      "price": "$5.99/mo or from $39.99/yr",
       "inc": "Everything in PRO, plus",
       "items": [
         "Block-periodized program",
@@ -342,7 +345,7 @@
   },
   "end": {
     "title": "Start with<br>today's set.",
-    "body": "No sign-up. Use it in Korean, English, Japanese, Simplified Chinese or Traditional Chinese."
+    "body": "No sign-up, no payment screen. Use it in Korean, English, Japanese, Simplified Chinese or Traditional Chinese."
   },
   "guide": {
     "title": "User Guide",

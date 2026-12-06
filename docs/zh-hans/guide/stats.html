@@ -51,7 +51,7 @@
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#overview">分析栏能看到什么</a></li><li><a href="#recovery">肌肉恢复图</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#weight-guide">智能重量指南</a></li><li><a href="#weekly-report">每周教练报告 PRO</a></li><li><a href="#share">分享记录卡片</a></li></ol></nav>
+<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#overview">分析栏能看到什么</a></li><li><a href="#recovery">肌肉恢复图</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#weight-guide">智能重量指南</a></li><li><a href="#weekly-report">每周教练报告 PRO</a></li><li><a href="#share">分享记录卡片</a></li><li><a href="#score">训练评分与训练阶段</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>分析栏能看到什么</h2>
 <p class="lead">在 <span class="ui"><b>记录</b></span> 上方选择 <span class="ui"><b>分析</b></span>，再选择<span class="ui"><b>力量</b></span>、<span class="ui"><b>跑步</b></span>、<span class="ui"><b>身体</b></span>分区。2.0.0 把统计页移到了这一栏。<span class="ui"><b>力量</b></span>最上方大字显示本周训练量和与上周对比的一行，下面依次是肌肉恢复、力量平衡和训练量趋势。</p>
@@ -68,7 +68,7 @@
 <section class="g-sec" id="recovery">
 <h2>肌肉恢复图</h2>
 <p class="lead">用人体图显示各部位的恢复程度。免费。</p>
-<p>统计余力不超过 4 次的高强度组，主要肌肉算一组，协同肌算半组。如果从<a href="health.html#what">健康应用</a>读取的睡眠少于 6 小时，会把恢复估算得慢一些。疼痛的地方可以用 <span class="ui"><b>记录疼痛</b></span> 记录。用 <span class="ui"><b>肌肉恢复地图</b></span> 画面中的 <span class="ui"><b>按今天的身体状态重新安排</b></span>，可以避开尚未恢复的部位安排<a href="routines.html#today-builder">今天的力量训练</a>。</p>
+<p>统计余力不超过 4 次的高强度组，主要肌肉算一组，协同肌算半组。如果从<a href="health.html#what">健康应用</a>读取的睡眠少于 6 小时，会把恢复估算得慢一些。疼痛的地方可以用 <span class="ui"><b>记录疼痛</b></span> 记录。用 <span class="ui"><b>肌肉恢复地图</b></span> 画面中的 <span class="ui"><b>生成今日训练</b></span>，可以避开尚未恢复的部位安排<a href="routines.html#today-builder">今天的力量训练</a>。</p>
 </section>
 
 <section class="g-sec" id="balance">
@@ -95,6 +95,17 @@
 <p>想用文字分享一次训练，可在 <span class="ui"><b>记录</b></span> 中点该记录的 ⋯ → <span class="ui"><b>复制以分享</b></span>。</p>
 
 <p>跑步分享卡片和装饰编辑器见<a href="sharing.html">记录分享与装饰</a>。</p>
+</section>
+
+<section class="g-sec" id="score">
+<h2>训练评分与训练阶段</h2>
+<p class="lead">每次完成的训练都会得到 0–100 的<span class="ui"><b>训练评分</b></span>，并按训练过的天数显示<span class="ui"><b>训练阶段</b></span>。</p>
+<ul>
+<li><span class="ui"><b>训练评分</b></span>：显示在训练总结和跑步结果中。只挑选适合这次记录的项目（计划组数完成度、与上次相比、计划距离或时间、目标配速等），按相同权重平均，并逐项写出数值和依据。</li>
+<li><span class="ui"><b>训练评分趋势</b></span>：在<span class="ui"><b>记录</b> → <b>分析</b></span>的<span class="ui"><b>力量</b></span>、<span class="ui"><b>跑步</b></span>分区查看最近 8 次评分和平均值。</li>
+<li><span class="ui"><b>训练阶段</b></span>：不分力量、循环、跑步，按完成训练的天数（<span class="ui"><b>累计训练天数</b></span>）分为七个阶段。同一天练两次算一天。在<span class="ui"><b>今天</b></span>的<span class="ui"><b>本周</b></span>页面顶部查看当前阶段和距下一阶段还差几天；升阶段的那天，结束页面顶部会显示一行。</li>
+</ul>
+<p>评分和阶段不单独保存，每次都从记录重新计算，修改或删除过去的记录会一起变化。阶段的分界不是研究结论，而是应用设定的使用时长阶段。两者都免费。</p>
 </section>
 <nav class="g-pager" aria-label="其他主题"><a class="g-pager__prev" href="assessment.html"><small>上一篇</small>动作评估</a><a class="g-pager__next" href="body.html"><small>下一篇</small>体成分与心肺适能</a></nav>
 <p class="g-contact">仍未解决？请发送邮件至 <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a>，并附上设备型号和应用版本。</p>
