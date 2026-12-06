@@ -332,10 +332,11 @@ h3 .pro { font-size: 13px; }
 @media (max-width: 900px) {
   .recov { height: 260vh; }
   .recov__stick { align-items: flex-start; padding-top: 72px; }
-  .recov__grid { grid-template-columns: 1fr; gap: 10px; }
+  /* 칸을 글자 폭에 맞춰 넓히지 않는다. 390 폭에서 시계 줄이 칸을 377px로 밀어 화면이 옆으로 5px 밀렸다. */
+  .recov__grid { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .recov h2 { font-size: clamp(28px, 7vw, 40px); }
   .recov .lede, .recov__pain { display: none; }
-  .recov__clock { margin-top: 14px; }
+  .recov__clock { margin-top: 14px; flex-wrap: wrap; }
   .recov__h { font-size: 64px; }
   .legend { margin-top: 8px; }
   .bodies { height: calc(100vh - 360px); min-height: 300px; }
