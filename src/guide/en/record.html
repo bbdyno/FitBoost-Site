@@ -6,7 +6,7 @@
 <li>To use a different routine, tap ⋯ next to {{> actionStart}} and pick {{> chooseRoutine}}.</li>
 <li>Add exercises and log your sets.</li>
 </ol>
-<p>You can also start a routine straight from {{> tabPlan > homeMyRoutines}}, or go to {{> tabRecord > histAddWorkout > workoutStart}}.</p>
+<p>You can also start a routine straight from {{> tabPlan > homeMyRoutines}}, or go to {{> tabRecord > histAddWorkout > workoutStart}}. To build a new one from your recovery, time, and place instead of a routine, pick {{> todayBuilderEntry}} from the ⋯ next to {{> actionStart}} (<a href="routines.html#today-builder">{{> todayBuilderTitle}}</a>).</p>
 </section>
 
 <section id="sets" data-ask="How do I log a set|Check off a set|Mark warm-up or drop sets|Set a different rest for one set" data-keys="set sets check complete weight reps warm-up warmup drop failure grip set type">
@@ -101,10 +101,11 @@
 </ul>
 </section>
 
-<section id="body" data-ask="How do I log my body weight|Track weight changes|Take progress photos|Log body fat" data-keys="body weight bodyweight body fat muscle mass progress photo photos inbody">
+<section id="body" data-ask="How do I log my body weight|Track weight changes|Take progress photos|Log body fat|Fill in my InBody results from a photo of the sheet|Can I scan my body composition printout" data-keys="body weight bodyweight body fat muscle mass progress photo photos inbody result sheet printout paper scan camera text recognition ocr autofill fill fat mass fat-free mass body water visceral fat basal metabolic rate bmr phase angle extracellular water">
 <h2>Body weight and photos</h2>
-<p class="lead">In the {{> body}} tab of {{> tabRecord}}, use {{> histAddBody}} to log weight, body fat, and skeletal muscle mass, and see your body composition trend.</p>
+<p class="lead">In the {{> body}} tab of {{> tabRecord}}, use {{> histAddBody}} to log weight, body fat, and skeletal muscle mass (a body composition result sheet can fill them from a photo), and see your body composition trend.</p>
 <p>The top of the {{> body}} tab shows your latest weight in large type with the change from last time. Progress photos go in the {{> photos}} tab with {{> histAddPhoto}}. Your logged weight is used for strength-to-bodyweight levels, cardio calorie estimates, and nutrition targets. Body composition results can be <a href="tools.html#inbody">imported from a file</a> or <a href="body.html#health-body">read from the health app</a>, and the per-device trend is in the <a href="body.html#composition">body composition trend</a>.</p>
+<p>If you have a body composition result sheet, tap {{> bodyScanSheet}} under the date in the {{> histAddBody}} screen, then take a photo or choose one from your library. The text is read on the device, and whichever of weight, skeletal muscle mass, body fat percentage, fat mass, fat-free mass, total body water, visceral fat level, basal metabolic rate, phase angle, and ECW/TBW ratio it finds go into the fields. It reads sheets in Korean, English, Japanese, and Chinese (Simplified and Traditional), and it's free. Check and correct the values, then tap {{> actionSave}} to make it a record. The photo never leaves your device and isn't kept as a record. If nothing is read, you'll see {{" bodyScanNothing}} On devices that can't read text, you'll see {{" bodyScanUnsupported}}</p>
 </section>
 
 <section id="notes" data-ask="Where do I add notes|Notes about my form|See all my notes in one place|Attach a photo or video" data-keys="notes note memo photo video form pin all memos">

@@ -201,5 +201,12 @@
  "大会中にウォッチが振動する": "running#race-day",
  "キロ表示でラップを押す": "running#race-day",
  "器具ごとに重量を分けて記録": "record#gear",
- "マシンのメーカーで重さが違う": "record#gear"
+ "マシンのメーカーで重さが違う": "record#gear",
+ "今日の体調でメニューを組む": "routines#today-builder",
+ "ルーティンなしで今日のメニュー": "routines#today-builder",
+ "回復していない部位を避けて筋トレ": "routines#today-builder",
+ "今日の運動を作る": "routines#today-builder",
+ "InBodyの結果用紙を撮影": "record#body",
+ "体組成の結果用紙を写真で入力": "record#body",
+ "結果用紙の文字認識": "record#body"
 }

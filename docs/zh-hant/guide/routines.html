@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>例行訓練與計畫 | FitBoost</title>
-<meta name="description" content="建立例行訓練、生成適合自己的計畫、使用動作列表。">
+<meta name="description" content="建立例行訓練、依當天身體狀態產生今日訓練、生成適合自己的計畫、使用動作列表。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="目前位置"><a href="./">使用指南</a></nav>
 <h1>例行訓練與計畫</h1>
-<p class="g-lede">建立例行訓練、生成適合自己的計畫、使用動作列表。</p>
+<p class="g-lede">建立例行訓練、依當天身體狀態產生今日訓練、生成適合自己的計畫、使用動作列表。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜尋指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜尋指南"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#create">建立例行訓練</a></li><li><a href="#manage">編輯、複製、刪除例行訓練</a></li><li><a href="#auto-increase">自動加重 PRO</a></li><li><a href="#builder">生成適合我的計畫</a></li><li><a href="#programs">跟練現成計畫</a></li><li><a href="#custom-exercise">自訂動作</a></li><li><a href="#exercise-list">動作列表與動作指南</a></li><li><a href="#share">用檔案收發例行訓練</a></li></ol></nav>
+<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#create">建立例行訓練</a></li><li><a href="#manage">編輯、複製、刪除例行訓練</a></li><li><a href="#auto-increase">自動加重 PRO</a></li><li><a href="#today-builder">產生今日訓練</a></li><li><a href="#builder">生成適合我的計畫</a></li><li><a href="#programs">跟練現成計畫</a></li><li><a href="#custom-exercise">自訂動作</a></li><li><a href="#exercise-list">動作列表與動作指南</a></li><li><a href="#share">用檔案收發例行訓練</a></li></ol></nav>
 <section class="g-sec" id="create">
 <h2>建立例行訓練</h2>
 <p class="lead">在 <span class="ui"><b>計畫</b> → <b>我的例行</b></span> 中點選右上角的 ＋（<span class="ui"><b>新增例行訓練</b></span>）。</p>
@@ -74,6 +74,20 @@
 <h2>自動加重 <span class="pro">PRO</span></h2>
 <p class="lead">在編輯例行訓練時開啟 <span class="ui"><b>自動加重</b></span>，上次每組都達到目標次數的動作，下次會自動加重。</p>
 <p>訓練中逐組提示下一組重量的功能，請看<a href="coach.html#next-weight">訓練中教練建議</a>。</p>
+</section>
+
+<section class="g-sec" id="today-builder">
+<h2>產生今日訓練</h2>
+<p class="lead">依當天的肌肉恢復、可用時間和地點，重新安排一次力量訓練。不需要例行訓練，免費使用。</p>
+<ol class="steps">
+<li>點選 <span class="ui"><b>今天</b></span> 最上方 <span class="ui"><b>開始</b></span> 旁的 ⋯（<span class="ui"><b>更多</b></span>），選擇最上面的 <span class="ui"><b>按今天的身體狀態重新安排</b></span>。</li>
+<li>在上方的膠囊按鈕中選擇時間（30～90 分鐘）、部位（<span class="ui"><b>自動選部位</b></span>、<span class="ui"><b>全身</b></span>、<span class="ui"><b>上肢</b></span>、<span class="ui"><b>下肢</b></span>、<span class="ui"><b>推</b></span>、<span class="ui"><b>拉</b></span>）和地點（<span class="ui"><b>健身房</b></span>、<span class="ui"><b>家裡（啞鈴）</b></span>、<span class="ui"><b>徒手</b></span>），會隨之重新安排。</li>
+<li>點選動作列，可以換成同一位置的其他動作，或用 <span class="ui"><b>移除</b></span> 拿掉。收尾的有氧列也可以同樣替換或拿掉。</li>
+<li>點選 <span class="ui"><b>開始訓練</b></span>，或用右上角的 <span class="ui"><b>儲存為訓練計畫</b></span> 按鈕存為例行訓練。</li>
+</ol>
+<p>選 <span class="ui"><b>自動選部位</b></span> 時，會避開尚未恢復的部位（恢復地圖中的<span class="ui"><b>低</b></span>，低於 40%）來選部位，並且不放入主要使用已記錄疼痛部位的動作。跑步後不到 8 小時，或明天的每週計畫、比賽行程裡有高強度跑步時，會去掉下肢來安排。依據是有氧後 8 小時內下肢反覆次數減少的研究（Sporer、Wenger 2003）。如果自己把部位選為 <span class="ui"><b>下肢</b></span>，會保留下肢，只給出提醒。選擇的理由會在標題下方逐行顯示，想看其他組合可點選 <span class="ui"><b>重新安排</b></span>。第一次開啟時，膠囊按鈕上方會出現一次 <q class="say">更改時間、部位或地點會重新安排。自動選部位時會避開尚未恢復的部位，點按動作可替換或刪除。</q> 的提示。</p>
+<p>直接開始時，每個動作會帶上上次選的<a href="record.html#gear">器材</a>，起始重量也依該器材的紀錄決定。如果今天的計畫是力量日，這樣完成的力量訓練就算完成了當天的計畫。如果有進行中的訓練，不會開始，而是提示 <q class="say">請先完成進行中的訓練。</q> 存為例行訓練時會取名為「今日訓練 · 上肢」這樣的名字，免費版在 3 個例行訓練的上限內儲存。</p>
+<p>最上方是跑步卡片的日子，那張卡片的 ⋯ 裡也有。休息日請用今天卡片上的 <span class="ui"><b>肌肉恢復地圖</b></span> 按鈕開啟畫面，再點選 <span class="ui"><b>按今天的身體狀態重新安排</b></span>。<span class="ui"><b>肌肉恢復地圖</b></span> 畫面中的這個按鈕在身體圖下方（有疼痛紀錄時在其下方）；主要項目為 <span class="ui"><b>以跑步為主</b></span> 時在部位列表下方。</p>
 </section>
 
 <section class="g-sec" id="builder">

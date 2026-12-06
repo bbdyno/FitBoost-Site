@@ -202,5 +202,12 @@
  "watch buzzes during race": "running#race-day",
  "lap at km markers": "running#race-day",
  "log weights separately for each machine": "record#gear",
- "machine brands feel different": "record#gear"
+ "machine brands feel different": "record#gear",
+ "build a workout for today": "routines#today-builder",
+ "workout without a routine today": "routines#today-builder",
+ "avoid muscles that haven't recovered": "routines#today-builder",
+ "rebuild today's workout": "routines#today-builder",
+ "scan inbody sheet": "record#body",
+ "fill body composition from a photo": "record#body",
+ "body composition printout": "record#body"
 }

@@ -209,5 +209,12 @@
  "대회에서 시계가 진동해요": "running#race-day",
  "킬로미터 표지판에서 구간 누르기": "running#race-day",
  "기구별로 무게 따로 기록": "record#gear",
- "머신 회사마다 무게감이 달라요": "record#gear"
+ "머신 회사마다 무게감이 달라요": "record#gear",
+ "오늘 몸 상태로 운동 짜기": "routines#today-builder",
+ "루틴 없이 오늘 운동 만들기": "routines#today-builder",
+ "덜 풀린 부위 빼고 운동": "routines#today-builder",
+ "오늘 운동 새로 짜기": "routines#today-builder",
+ "인바디 결과지 사진으로 입력": "record#body",
+ "체성분 결과지 찍어서 기록": "record#body",
+ "인바디 종이 스캔": "record#body"
 }

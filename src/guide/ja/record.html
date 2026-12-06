@@ -6,7 +6,7 @@
 <li>別のルーティンにするには、{{> actionStart}}の横の⋯から{{> chooseRoutine}}を選びます。</li>
 <li>種目を追加してセットを記録します。</li>
 </ol>
-<p>{{> tabPlan > homeMyRoutines}}からルーティンをすぐ始めたり、{{> tabRecord > histAddWorkout > workoutStart}}から始めたりもできます。</p>
+<p>{{> tabPlan > homeMyRoutines}}からルーティンをすぐ始めたり、{{> tabRecord > histAddWorkout > workoutStart}}から始めたりもできます。ルーティンの代わりにその日の回復・時間・場所で新しく組むには、{{> actionStart}}の横の⋯から{{> todayBuilderEntry}}を選びます（<a href="routines.html#today-builder">{{> todayBuilderTitle}}</a>）。</p>
 </section>
 
 <section id="sets" data-ask="セットはどうやって記録しますか|セット完了のチェック|ウォームアップやドロップセットにしたい|セットごとに休憩時間を変えたい" data-keys="セット チェック 完了 重量 回数 レップ ウォームアップ ドロップ 限界 グリップ セットタイプ">
@@ -101,10 +101,11 @@
 </ul>
 </section>
 
-<section id="body" data-ask="体重を記録する方法|体重の変化を記録|体型の写真を残したい|体脂肪率を記録" data-keys="体重 体脂肪 骨格筋 身体 体組成 写真 フォト ボディ">
+<section id="body" data-ask="体重を記録する方法|体重の変化を記録|体型の写真を残したい|体脂肪率を記録|InBodyの結果用紙を写真で入力したい|体組成の結果用紙を撮ると欄が埋まりますか" data-keys="体重 体脂肪 骨格筋 身体 体組成 写真 フォト ボディ 結果用紙 用紙 撮影 撮る 文字認識 自動入力 入力 体脂肪量 除脂肪量 体水分量 内臓脂肪 基礎代謝量 位相角 細胞外水分比 inbody インボディ">
 <h2>体重と写真の記録</h2>
-<p class="lead">{{> tabRecord}}の{{> body}}タブで、{{> histAddBody}}から体重・体脂肪率・骨格筋量を記録し、体組成の推移を見ます。</p>
+<p class="lead">{{> tabRecord}}の{{> body}}タブで、{{> histAddBody}}から体重・体脂肪率・骨格筋量を記録し（体組成の結果用紙は写真から入力できます）、体組成の推移を見ます。</p>
 <p>{{> body}}タブのいちばん上には、最近の体重と前回との差が大きく表示されます。体の写真は{{> photos}}タブの{{> histAddPhoto}}で残します。記録した体重は、筋力バランスの体重比レベル、有酸素カロリー計算、栄養目標に使われます。体組成の測定結果は<a href="tools.html#inbody">ファイルから読み込む</a>か<a href="body.html#health-body">ヘルスケアから取り込む</a>ことができ、機器ごとの推移は<a href="body.html#composition">体組成の推移</a>にあります。</p>
+<p>体組成の結果用紙があれば、{{> histAddBody}}の画面で日付の下の{{> bodyScanSheet}}をタップし、カメラで撮るか写真ライブラリから選びます。端末の中で文字を読み取り、体重・骨格筋量・体脂肪率・体脂肪量・除脂肪量・体水分量・内臓脂肪レベル・基礎代謝量・位相角・細胞外水分比のうち見つけた値を欄に入れます。韓国語・英語・日本語・中国語（簡体字・繁体字）の結果用紙を読み取れ、無料です。値を確認して直してから{{> actionSave}}をタップすると記録になります。写真は端末の外に送らず、記録としても残しません。値を読み取れなかったときは{{" bodyScanNothing}}、文字を読み取れない端末では{{" bodyScanUnsupported}}と表示されます。</p>
 </section>
 
 <section id="notes" data-ask="メモはどこに残しますか|フォームのメモ|メモをまとめて見たい|写真や動画を添付" data-keys="メモ ノート 写真 動画 フォーム 固定 メモ一覧">

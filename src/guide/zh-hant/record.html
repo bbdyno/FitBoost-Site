@@ -6,7 +6,7 @@
 <li>想換一個例行訓練，點 {{> actionStart}} 旁的 ⋯ 選擇 {{> chooseRoutine}}。</li>
 <li>新增動作並記錄每組。</li>
 </ol>
-<p>也可以從 {{> tabPlan > homeMyRoutines}} 直接開始例行訓練，或透過 {{> tabRecord > histAddWorkout > workoutStart}} 開始。</p>
+<p>也可以從 {{> tabPlan > homeMyRoutines}} 直接開始例行訓練，或透過 {{> tabRecord > histAddWorkout > workoutStart}} 開始。想不用例行訓練、依當天的恢復、時間和地點重新安排，可在 {{> actionStart}} 旁的 ⋯ 中選擇 {{> todayBuilderEntry}}（<a href="routines.html#today-builder">{{> todayBuilderTitle}}</a>）。</p>
 </section>
 
 <section id="sets" data-ask="怎麼記錄一組|勾選完成一組|標記熱身組或遞減組|單獨設定某一組的休息時間" data-keys="組 勾選 完成 重量 次數 熱身 遞減 力竭 握法 組類型">
@@ -101,10 +101,11 @@
 </ul>
 </section>
 
-<section id="body" data-ask="怎麼記錄體重|記錄體重變化|拍體型照片|記錄體脂率" data-keys="體重 體脂 骨骼肌 身體 體組成 照片 體型">
+<section id="body" data-ask="怎麼記錄體重|記錄體重變化|拍體型照片|記錄體脂率|想用照片輸入 InBody 結果單|拍下體組成結果單能自動填寫嗎" data-keys="體重 體脂 骨骼肌 身體 體組成 照片 體型 結果單 紙本 拍照 拍攝 文字辨識 自動填寫 填寫 身體水分 內臟脂肪 基礎代謝 相位角 細胞外水分比 inbody">
 <h2>記錄體重和照片</h2>
-<p class="lead">在 {{> tabRecord}} 的 {{> body}} 標籤中，用 {{> histAddBody}} 記錄體重、體脂率和骨骼肌量，並查看體組成趨勢。</p>
+<p class="lead">在 {{> tabRecord}} 的 {{> body}} 標籤中，用 {{> histAddBody}} 記錄體重、體脂率和骨骼肌量（體組成結果單可以用照片填寫），並查看體組成趨勢。</p>
 <p>{{> body}} 標籤最上方會大字顯示最近的體重以及與上次的差值。體型照片在 {{> photos}} 標籤用 {{> histAddPhoto}} 紀錄。紀錄的體重會用於力量平衡的體重倍數、有氧熱量計算和營養目標。體組成測量結果可以<a href="tools.html#inbody">從檔案匯入</a>或<a href="body.html#health-body">從健康 App 取得</a>，按裝置的趨勢在<a href="body.html#composition">體組成趨勢</a>中。</p>
+<p>有體組成結果單時，在 {{> histAddBody}} 畫面中點選日期下方的 {{> bodyScanSheet}}，用相機拍攝或從相簿選擇。會在裝置內讀取文字，把找到的體重、骨骼肌量、體脂率、體脂肪量、去脂體重、身體水分、內臟脂肪等級、基礎代謝、相位角、細胞外水分比填入各欄。可以讀取韓語、英語、日語、中文（簡體、繁體）的結果單，免費使用。核對並修改數值後點選 {{> actionSave}} 才會成為紀錄。照片不會傳送到裝置外，也不會作為紀錄保存。沒有讀取到數值時會提示 {{" bodyScanNothing}} 無法辨識文字的裝置會提示 {{" bodyScanUnsupported}}</p>
 </section>
 
 <section id="notes" data-ask="備註寫在哪裡|動作要領備註|想集中檢視備註|附加照片或影片" data-keys="備註 筆記 照片 影片 動作要領 置頂 全部備註">

@@ -43,7 +43,7 @@
 
 <main class="doc wrap">
 <h1>Privacy Policy</h1>
-<p class="doc__meta">Last updated: November 23, 2026</p>
+<p class="doc__meta">Last updated: December 6, 2026</p>
 
 <p>FitBoost is a workout log app. This policy explains what information the app handles and where that information is kept.</p>
 
@@ -117,6 +117,7 @@
 <h3>Photos and camera (optional)</h3>
 <p>The app accesses your photo library or camera only when you add a progress photo or pick a background photo or photo sticker for a share card. The photos you choose are stored on your device, and we do not view them. When you save a design to Photos, iPhone uses add-only access and does not read your library, and Android puts it in a FitBoost album (Android 9 and earlier use storage write permission).</p>
 <p>Photo adjustments in share cards and the editor (grayscale, blur, brightness, contrast and so on) and <strong>putting stickers behind people</strong> (cutting out the person in a photo so stickers go behind them) are processed <strong>only on your device</strong>. iPhone uses Apple's Vision feature built into the device, and Android uses the Google ML Kit person segmentation model included in the app. Photos and cutout results are not sent to our servers or to Google. On Android, ML Kit may send performance and usage metrics for this feature to Google, without the photo.</p>
+<p><strong>Fill from a result sheet photo</strong> (photographing a body composition result sheet on the add body record screen to fill in the fields) accesses the camera or photo library only when you choose one in this feature. The text is read <strong>only on your device</strong>: iPhone uses Apple's Vision feature built into the device, and Android uses the Google ML Kit text recognition model included in the app. Neither the photo nor the recognized text is sent to our servers or to Google. The photo is not kept as a record, and the values read become a body record only when you check them and tap save. On Android, ML Kit may send performance and usage metrics for this feature to Google, without the photo.</p>
 <p>Share card images you make go only where you choose (an Instagram story, a messenger, your photo library and so on), and from there the receiving service's policies apply. Routes on run cards are drawn from the line with only your privacy zones left out (the start and finish are not cut), with no base map, coordinates or clock time. Saved editor templates (my templates) stay on your device and in backup files and are not uploaded by sync across devices.</p>
 
 <h3>Movement assessment (optional)</h3>
@@ -192,7 +193,7 @@
     </tr>
     <tr>
       <td>Google ML Kit (Android)</td>
-      <td>Person segmentation for share card editing and pose detection for movement assessment (on device)</td>
+      <td>Person segmentation for share card editing, pose detection for movement assessment, and text recognition for body composition result sheets (on device)</td>
       <td>No photos or videos sent; feature performance and usage metrics</td>
     </tr>
     <tr>

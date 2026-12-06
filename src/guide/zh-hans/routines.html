@@ -22,6 +22,20 @@
 <p>训练中逐组提示下一组重量的功能，请看<a href="coach.html#next-weight">训练中教练建议</a>。</p>
 </section>
 
+<section id="today-builder" data-ask="能按今天的身体状态安排训练吗|不用例行训练，只想生成今天的训练|想避开还没恢复的部位|今天只有 30 分钟|生成今日训练在哪里|昨天跑步了，今天还能练力量吗" data-keys="今日训练 今天 生成 重新安排 身体状态 恢复 未恢复 部位 自动选部位 时间 30分钟 90分钟 地点 健身房 在家 哑铃 徒手 全身 上肢 下肢 推 拉 疼痛 跑步 替换 移除 收尾 有氧 免费">
+<h2>生成今日训练</h2>
+<p class="lead">按当天的肌肉恢复、可用时间和地点，重新安排一次力量训练。不需要例行训练，免费使用。</p>
+<ol class="steps">
+<li>点 {{> tabToday}} 最上方 {{> actionStart}} 旁的 ⋯（{{> more}}），选择最上面的 {{> todayBuilderEntry}}。</li>
+<li>在上方的胶囊按钮中选择时间（30～90 分钟）、部位（{{> todayBuilderFocusAuto}}、{{> builderDayFullBody}}、{{> builderDayUpper}}、{{> builderDayLower}}、{{> builderDayPush}}、{{> builderDayPull}}）和地点（{{> builderEquipmentGym}}、{{> builderEquipmentHome}}、{{> builderEquipmentBodyweight}}），会随之重新安排。</li>
+<li>点动作行，可以换成同一位置的其他动作，或用 {{> circuitRemove}} 去掉。收尾的有氧行也可以同样替换或去掉。</li>
+<li>点 {{> workoutStart}}，或用右上角的 {{> circuitSaveRoutine}} 按钮存为例行训练。</li>
+</ol>
+<p>选 {{> todayBuilderFocusAuto}} 时，会避开尚未恢复的部位（恢复地图中的{{> recoveryBandLow}}，低于 40%）来选部位，并且不放入主要使用已记录疼痛部位的动作。跑步后不到 8 小时，或明天的每周计划、比赛日程里有高强度跑步时，会去掉下肢来安排。依据是有氧后 8 小时内下肢重复次数减少的研究（Sporer、Wenger 2003）。如果自己把部位选为 {{> builderDayLower}}，会保留下肢，只给出提醒。选择的理由会在标题下方逐行显示，想看其他组合可点 {{> circuitRegenerate}}。第一次打开时，胶囊按钮上方会出现一次 {{" guideTodayBuilder}} 的提示。</p>
+<p>直接开始时，每个动作会带上上次选的<a href="record.html#gear">器械</a>，起始重量也按该器械的记录决定。如果今天的计划是力量日，这样完成的力量训练就算完成了当天的计划。如果有进行中的训练，不会开始，而是提示 {{" finishWorkoutProgressFirst}} 存为例行训练时会取名为“今日训练 · 上肢”这样的名字，免费版在 3 个例行训练的上限内保存。</p>
+<p>最上方是跑步卡片的日子，那张卡片的 ⋯ 里也有。休息日请用今天卡片上的 {{> recoveryMapTitle}} 按钮打开画面，再点 {{> todayBuilderEntry}}。{{> recoveryMapTitle}} 画面中的这个按钮在身体图下方（有疼痛记录时在其下方）；主要项目为 {{> trainingMixRunning}} 时在部位列表下方。</p>
+</section>
+
 <section id="builder" data-ask="能帮我制定训练计划吗|生成适合我的计划|新手不知道该练什么|每周 3 天的计划|推荐分化训练" data-keys="计划 训练计划 制定 推荐 例行 新手 分化 每周3天 每周4天 目标 器械 在家 健身房 徒手">
 <h2>生成适合我的计划</h2>
 <p class="lead">选择目标、时间和器械，就会生成一周的计划并存为例行训练。</p>

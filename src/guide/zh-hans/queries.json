@@ -201,5 +201,12 @@
  "比赛中手表振动": "running#race-day",
  "在公里牌处按分段": "running#race-day",
  "按器械分别记录重量": "record#gear",
- "不同品牌器械手感不同": "record#gear"
+ "不同品牌器械手感不同": "record#gear",
+ "按今天身体状态安排训练": "routines#today-builder",
+ "不用例行训练生成今天的训练": "routines#today-builder",
+ "避开没恢复的部位": "routines#today-builder",
+ "生成今日训练": "routines#today-builder",
+ "拍 InBody 结果单": "record#body",
+ "用照片填写体成分": "record#body",
+ "体成分结果单文字识别": "record#body"
 }

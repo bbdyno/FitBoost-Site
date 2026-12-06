@@ -22,6 +22,20 @@
 <p>For set-by-set weight suggestions during a workout, see <a href="coach.html#next-weight">in-workout coaching</a>.</p>
 </section>
 
+<section id="today-builder" data-ask="Can the app build a workout for how I feel today|I want a one-off workout without a routine|Skip muscles that haven't recovered|I only have 30 minutes today|Where is build today's workout|I ran yesterday, can I still lift" data-keys="today workout build today rebuild recovery recovered unrecovered muscles auto focus time 30 minutes 90 minutes place gym home dumbbells bodyweight full body upper lower push pull pain run swap remove finisher cardio free">
+<h2>Building today's workout</h2>
+<p class="lead">Builds one strength workout from your muscle recovery, the time you have, and where you are that day. You don't need a routine, and it's free.</p>
+<ol class="steps">
+<li>On {{> tabToday}}, tap ⋯ ({{> more}}) next to {{> actionStart}} at the top and pick {{> todayBuilderEntry}}, the first item.</li>
+<li>Use the pills at the top to choose the time (30 to 90 minutes), focus ({{> todayBuilderFocusAuto}}, {{> builderDayFullBody}}, {{> builderDayUpper}}, {{> builderDayLower}}, {{> builderDayPush}}, {{> builderDayPull}}), and place ({{> builderEquipmentGym}}, {{> builderEquipmentHome}}, {{> builderEquipmentBodyweight}}), and it rebuilds to match.</li>
+<li>Tap an exercise row to swap it for another exercise in the same slot or take it out with {{> circuitRemove}}. The cardio finisher row can be swapped or removed the same way.</li>
+<li>Tap {{> workoutStart}}, or keep it as a routine with the {{> circuitSaveRoutine}} button at the top right.</li>
+</ol>
+<p>With {{> todayBuilderFocusAuto}}, it picks a focus that avoids muscles that haven't recovered ({{> recoveryBandLow}} on the recovery map, under 40%), and it leaves out exercises that mainly use a muscle where you logged pain. If you ran less than 8 hours ago, or tomorrow's weekly plan or race schedule has a hard run, it builds without lower body. This follows research showing fewer lower-body reps within 8 hours after cardio (Sporer and Wenger 2003). If you choose {{> builderDayLower}} yourself, it keeps the lower body and only shows a caution. The reasons for its choices appear one per line under the title, and {{> circuitRegenerate}} shows a different set. The first time you open it, the tip {{" guideTodayBuilder}} appears once above the pills.</p>
+<p>When you start, each exercise gets the <a href="record.html#gear">equipment</a> you picked last, and the starting weight comes from that equipment's records. If today's plan is a strength day, a strength workout finished this way completes that day. If a workout is already in progress, it doesn't start and tells you {{" finishWorkoutProgressFirst}} A saved routine gets a name like "Today's workout · Upper", and free users save within the 3-routine limit.</p>
+<p>When the top card is a run card, it's also in that card's ⋯. On rest days, open the screen with the {{> recoveryMapTitle}} button on today's card and tap {{> todayBuilderEntry}}. On the {{> recoveryMapTitle}} screen, the button sits under the body map (under the pain log if you have one), or under the muscle list if your main focus is {{> trainingMixRunning}}.</p>
+</section>
+
 <section id="builder" data-ask="Can the app make me a program|Build a program for me|I'm a beginner and don't know what to do|3 day a week program|Recommend a split" data-keys="program plan build make recommend routine beginner split 3 days 4 days goal equipment home gym bodyweight">
 <h2>Building a program for you</h2>
 <p class="lead">Pick your goal, schedule, and equipment, and the app builds a week of training and saves it as routines.</p>

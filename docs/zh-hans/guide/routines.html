@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>例行训练与计划 | FitBoost</title>
-<meta name="description" content="创建例行训练、生成适合自己的计划、使用动作列表。">
+<meta name="description" content="创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="当前位置"><a href="./">使用指南</a></nav>
 <h1>例行训练与计划</h1>
-<p class="g-lede">创建例行训练、生成适合自己的计划、使用动作列表。</p>
+<p class="g-lede">创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜索指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜索指南"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#create">创建例行训练</a></li><li><a href="#manage">编辑、复制、删除例行训练</a></li><li><a href="#auto-increase">自动加重 PRO</a></li><li><a href="#builder">生成适合我的计划</a></li><li><a href="#programs">跟练现成计划</a></li><li><a href="#custom-exercise">自定义动作</a></li><li><a href="#exercise-list">动作列表与动作指南</a></li><li><a href="#share">用文件收发训练计划</a></li></ol></nav>
+<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#create">创建例行训练</a></li><li><a href="#manage">编辑、复制、删除例行训练</a></li><li><a href="#auto-increase">自动加重 PRO</a></li><li><a href="#today-builder">生成今日训练</a></li><li><a href="#builder">生成适合我的计划</a></li><li><a href="#programs">跟练现成计划</a></li><li><a href="#custom-exercise">自定义动作</a></li><li><a href="#exercise-list">动作列表与动作指南</a></li><li><a href="#share">用文件收发训练计划</a></li></ol></nav>
 <section class="g-sec" id="create">
 <h2>创建例行训练</h2>
 <p class="lead">在 <span class="ui"><b>计划</b> → <b>我的例行</b></span> 中点击右上角的 ＋（<span class="ui"><b>新建例行训练</b></span>）。</p>
@@ -74,6 +74,20 @@
 <h2>自动加重 <span class="pro">PRO</span></h2>
 <p class="lead">在编辑例行训练时打开 <span class="ui"><b>自动加重</b></span>，上次每组都达到目标次数的动作，下次会自动加重。</p>
 <p>训练中逐组提示下一组重量的功能，请看<a href="coach.html#next-weight">训练中教练建议</a>。</p>
+</section>
+
+<section class="g-sec" id="today-builder">
+<h2>生成今日训练</h2>
+<p class="lead">按当天的肌肉恢复、可用时间和地点，重新安排一次力量训练。不需要例行训练，免费使用。</p>
+<ol class="steps">
+<li>点 <span class="ui"><b>今天</b></span> 最上方 <span class="ui"><b>开始</b></span> 旁的 ⋯（<span class="ui"><b>更多</b></span>），选择最上面的 <span class="ui"><b>按今天的身体状态重新安排</b></span>。</li>
+<li>在上方的胶囊按钮中选择时间（30～90 分钟）、部位（<span class="ui"><b>自动选部位</b></span>、<span class="ui"><b>全身</b></span>、<span class="ui"><b>上肢</b></span>、<span class="ui"><b>下肢</b></span>、<span class="ui"><b>推</b></span>、<span class="ui"><b>拉</b></span>）和地点（<span class="ui"><b>健身房</b></span>、<span class="ui"><b>家里（哑铃）</b></span>、<span class="ui"><b>徒手</b></span>），会随之重新安排。</li>
+<li>点动作行，可以换成同一位置的其他动作，或用 <span class="ui"><b>移除</b></span> 去掉。收尾的有氧行也可以同样替换或去掉。</li>
+<li>点 <span class="ui"><b>开始训练</b></span>，或用右上角的 <span class="ui"><b>保存为训练计划</b></span> 按钮存为例行训练。</li>
+</ol>
+<p>选 <span class="ui"><b>自动选部位</b></span> 时，会避开尚未恢复的部位（恢复地图中的<span class="ui"><b>低</b></span>，低于 40%）来选部位，并且不放入主要使用已记录疼痛部位的动作。跑步后不到 8 小时，或明天的每周计划、比赛日程里有高强度跑步时，会去掉下肢来安排。依据是有氧后 8 小时内下肢重复次数减少的研究（Sporer、Wenger 2003）。如果自己把部位选为 <span class="ui"><b>下肢</b></span>，会保留下肢，只给出提醒。选择的理由会在标题下方逐行显示，想看其他组合可点 <span class="ui"><b>重新安排</b></span>。第一次打开时，胶囊按钮上方会出现一次 <q class="say">更改时间、部位或地点会重新安排。自动选部位时会避开尚未恢复的部位，点按动作可替换或删除。</q> 的提示。</p>
+<p>直接开始时，每个动作会带上上次选的<a href="record.html#gear">器械</a>，起始重量也按该器械的记录决定。如果今天的计划是力量日，这样完成的力量训练就算完成了当天的计划。如果有进行中的训练，不会开始，而是提示 <q class="say">请先完成进行中的训练。</q> 存为例行训练时会取名为“今日训练 · 上肢”这样的名字，免费版在 3 个例行训练的上限内保存。</p>
+<p>最上方是跑步卡片的日子，那张卡片的 ⋯ 里也有。休息日请用今天卡片上的 <span class="ui"><b>肌肉恢复地图</b></span> 按钮打开画面，再点 <span class="ui"><b>按今天的身体状态重新安排</b></span>。<span class="ui"><b>肌肉恢复地图</b></span> 画面中的这个按钮在身体图下方（有疼痛记录时在其下方）；主要项目为 <span class="ui"><b>以跑步为主</b></span> 时在部位列表下方。</p>
 </section>
 
 <section class="g-sec" id="builder">
