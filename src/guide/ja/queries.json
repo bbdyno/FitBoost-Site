@@ -220,5 +220,8 @@
  "トレーニング段階 累計トレーニング日": "stats#score",
  "再開のお知らせをオフにしたい": "settings#notifications",
  "インターネットなしで使えますか": "start#account",
- "最初のワークアウトの日を決めたい": "start#first-run"
+ "最初のワークアウトの日を決めたい": "start#first-run",
+ "声を変えたい": "record#voice-settings",
+ "音声ガイドが速すぎる": "record#voice-settings",
+ "カウントのテンポを速く": "record#voice-settings"
 }

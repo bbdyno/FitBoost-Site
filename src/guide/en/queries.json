@@ -221,5 +221,8 @@
  "training stage total training days": "stats#score",
  "turn off comeback reminders": "settings#notifications",
  "Can I use it without internet": "start#account",
- "pick a day for my first workout": "start#first-run"
+ "pick a day for my first workout": "start#first-run",
+ "change the voice": "record#voice-settings",
+ "voice coach talks too fast": "record#voice-settings",
+ "rep count tempo faster": "record#voice-settings"
 }

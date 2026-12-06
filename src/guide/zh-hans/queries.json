@@ -220,5 +220,8 @@
  "训练阶段 累计训练日": "stats#score",
  "关闭重新开始提醒": "settings#notifications",
  "没有网络能用吗": "start#account",
- "设定第一次训练的日子": "start#first-run"
+ "设定第一次训练的日子": "start#first-run",
+ "换语音": "record#voice-settings",
+ "语音提示说得太快": "record#voice-settings",
+ "语音计数更快": "record#voice-settings"
 }

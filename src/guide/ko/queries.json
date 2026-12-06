@@ -228,5 +228,8 @@
  "훈련 단계 누적 운동일": "stats#score",
  "다시 시작 알림 끄기": "settings#notifications",
  "인터넷 없이 쓸 수 있나요": "start#account",
- "첫 운동 날짜 정하기": "start#first-run"
+ "첫 운동 날짜 정하기": "start#first-run",
+ "목소리 바꾸기": "record#voice-settings",
+ "음성 안내 말이 너무 빨라요": "record#voice-settings",
+ "소리로 세기 박자 빠르게": "record#voice-settings"
 }
