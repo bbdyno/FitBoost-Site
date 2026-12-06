@@ -114,6 +114,8 @@
 <p>Race results you add in the Race tab (finish time, segment times, race format and division) and your race practice records are stored on your device like your other workout records.</p>
 <p>When you open Race analysis, the app receives the finishers' segment distribution for that race format and division (for example, Open Women) from our server (Workers and R2 from Cloudflare, Inc., USA). The request contains only the names of the race format and division; your records are not sent, and only the connection information that comes with any internet request (such as your IP address) is passed on. The distribution is kept on your device and fetched again once a week, and your percentile is calculated on your device.</p>
 <p>If you paste the address of your own result (hyresult.com) into Read from link, the app fetches that one result page directly from HYRESULT and reads only the finish time and segment times. HYRESULT receives connection information (IP address, app name). The app does not read other people's results or names, and it does not save the result number in the address.</p>
+<h3>Exercise motion videos</h3>
+<p>When you first open the motion video of an exercise that is not built into the app, the app downloads that one video file from this site (GitHub Pages, GitHub, Inc., USA). The request contains only the exercise (the video file name); your records are not sent, and only the connection information that comes with any internet request (such as your IP address) is passed on. The video is kept on your device and not downloaded again.</p>
 
 <h2>Third-party services</h2>
 
@@ -176,6 +178,11 @@
       <td>HYRESULT (hyresult.com)</td>
       <td>Reading a race result from a link (only when you paste one)</td>
       <td>Connection information (IP address, app name) and the address of that one result. No other records are sent.</td>
+    </tr>
+    <tr>
+      <td>GitHub Pages (USA)</td>
+      <td>Downloading motion videos for exercises not built into the app</td>
+      <td>Connection information (such as IP address) and the exercise of the video. No records are sent. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Privacy policy</a></td>
     </tr>
   </tbody>
 </table>
