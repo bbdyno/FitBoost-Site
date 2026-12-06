@@ -208,5 +208,7 @@
  "生成今日训练": "routines#today-builder",
  "拍 InBody 结果单": "record#body",
  "用照片填写体成分": "record#body",
- "体成分结果单文字识别": "record#body"
+ "体成分结果单文字识别": "record#body",
+ "能看动作视频吗": "routines#exercise-list",
+ "动作示范视频": "routines#exercise-list"
 }

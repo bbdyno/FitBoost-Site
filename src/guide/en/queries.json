@@ -209,5 +209,7 @@
  "rebuild today's workout": "routines#today-builder",
  "scan inbody sheet": "record#body",
  "fill body composition from a photo": "record#body",
- "body composition printout": "record#body"
+ "body composition printout": "record#body",
+ "Can I watch an exercise video": "routines#exercise-list",
+ "exercise motion demo": "routines#exercise-list"
 }

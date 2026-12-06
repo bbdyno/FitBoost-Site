@@ -216,5 +216,7 @@
  "오늘 운동 새로 짜기": "routines#today-builder",
  "인바디 결과지 사진으로 입력": "record#body",
  "체성분 결과지 찍어서 기록": "record#body",
- "인바디 종이 스캔": "record#body"
+ "인바디 종이 스캔": "record#body",
+ "운동 동작 영상 볼 수 있나요": "routines#exercise-list",
+ "운동 자세 영상": "routines#exercise-list"
 }

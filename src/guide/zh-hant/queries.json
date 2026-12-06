@@ -208,5 +208,7 @@
  "產生今日訓練": "routines#today-builder",
  "拍 InBody 結果單": "record#body",
  "用照片填寫體組成": "record#body",
- "體組成結果單文字辨識": "record#body"
+ "體組成結果單文字辨識": "record#body",
+ "能看動作影片嗎": "routines#exercise-list",
+ "動作示範影片": "routines#exercise-list"
 }

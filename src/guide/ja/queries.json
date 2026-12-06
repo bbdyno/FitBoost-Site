@@ -208,5 +208,7 @@
  "今日の運動を作る": "routines#today-builder",
  "InBodyの結果用紙を撮影": "record#body",
  "体組成の結果用紙を写真で入力": "record#body",
- "結果用紙の文字認識": "record#body"
+ "結果用紙の文字認識": "record#body",
+ "種目の動画は見られますか": "routines#exercise-list",
+ "フォームの動画": "routines#exercise-list"
 }
