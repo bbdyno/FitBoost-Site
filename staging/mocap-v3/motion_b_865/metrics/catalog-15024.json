@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15024",
+  "englishName": "EZ-bar Close Grip Curl",
+  "family": "fw_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00119,
+  "pixel_interior_mean_mae": 0.00344,
+  "pixel_seam_ratio": 0.344,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.00412,
+  "joint_seam_ratio": 0.161,
+  "accel_seam_ratio": 0.123,
+  "mp4_kb": 42.9,
+  "passed": true
+}

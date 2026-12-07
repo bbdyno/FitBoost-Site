@@ -1,0 +1,23 @@
+{
+  "key": "fx-dumbbell-one-arm-half-curl",
+  "englishName": "Dumbbell One Arm Half Curl",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:one_side",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.114,
+  "joint_seam_ratio": 0.084,
+  "accel_seam_ratio": 1.414,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 40.19,
+  "mp4_kb": 32.1,
+  "qa_strip": null,
+  "passed": true
+}

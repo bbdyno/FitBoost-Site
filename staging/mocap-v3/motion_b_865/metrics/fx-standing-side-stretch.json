@@ -1,0 +1,24 @@
+{
+  "key": "fx-standing-side-stretch",
+  "englishName": "Side Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 1.507,
+  "joint_seam_ratio": 1.433,
+  "accel_seam_ratio": 0.72,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 28.25,
+  "mp4_kb": 46.1,
+  "qa_strip": null,
+  "passed": true
+}

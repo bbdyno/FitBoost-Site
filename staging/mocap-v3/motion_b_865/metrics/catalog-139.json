@@ -1,0 +1,23 @@
+{
+  "key": "catalog-139",
+  "englishName": "Diamond Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.122,
+  "joint_seam_ratio": 0.108,
+  "accel_seam_ratio": 2.011,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.17,
+  "render_sec": 19.7,
+  "mp4_kb": 45.1,
+  "qa_strip": null,
+  "passed": true
+}

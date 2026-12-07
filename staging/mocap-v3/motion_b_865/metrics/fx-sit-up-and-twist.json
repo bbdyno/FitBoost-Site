@@ -1,0 +1,23 @@
+{
+  "key": "fx-sit-up-and-twist",
+  "englishName": "Sit Up and Twist",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:crunch_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.21,
+  "joint_seam_ratio": 0.272,
+  "accel_seam_ratio": 1.817,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 16.96,
+  "mp4_kb": 44.9,
+  "qa_strip": null,
+  "passed": true
+}

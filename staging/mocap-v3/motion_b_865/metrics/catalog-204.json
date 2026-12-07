@@ -1,0 +1,27 @@
+{
+  "key": "catalog-204",
+  "englishName": "Overhead Squat",
+  "family": "fw_squat_overhead",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "abs",
+    "triceps",
+    "delts",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00116,
+  "pixel_interior_mean_mae": 0.00669,
+  "pixel_seam_ratio": 0.174,
+  "joint_boundary_step_m": 0.00181,
+  "joint_interior_mean_m": 0.01195,
+  "joint_seam_ratio": 0.152,
+  "accel_seam_ratio": 0.839,
+  "mp4_kb": 80.4,
+  "passed": true
+}

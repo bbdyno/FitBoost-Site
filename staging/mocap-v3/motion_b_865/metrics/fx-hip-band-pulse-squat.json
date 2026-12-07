@@ -1,0 +1,24 @@
+{
+  "key": "fx-hip-band-pulse-squat",
+  "englishName": "Hip Band Pulse Squat",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:squat_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.049,
+  "joint_seam_ratio": 0.018,
+  "accel_seam_ratio": 1.721,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.485,
+  "render_sec": 21.05,
+  "mp4_kb": 48.8,
+  "qa_strip": null,
+  "passed": true
+}

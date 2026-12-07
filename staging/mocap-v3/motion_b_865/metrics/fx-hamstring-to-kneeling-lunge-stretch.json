@@ -1,0 +1,26 @@
+{
+  "key": "fx-hamstring-to-kneeling-lunge-stretch",
+  "englishName": "Hamstring to Kneeling Lunge Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "glutes",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.112,
+  "joint_seam_ratio": 0.064,
+  "accel_seam_ratio": 0.752,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.54,
+  "render_sec": 27.91,
+  "mp4_kb": 29.3,
+  "qa_strip": null,
+  "passed": true
+}

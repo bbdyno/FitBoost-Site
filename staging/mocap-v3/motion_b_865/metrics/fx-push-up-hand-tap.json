@@ -1,0 +1,25 @@
+{
+  "key": "fx-push-up-hand-tap",
+  "englishName": "Push Up Hand Tap",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:plank_move",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.193,
+  "joint_seam_ratio": 0.161,
+  "accel_seam_ratio": 1.81,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.245,
+  "render_sec": 14.23,
+  "mp4_kb": 46.9,
+  "qa_strip": null,
+  "passed": true
+}

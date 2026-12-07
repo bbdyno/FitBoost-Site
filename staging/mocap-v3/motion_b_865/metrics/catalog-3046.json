@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3046",
+  "englishName": "45-Degree Extension",
+  "family": "back_ext_bench",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00035,
+  "pixel_interior_mean_mae": 0.00331,
+  "pixel_seam_ratio": 0.106,
+  "joint_boundary_step_m": 0.00083,
+  "joint_interior_mean_m": 0.00846,
+  "joint_seam_ratio": 0.098,
+  "accel_seam_ratio": 0.596,
+  "mp4_kb": 39.3,
+  "passed": true
+}

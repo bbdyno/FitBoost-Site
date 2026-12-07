@@ -1,0 +1,27 @@
+{
+  "key": "catalog-3039",
+  "englishName": "Barbell Sumo Romanian Deadlift",
+  "family": "fw_sumo",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00074,
+  "pixel_interior_mean_mae": 0.0056,
+  "pixel_seam_ratio": 0.131,
+  "joint_boundary_step_m": 0.00121,
+  "joint_interior_mean_m": 0.00977,
+  "joint_seam_ratio": 0.123,
+  "accel_seam_ratio": 0.637,
+  "mp4_kb": 67.7,
+  "passed": true
+}

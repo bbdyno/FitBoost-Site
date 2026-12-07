@@ -1,0 +1,24 @@
+{
+  "key": "fx-slam-ball-rotational-chop",
+  "englishName": "Slam Ball Rotational Chop",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:chop",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "glutes"
+  ],
+  "pixel_seam_ratio": 1.401,
+  "joint_seam_ratio": 1.61,
+  "accel_seam_ratio": 0.725,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 20.4,
+  "mp4_kb": 44.3,
+  "qa_strip": null,
+  "passed": true
+}

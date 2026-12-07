@@ -1,0 +1,24 @@
+{
+  "key": "fx-plank-knee-tap",
+  "englishName": "Plank Knee Tap",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:plank_move",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.335,
+  "joint_seam_ratio": 0.172,
+  "accel_seam_ratio": 1.257,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.445,
+  "render_sec": 17.91,
+  "mp4_kb": 41.1,
+  "qa_strip": null,
+  "passed": true
+}

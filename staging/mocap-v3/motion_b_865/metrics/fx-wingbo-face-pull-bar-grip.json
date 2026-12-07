@@ -1,0 +1,23 @@
+{
+  "key": "fx-wingbo-face-pull-bar-grip",
+  "englishName": "Wingbo Face Pull with Bar Grip",
+  "family": "cable_face_pull",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00055,
+  "pixel_interior_mean_mae": 0.00213,
+  "pixel_seam_ratio": 0.257,
+  "joint_boundary_step_m": 0.00105,
+  "joint_interior_mean_m": 0.00524,
+  "joint_seam_ratio": 0.2,
+  "accel_seam_ratio": 0.199,
+  "mp4_kb": 42.9,
+  "passed": true
+}

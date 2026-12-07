@@ -1,0 +1,23 @@
+{
+  "key": "fx-bb-quarter-squat-speed-up",
+  "englishName": "Barbell Quarter Squat Speed Up",
+  "family": "fw_barbell_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "calves"
+  ],
+  "pixel_boundary_mae": 0.00059,
+  "pixel_interior_mean_mae": 0.00422,
+  "pixel_seam_ratio": 0.139,
+  "joint_boundary_step_m": 0.00115,
+  "joint_interior_mean_m": 0.0087,
+  "joint_seam_ratio": 0.132,
+  "accel_seam_ratio": 0.832,
+  "mp4_kb": 53.4,
+  "passed": true
+}

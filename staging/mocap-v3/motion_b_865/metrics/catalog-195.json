@@ -1,0 +1,20 @@
+{
+  "key": "catalog-195",
+  "englishName": "Barbell Shrug",
+  "family": "fw_shrug",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "traps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00022,
+  "pixel_interior_mean_mae": 0.0012,
+  "pixel_seam_ratio": 0.18,
+  "joint_boundary_step_m": 0.00013,
+  "joint_interior_mean_m": 0.00089,
+  "joint_seam_ratio": 0.142,
+  "accel_seam_ratio": 0.258,
+  "mp4_kb": 40.0,
+  "passed": true
+}

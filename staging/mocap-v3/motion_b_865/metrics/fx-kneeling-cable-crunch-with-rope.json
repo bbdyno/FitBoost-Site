@@ -1,0 +1,20 @@
+{
+  "key": "fx-kneeling-cable-crunch-with-rope",
+  "englishName": "Kneeling Cable Crunch with Rope",
+  "family": "cable_cable_crunch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00073,
+  "pixel_interior_mean_mae": 0.0039,
+  "pixel_seam_ratio": 0.187,
+  "joint_boundary_step_m": 0.00174,
+  "joint_interior_mean_m": 0.01339,
+  "joint_seam_ratio": 0.13,
+  "accel_seam_ratio": 0.246,
+  "mp4_kb": 48.3,
+  "passed": true
+}

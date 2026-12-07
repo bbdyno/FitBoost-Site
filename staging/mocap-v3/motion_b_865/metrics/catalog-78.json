@@ -1,0 +1,25 @@
+{
+  "key": "catalog-78",
+  "englishName": "Dumbbell Stiff Leg Deadlift",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.118,
+  "joint_seam_ratio": 0.086,
+  "accel_seam_ratio": 1.932,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 13.09,
+  "mp4_kb": 49.5,
+  "qa_strip": null,
+  "passed": true
+}

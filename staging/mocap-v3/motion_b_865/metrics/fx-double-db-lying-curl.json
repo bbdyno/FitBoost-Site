@@ -1,0 +1,23 @@
+{
+  "key": "fx-double-db-lying-curl",
+  "englishName": "Double Dumbbell Kneeling Curl",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:posture",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.102,
+  "joint_seam_ratio": 0.085,
+  "accel_seam_ratio": 1.423,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.54,
+  "render_sec": 23.92,
+  "mp4_kb": 44.8,
+  "qa_strip": null,
+  "passed": true
+}

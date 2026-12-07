@@ -1,0 +1,25 @@
+{
+  "key": "catalog-211",
+  "englishName": "Jump Squat",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:squat_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.008,
+  "joint_seam_ratio": 0.001,
+  "accel_seam_ratio": 0.79,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5474,
+  "render_sec": 37.85,
+  "mp4_kb": 50.7,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/squat_more__\ub9e8\ubab8__catalog-211.png",
+  "passed": true
+}

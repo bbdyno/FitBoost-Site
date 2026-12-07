@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15013",
+  "englishName": "Cable Hip Abduction",
+  "family": "cable_cable_hip_abduction",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_boundary_mae": 0.00017,
+  "pixel_interior_mean_mae": 0.00108,
+  "pixel_seam_ratio": 0.16,
+  "joint_boundary_step_m": 0.00031,
+  "joint_interior_mean_m": 0.0022,
+  "joint_seam_ratio": 0.14,
+  "accel_seam_ratio": 0.29,
+  "mp4_kb": 39.2,
+  "passed": true
+}

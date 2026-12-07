@@ -1,0 +1,25 @@
+{
+  "key": "fn-db-jumping-lunge",
+  "englishName": "Dumbbell Jumping Lunge",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:lunge_more",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.081,
+  "joint_seam_ratio": 0.068,
+  "accel_seam_ratio": 0.614,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.6,
+  "render_sec": 33.55,
+  "mp4_kb": 65.9,
+  "qa_strip": null,
+  "passed": true
+}

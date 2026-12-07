@@ -1,0 +1,23 @@
+{
+  "key": "catalog-158",
+  "englishName": "Band Front Raise",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.111,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 1.542,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 39.07,
+  "mp4_kb": 40.4,
+  "qa_strip": null,
+  "passed": true
+}

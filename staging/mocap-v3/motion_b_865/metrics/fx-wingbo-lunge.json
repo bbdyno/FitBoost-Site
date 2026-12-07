@@ -1,0 +1,24 @@
+{
+  "key": "fx-wingbo-lunge",
+  "englishName": "Wingbo Lunge",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.645,
+  "joint_seam_ratio": 0.762,
+  "accel_seam_ratio": 5.534,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 11.48,
+  "mp4_kb": 62.7,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "catalog-3060",
+  "englishName": "Pilates Hyper Extension",
+  "family": "fw_floor_superman",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "traps"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00033,
+  "pixel_interior_mean_mae": 0.00285,
+  "pixel_seam_ratio": 0.114,
+  "joint_boundary_step_m": 0.00065,
+  "joint_interior_mean_m": 0.00663,
+  "joint_seam_ratio": 0.099,
+  "accel_seam_ratio": 0.685,
+  "mp4_kb": 43.6,
+  "passed": true
+}

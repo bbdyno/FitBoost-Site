@@ -1,0 +1,24 @@
+{
+  "key": "catalog-13",
+  "englishName": "Elliptical Machine",
+  "family": "elliptical",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00754,
+  "pixel_interior_mean_mae": 0.00814,
+  "pixel_seam_ratio": 0.926,
+  "joint_boundary_step_m": 0.02415,
+  "joint_interior_mean_m": 0.02089,
+  "joint_seam_ratio": 1.156,
+  "accel_seam_ratio": 0.79,
+  "mp4_kb": 85.4,
+  "passed": true
+}

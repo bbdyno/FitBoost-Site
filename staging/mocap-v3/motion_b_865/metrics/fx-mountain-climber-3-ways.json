@@ -1,0 +1,24 @@
+{
+  "key": "fx-mountain-climber-3-ways",
+  "englishName": "Mountain Climber 3 Ways",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:mountain_climber",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.217,
+  "joint_seam_ratio": 0.102,
+  "accel_seam_ratio": 1.532,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.4672,
+  "render_sec": 9.95,
+  "mp4_kb": 39.6,
+  "qa_strip": null,
+  "passed": true
+}

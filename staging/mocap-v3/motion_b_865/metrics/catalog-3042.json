@@ -1,0 +1,27 @@
+{
+  "key": "catalog-3042",
+  "englishName": "Landmine Romanian Deadlift",
+  "family": "landmine_rdl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00038,
+  "pixel_interior_mean_mae": 0.00305,
+  "pixel_seam_ratio": 0.123,
+  "joint_boundary_step_m": 0.00075,
+  "joint_interior_mean_m": 0.00743,
+  "joint_seam_ratio": 0.101,
+  "accel_seam_ratio": 0.597,
+  "mp4_kb": 59.9,
+  "passed": true
+}

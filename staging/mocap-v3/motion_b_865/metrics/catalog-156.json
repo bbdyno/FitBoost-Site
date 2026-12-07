@@ -1,0 +1,22 @@
+{
+  "key": "catalog-156",
+  "englishName": "Cable Wood Chop",
+  "family": "cable_cable_woodchop",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00046,
+  "pixel_interior_mean_mae": 0.00343,
+  "pixel_seam_ratio": 0.133,
+  "joint_boundary_step_m": 0.00157,
+  "joint_interior_mean_m": 0.00961,
+  "joint_seam_ratio": 0.163,
+  "accel_seam_ratio": 0.259,
+  "mp4_kb": 53.1,
+  "passed": true
+}

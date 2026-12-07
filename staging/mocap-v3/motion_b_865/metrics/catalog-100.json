@@ -1,0 +1,20 @@
+{
+  "key": "catalog-100",
+  "englishName": "Cable Rear Delt Fly(Cable Reverse Fly)",
+  "family": "cable_dual_cable_rear_delt",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00073,
+  "pixel_interior_mean_mae": 0.00183,
+  "pixel_seam_ratio": 0.401,
+  "joint_boundary_step_m": 0.00092,
+  "joint_interior_mean_m": 0.0053,
+  "joint_seam_ratio": 0.173,
+  "accel_seam_ratio": 0.202,
+  "mp4_kb": 51.6,
+  "passed": true
+}

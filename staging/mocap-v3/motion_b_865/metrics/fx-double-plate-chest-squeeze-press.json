@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-plate-chest-squeeze-press",
+  "englishName": "Double Plate Chest Squeeze Press",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:ball_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.121,
+  "joint_seam_ratio": 0.127,
+  "accel_seam_ratio": 3.0,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 34.89,
+  "mp4_kb": 35.1,
+  "qa_strip": null,
+  "passed": true
+}

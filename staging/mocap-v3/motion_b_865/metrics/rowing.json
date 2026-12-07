@@ -1,0 +1,28 @@
+{
+  "key": "rowing",
+  "englishName": "Rowing Machine",
+  "family": "rowing_erg",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "glutes",
+    "lats",
+    "erectors",
+    "delts",
+    "biceps",
+    "calves"
+  ],
+  "pixel_boundary_mae": 0.00025,
+  "pixel_interior_mean_mae": 0.0036,
+  "pixel_seam_ratio": 0.07,
+  "joint_boundary_step_m": 0.00036,
+  "joint_interior_mean_m": 0.02064,
+  "joint_seam_ratio": 0.018,
+  "accel_seam_ratio": 0.019,
+  "mp4_kb": 46.6,
+  "passed": true
+}

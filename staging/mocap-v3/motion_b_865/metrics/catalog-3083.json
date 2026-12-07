@@ -1,0 +1,20 @@
+{
+  "key": "catalog-3083",
+  "englishName": "Cable Seated High Row",
+  "family": "seated_cable_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00029,
+  "pixel_interior_mean_mae": 0.00236,
+  "pixel_seam_ratio": 0.123,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.00788,
+  "joint_seam_ratio": 0.058,
+  "accel_seam_ratio": 0.033,
+  "mp4_kb": 45.8,
+  "passed": true
+}

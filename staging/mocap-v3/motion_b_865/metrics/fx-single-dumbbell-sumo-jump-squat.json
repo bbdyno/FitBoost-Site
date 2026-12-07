@@ -1,0 +1,25 @@
+{
+  "key": "fx-single-dumbbell-sumo-jump-squat",
+  "englishName": "Single Dumbbell Sumo Jump Squat",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:squat_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.004,
+  "joint_seam_ratio": 0.001,
+  "accel_seam_ratio": 0.8,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5474,
+  "render_sec": 14.15,
+  "mp4_kb": 52.4,
+  "qa_strip": null,
+  "passed": true
+}

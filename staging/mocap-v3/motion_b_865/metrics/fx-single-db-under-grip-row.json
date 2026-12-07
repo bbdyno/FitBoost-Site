@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-db-under-grip-row",
+  "englishName": "One Arm Dumbbell Underhand Row",
+  "family": "fw_one_arm_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00033,
+  "pixel_interior_mean_mae": 0.00111,
+  "pixel_seam_ratio": 0.299,
+  "joint_boundary_step_m": 0.00053,
+  "joint_interior_mean_m": 0.00258,
+  "joint_seam_ratio": 0.206,
+  "accel_seam_ratio": 0.196,
+  "mp4_kb": 34.7,
+  "passed": true
+}

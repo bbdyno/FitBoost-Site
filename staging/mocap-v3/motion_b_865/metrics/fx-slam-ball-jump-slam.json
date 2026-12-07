@@ -1,0 +1,27 @@
+{
+  "key": "fx-slam-ball-jump-slam",
+  "englishName": "Slam Ball Jump Slam",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:slam",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors",
+    "quads",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.703,
+  "joint_seam_ratio": 0.577,
+  "accel_seam_ratio": 0.787,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.655,
+  "render_sec": 19.78,
+  "mp4_kb": 73.3,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "catalog-44",
+  "englishName": "Barbell Reverse Curl",
+  "family": "fw_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00177,
+  "pixel_interior_mean_mae": 0.00598,
+  "pixel_seam_ratio": 0.296,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.0043,
+  "joint_seam_ratio": 0.154,
+  "accel_seam_ratio": 0.118,
+  "mp4_kb": 48.5,
+  "passed": true
+}

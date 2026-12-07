@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-front-flutter-kick",
+  "englishName": "Dumbbell Front Flutter Kick",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:flutter",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "pixel_seam_ratio": 1.517,
+  "joint_seam_ratio": 1.474,
+  "accel_seam_ratio": 0.347,
+  "min_foot_z_m": 0.2542,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 11.12,
+  "mp4_kb": 33.3,
+  "qa_strip": null,
+  "passed": true
+}

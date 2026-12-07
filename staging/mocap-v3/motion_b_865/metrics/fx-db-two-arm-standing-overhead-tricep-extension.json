@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-two-arm-standing-overhead-tricep-extension",
+  "englishName": "Dumbbell Two Arm Standing Overhead Triceps Extension",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:triceps",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.103,
+  "joint_seam_ratio": 0.113,
+  "accel_seam_ratio": 2.497,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 36.74,
+  "mp4_kb": 39.2,
+  "qa_strip": null,
+  "passed": true
+}

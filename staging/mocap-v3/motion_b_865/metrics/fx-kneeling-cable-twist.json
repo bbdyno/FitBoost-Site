@@ -1,0 +1,22 @@
+{
+  "key": "fx-kneeling-cable-twist",
+  "englishName": "Kneeling Cable Twist",
+  "family": "cable_cable_twist",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00076,
+  "pixel_interior_mean_mae": 0.00263,
+  "pixel_seam_ratio": 0.288,
+  "joint_boundary_step_m": 0.00092,
+  "joint_interior_mean_m": 0.00805,
+  "joint_seam_ratio": 0.114,
+  "accel_seam_ratio": 0.182,
+  "mp4_kb": 43.6,
+  "passed": true
+}

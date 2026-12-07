@@ -1,0 +1,23 @@
+{
+  "key": "fx-single-dumbbell-goblet-pulse-squat",
+  "englishName": "Single Dumbbell Goblet Pulse Squat",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:squat_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "pixel_seam_ratio": 0.038,
+  "joint_seam_ratio": 0.017,
+  "accel_seam_ratio": 1.692,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.485,
+  "render_sec": 18.9,
+  "mp4_kb": 50.2,
+  "qa_strip": null,
+  "passed": true
+}

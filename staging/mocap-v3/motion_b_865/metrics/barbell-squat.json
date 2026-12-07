@@ -1,0 +1,25 @@
+{
+  "key": "barbell-squat",
+  "englishName": "Barbell Squat",
+  "family": "fw_barbell_squat",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00095,
+  "pixel_interior_mean_mae": 0.0055,
+  "pixel_seam_ratio": 0.172,
+  "joint_boundary_step_m": 0.00177,
+  "joint_interior_mean_m": 0.01187,
+  "joint_seam_ratio": 0.149,
+  "accel_seam_ratio": 0.826,
+  "mp4_kb": 69.2,
+  "passed": true
+}

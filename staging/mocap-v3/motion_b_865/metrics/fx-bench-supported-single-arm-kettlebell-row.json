@@ -1,0 +1,23 @@
+{
+  "key": "fx-bench-supported-single-arm-kettlebell-row",
+  "englishName": "Bench-Supported Single-Arm Kettlebell Row",
+  "family": "fw_one_arm_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00041,
+  "pixel_interior_mean_mae": 0.00121,
+  "pixel_seam_ratio": 0.342,
+  "joint_boundary_step_m": 0.00055,
+  "joint_interior_mean_m": 0.00267,
+  "joint_seam_ratio": 0.205,
+  "accel_seam_ratio": 0.196,
+  "mp4_kb": 35.6,
+  "passed": true
+}

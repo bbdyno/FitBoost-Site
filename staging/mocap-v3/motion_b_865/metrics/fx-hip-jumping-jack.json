@@ -1,0 +1,24 @@
+{
+  "key": "fx-hip-jumping-jack",
+  "englishName": "Hip Jumping Jack",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:jumping_jack",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "quads"
+  ],
+  "pixel_seam_ratio": 1.184,
+  "joint_seam_ratio": 1.053,
+  "accel_seam_ratio": 1.214,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 11.97,
+  "mp4_kb": 60.4,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/jumping_jack_hip_band__\ubc34\ub4dc__fx-hip-jumping-jack.png",
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15018",
+  "englishName": "Smith Machine Bent Over Row",
+  "family": "smith_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00071,
+  "pixel_interior_mean_mae": 0.00262,
+  "pixel_seam_ratio": 0.271,
+  "joint_boundary_step_m": 0.00027,
+  "joint_interior_mean_m": 0.00406,
+  "joint_seam_ratio": 0.067,
+  "accel_seam_ratio": 0.063,
+  "mp4_kb": 46.4,
+  "passed": true
+}

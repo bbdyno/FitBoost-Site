@@ -1,0 +1,22 @@
+{
+  "key": "fx-barbell-quarter-squat",
+  "englishName": "Barbell Quarter Squat",
+  "family": "fw_barbell_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "pixel_boundary_mae": 0.00057,
+  "pixel_interior_mean_mae": 0.00419,
+  "pixel_seam_ratio": 0.137,
+  "joint_boundary_step_m": 0.00115,
+  "joint_interior_mean_m": 0.0087,
+  "joint_seam_ratio": 0.132,
+  "accel_seam_ratio": 0.832,
+  "mp4_kb": 53.2,
+  "passed": true
+}

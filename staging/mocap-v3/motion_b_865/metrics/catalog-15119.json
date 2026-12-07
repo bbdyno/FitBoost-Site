@@ -1,0 +1,20 @@
+{
+  "key": "catalog-15119",
+  "englishName": "Machine Biceps Curl",
+  "family": "lever_biceps_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00095,
+  "pixel_interior_mean_mae": 0.00252,
+  "pixel_seam_ratio": 0.378,
+  "joint_boundary_step_m": 0.00067,
+  "joint_interior_mean_m": 0.00395,
+  "joint_seam_ratio": 0.169,
+  "accel_seam_ratio": 0.14,
+  "mp4_kb": 43.5,
+  "passed": true
+}

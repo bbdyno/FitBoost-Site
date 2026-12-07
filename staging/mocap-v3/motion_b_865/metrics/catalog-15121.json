@@ -1,0 +1,20 @@
+{
+  "key": "catalog-15121",
+  "englishName": "Barbell Wide Grip Biceps Curl",
+  "family": "fw_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00176,
+  "pixel_interior_mean_mae": 0.00583,
+  "pixel_seam_ratio": 0.301,
+  "joint_boundary_step_m": 0.00065,
+  "joint_interior_mean_m": 0.00447,
+  "joint_seam_ratio": 0.146,
+  "accel_seam_ratio": 0.108,
+  "mp4_kb": 47.5,
+  "passed": true
+}

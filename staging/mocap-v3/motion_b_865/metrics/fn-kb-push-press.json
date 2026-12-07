@@ -1,0 +1,24 @@
+{
+  "key": "fn-kb-push-press",
+  "englishName": "Kettlebell Push Press",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:press_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.529,
+  "joint_seam_ratio": 0.402,
+  "accel_seam_ratio": 2.424,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.761,
+  "render_sec": 27.75,
+  "mp4_kb": 40.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/press_more__\ucf00\ud2c0\ubca8__fn-kb-push-press.png",
+  "passed": true
+}

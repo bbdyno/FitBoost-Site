@@ -1,0 +1,20 @@
+{
+  "key": "catalog-3076",
+  "englishName": "Arm Slinger Hanging Leg Raise",
+  "family": "station_captain_chair_hanging_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00052,
+  "pixel_interior_mean_mae": 0.00322,
+  "pixel_seam_ratio": 0.161,
+  "joint_boundary_step_m": 0.00394,
+  "joint_interior_mean_m": 0.02283,
+  "joint_seam_ratio": 0.172,
+  "accel_seam_ratio": 0.127,
+  "mp4_kb": 42.0,
+  "passed": true
+}

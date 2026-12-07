@@ -1,0 +1,23 @@
+{
+  "key": "catalog-200207",
+  "englishName": "Machine Lying T-bar Row",
+  "family": "lever_tbar_lying",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00059,
+  "pixel_interior_mean_mae": 0.00257,
+  "pixel_seam_ratio": 0.23,
+  "joint_boundary_step_m": 0.00064,
+  "joint_interior_mean_m": 0.00445,
+  "joint_seam_ratio": 0.143,
+  "accel_seam_ratio": 0.227,
+  "mp4_kb": 50.1,
+  "passed": true
+}

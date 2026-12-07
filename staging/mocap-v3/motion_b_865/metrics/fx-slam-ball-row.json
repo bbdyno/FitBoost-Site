@@ -1,0 +1,25 @@
+{
+  "key": "fx-slam-ball-row",
+  "englishName": "Slam Ball Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "forearms",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00029,
+  "pixel_interior_mean_mae": 0.00072,
+  "pixel_seam_ratio": 0.41,
+  "joint_boundary_step_m": 0.0009,
+  "joint_interior_mean_m": 0.00341,
+  "joint_seam_ratio": 0.265,
+  "accel_seam_ratio": 0.252,
+  "mp4_kb": 32.2,
+  "passed": true
+}

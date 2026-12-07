@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3059",
+  "englishName": "Pilates Leg Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.151,
+  "joint_seam_ratio": 0.124,
+  "accel_seam_ratio": 1.244,
+  "min_foot_z_m": 0.183,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 27.42,
+  "mp4_kb": 38.4,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/stretch_standing__\uc2a4\ud2b8\ub808\uce6d__catalog-3059.png",
+  "passed": true
+}

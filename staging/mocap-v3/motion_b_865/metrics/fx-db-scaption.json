@@ -1,0 +1,22 @@
+{
+  "key": "fx-db-scaption",
+  "englishName": "Dumbbell Scaption",
+  "family": "fw_y_raise",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps"
+  ],
+  "pixel_boundary_mae": 0.0005,
+  "pixel_interior_mean_mae": 0.00259,
+  "pixel_seam_ratio": 0.194,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.0056,
+  "joint_seam_ratio": 0.082,
+  "accel_seam_ratio": 0.108,
+  "mp4_kb": 48.5,
+  "passed": true
+}

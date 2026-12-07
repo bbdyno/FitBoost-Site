@@ -1,0 +1,24 @@
+{
+  "key": "fx-front-to-back-leg-swing",
+  "englishName": "Front-to-Back Leg Swing",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.886,
+  "joint_seam_ratio": 1.365,
+  "accel_seam_ratio": 1.559,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 47.02,
+  "mp4_kb": 37.6,
+  "qa_strip": null,
+  "passed": true
+}

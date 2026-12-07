@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-plate-front-lunge",
+  "englishName": "Double Plate Front Lunge",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.589,
+  "joint_seam_ratio": 0.762,
+  "accel_seam_ratio": 5.534,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 36.27,
+  "mp4_kb": 73.1,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/lunge__\ud50c\ub808\uc774\ud2b8__fx-double-plate-front-lunge.png",
+  "passed": true
+}

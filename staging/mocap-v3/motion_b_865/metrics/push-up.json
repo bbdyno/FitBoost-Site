@@ -1,0 +1,24 @@
+{
+  "key": "push-up",
+  "englishName": "Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.129,
+  "joint_seam_ratio": 0.115,
+  "accel_seam_ratio": 2.178,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.17,
+  "render_sec": 10.32,
+  "mp4_kb": 43.4,
+  "qa_strip": null,
+  "passed": true
+}

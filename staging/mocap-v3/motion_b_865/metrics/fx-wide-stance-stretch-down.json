@@ -1,0 +1,25 @@
+{
+  "key": "fx-wide-stance-stretch-down",
+  "englishName": "Wide Stance Stretch Down",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "glutes"
+  ],
+  "pixel_seam_ratio": 0.195,
+  "joint_seam_ratio": 0.183,
+  "accel_seam_ratio": 2.687,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 9.57,
+  "mp4_kb": 43.1,
+  "qa_strip": null,
+  "passed": true
+}

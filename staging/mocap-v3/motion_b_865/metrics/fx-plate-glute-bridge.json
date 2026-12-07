@@ -1,0 +1,24 @@
+{
+  "key": "fx-plate-glute-bridge",
+  "englishName": "Plate Glute Bridge",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:bridge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.104,
+  "joint_seam_ratio": 0.092,
+  "accel_seam_ratio": 2.409,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 11.54,
+  "mp4_kb": 40.8,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/bridge__\ud50c\ub808\uc774\ud2b8__fx-plate-glute-bridge.png",
+  "passed": true
+}

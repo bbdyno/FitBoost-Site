@@ -1,0 +1,23 @@
+{
+  "key": "fx-standing-piriformis-stretch",
+  "englishName": "Standing Piriformis Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.094,
+  "joint_seam_ratio": 0.133,
+  "accel_seam_ratio": 1.226,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 28.25,
+  "mp4_kb": 37.7,
+  "qa_strip": null,
+  "passed": true
+}

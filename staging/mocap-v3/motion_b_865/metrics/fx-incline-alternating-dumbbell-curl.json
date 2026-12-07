@@ -1,0 +1,22 @@
+{
+  "key": "fx-incline-alternating-dumbbell-curl",
+  "englishName": "Incline Alternating Dumbbell Curl",
+  "family": "fw_incline_curl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00097,
+  "pixel_interior_mean_mae": 0.00162,
+  "pixel_seam_ratio": 0.599,
+  "joint_boundary_step_m": 0.00132,
+  "joint_interior_mean_m": 0.00332,
+  "joint_seam_ratio": 0.396,
+  "accel_seam_ratio": 0.858,
+  "mp4_kb": 40.2,
+  "passed": true
+}

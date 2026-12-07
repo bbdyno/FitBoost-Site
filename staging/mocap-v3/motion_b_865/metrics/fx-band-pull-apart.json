@@ -1,0 +1,23 @@
+{
+  "key": "fx-band-pull-apart",
+  "englishName": "Band Pull Apart",
+  "family": "fw_band_pull_apart",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "traps"
+  ],
+  "pixel_boundary_mae": 0.00017,
+  "pixel_interior_mean_mae": 0.00074,
+  "pixel_seam_ratio": 0.226,
+  "joint_boundary_step_m": 0.00083,
+  "joint_interior_mean_m": 0.00464,
+  "joint_seam_ratio": 0.179,
+  "accel_seam_ratio": 0.256,
+  "mp4_kb": 38.3,
+  "passed": true
+}

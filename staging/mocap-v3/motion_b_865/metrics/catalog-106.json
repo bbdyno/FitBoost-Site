@@ -1,0 +1,23 @@
+{
+  "key": "catalog-106",
+  "englishName": "Machine Lat Pulldown",
+  "family": "lat_pulldown",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.0013,
+  "pixel_interior_mean_mae": 0.00318,
+  "pixel_seam_ratio": 0.409,
+  "joint_boundary_step_m": 0.00133,
+  "joint_interior_mean_m": 0.00625,
+  "joint_seam_ratio": 0.212,
+  "accel_seam_ratio": 0.223,
+  "mp4_kb": 48.2,
+  "passed": true
+}

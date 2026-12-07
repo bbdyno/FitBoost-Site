@@ -1,0 +1,23 @@
+{
+  "key": "fx-landmine-pulse-and-pulse-squat",
+  "englishName": "Landmine Pulse and Pulse Squat",
+  "family": "landmine_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00081,
+  "pixel_interior_mean_mae": 0.00456,
+  "pixel_seam_ratio": 0.178,
+  "joint_boundary_step_m": 0.00186,
+  "joint_interior_mean_m": 0.01341,
+  "joint_seam_ratio": 0.138,
+  "accel_seam_ratio": 0.848,
+  "mp4_kb": 50.5,
+  "passed": true
+}

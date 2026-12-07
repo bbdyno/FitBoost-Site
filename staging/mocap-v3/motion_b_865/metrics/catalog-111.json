@@ -1,0 +1,24 @@
+{
+  "key": "catalog-111",
+  "englishName": "Lying Leg Curl(Lying Hamstrings Curl)",
+  "family": "leg_machine_lying_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "lats",
+    "calves"
+  ],
+  "pixel_boundary_mae": 0.00057,
+  "pixel_interior_mean_mae": 0.00252,
+  "pixel_seam_ratio": 0.224,
+  "joint_boundary_step_m": 0.00174,
+  "joint_interior_mean_m": 0.0071,
+  "joint_seam_ratio": 0.245,
+  "accel_seam_ratio": 0.199,
+  "mp4_kb": 42.6,
+  "passed": true
+}

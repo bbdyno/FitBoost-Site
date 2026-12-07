@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15137",
+  "englishName": "Smith Machine Upright Row",
+  "family": "smith_upright_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "traps",
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00112,
+  "pixel_interior_mean_mae": 0.00372,
+  "pixel_seam_ratio": 0.302,
+  "joint_boundary_step_m": 8e-05,
+  "joint_interior_mean_m": 0.00426,
+  "joint_seam_ratio": 0.019,
+  "accel_seam_ratio": 0.016,
+  "mp4_kb": 47.9,
+  "passed": true
+}

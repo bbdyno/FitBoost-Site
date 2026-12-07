@@ -1,0 +1,25 @@
+{
+  "key": "fx-bb-wide-grip-row",
+  "englishName": "Barbell Wide Grip Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00085,
+  "pixel_interior_mean_mae": 0.00308,
+  "pixel_seam_ratio": 0.276,
+  "joint_boundary_step_m": 0.0003,
+  "joint_interior_mean_m": 0.00384,
+  "joint_seam_ratio": 0.079,
+  "accel_seam_ratio": 0.079,
+  "mp4_kb": 44.5,
+  "passed": true
+}

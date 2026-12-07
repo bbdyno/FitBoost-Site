@@ -1,0 +1,25 @@
+{
+  "key": "fx-frog-leg-cobra-stretch",
+  "englishName": "Frog Leg Cobra Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.12,
+  "joint_seam_ratio": 0.097,
+  "accel_seam_ratio": 1.058,
+  "min_foot_z_m": 0.0976,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 49.34,
+  "mp4_kb": 38.5,
+  "qa_strip": null,
+  "passed": true
+}

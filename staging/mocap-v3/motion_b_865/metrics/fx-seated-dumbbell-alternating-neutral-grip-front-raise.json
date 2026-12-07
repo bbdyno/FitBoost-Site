@@ -1,0 +1,23 @@
+{
+  "key": "fx-seated-dumbbell-alternating-neutral-grip-front-raise",
+  "englishName": "Seated Dumbbell Alternating Neutral Grip Front Raise",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:posture",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "chest"
+  ],
+  "pixel_seam_ratio": 0.155,
+  "joint_seam_ratio": 0.337,
+  "accel_seam_ratio": 2.267,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.53,
+  "render_sec": 14.68,
+  "mp4_kb": 38.0,
+  "qa_strip": null,
+  "passed": true
+}

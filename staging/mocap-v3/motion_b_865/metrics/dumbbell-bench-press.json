@@ -1,0 +1,23 @@
+{
+  "key": "dumbbell-bench-press",
+  "englishName": "Dumbbell Flat Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.0003,
+  "pixel_interior_mean_mae": 0.00164,
+  "pixel_seam_ratio": 0.18,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.00376,
+  "joint_seam_ratio": 0.176,
+  "accel_seam_ratio": 0.351,
+  "mp4_kb": 35.1,
+  "passed": true
+}

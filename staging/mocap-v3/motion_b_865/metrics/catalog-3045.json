@@ -1,0 +1,23 @@
+{
+  "key": "catalog-3045",
+  "englishName": "Floor Triceps Dips",
+  "family": "fw_bench_mat_bench_dips",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00015,
+  "pixel_interior_mean_mae": 0.00091,
+  "pixel_seam_ratio": 0.159,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.00327,
+  "joint_seam_ratio": 0.141,
+  "accel_seam_ratio": 0.245,
+  "mp4_kb": 38.5,
+  "passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "key": "catalog-173",
+  "englishName": "Pendlay Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00101,
+  "pixel_interior_mean_mae": 0.00318,
+  "pixel_seam_ratio": 0.316,
+  "joint_boundary_step_m": 0.001,
+  "joint_interior_mean_m": 0.00403,
+  "joint_seam_ratio": 0.249,
+  "accel_seam_ratio": 0.243,
+  "mp4_kb": 43.5,
+  "passed": true
+}

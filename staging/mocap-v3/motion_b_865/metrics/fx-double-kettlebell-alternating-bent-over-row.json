@@ -1,0 +1,25 @@
+{
+  "key": "fx-double-kettlebell-alternating-bent-over-row",
+  "englishName": "Double Kettlebell Alternating Bent Over Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "delts",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.0008,
+  "pixel_interior_mean_mae": 0.00157,
+  "pixel_seam_ratio": 0.511,
+  "joint_boundary_step_m": 0.00151,
+  "joint_interior_mean_m": 0.00402,
+  "joint_seam_ratio": 0.376,
+  "accel_seam_ratio": 0.655,
+  "mp4_kb": 38.8,
+  "passed": true
+}

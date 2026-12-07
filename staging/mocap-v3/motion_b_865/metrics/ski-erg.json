@@ -1,0 +1,26 @@
+{
+  "key": "ski-erg",
+  "englishName": "SkiErg",
+  "family": "ski_erg",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts",
+    "abs",
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00118,
+  "pixel_interior_mean_mae": 0.0032,
+  "pixel_seam_ratio": 0.367,
+  "joint_boundary_step_m": 0.00218,
+  "joint_interior_mean_m": 0.01684,
+  "joint_seam_ratio": 0.13,
+  "accel_seam_ratio": 0.108,
+  "mp4_kb": 51.5,
+  "passed": true
+}

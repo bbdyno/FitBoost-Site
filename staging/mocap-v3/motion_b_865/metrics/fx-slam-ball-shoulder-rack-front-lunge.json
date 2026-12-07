@@ -1,0 +1,24 @@
+{
+  "key": "fx-slam-ball-shoulder-rack-front-lunge",
+  "englishName": "Slam Ball Shoulder Rack Front Lunge",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.609,
+  "joint_seam_ratio": 0.754,
+  "accel_seam_ratio": 5.508,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.59,
+  "render_sec": 17.56,
+  "mp4_kb": 68.4,
+  "qa_strip": null,
+  "passed": true
+}

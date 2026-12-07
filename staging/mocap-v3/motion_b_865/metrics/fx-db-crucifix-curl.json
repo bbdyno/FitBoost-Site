@@ -1,0 +1,23 @@
+{
+  "key": "fx-db-crucifix-curl",
+  "englishName": "Dumbbell Crucifix Curl",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.131,
+  "joint_seam_ratio": 0.138,
+  "accel_seam_ratio": 2.941,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 32.3,
+  "mp4_kb": 37.7,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "key": "fx-slam-ball-overhead-jack",
+  "englishName": "Slam Ball Overhead Jack",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:ball_jack",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "quads",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.119,
+  "joint_seam_ratio": 0.086,
+  "accel_seam_ratio": 0.58,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 12.74,
+  "mp4_kb": 49.4,
+  "qa_strip": null,
+  "passed": true
+}

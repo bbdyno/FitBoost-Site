@@ -1,0 +1,24 @@
+{
+  "key": "fx-lower-back-stretch",
+  "englishName": "Lower Back Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "pixel_seam_ratio": 0.201,
+  "joint_seam_ratio": 0.2,
+  "accel_seam_ratio": 2.537,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 19.3,
+  "mp4_kb": 42.4,
+  "qa_strip": null,
+  "passed": true
+}

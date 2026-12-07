@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-db-sit-up-twist",
+  "englishName": "Single Dumbbell Sit Up and Twist",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:crunch_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.179,
+  "joint_seam_ratio": 0.257,
+  "accel_seam_ratio": 1.882,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 19.43,
+  "mp4_kb": 47.7,
+  "qa_strip": null,
+  "passed": true
+}

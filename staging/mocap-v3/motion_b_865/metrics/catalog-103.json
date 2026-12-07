@@ -1,0 +1,22 @@
+{
+  "key": "catalog-103",
+  "englishName": "Single-Leg Cable Kickback(Cable Hip Extension)",
+  "family": "cable_cable_kickback",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00045,
+  "pixel_interior_mean_mae": 0.00185,
+  "pixel_seam_ratio": 0.245,
+  "joint_boundary_step_m": 0.0004,
+  "joint_interior_mean_m": 0.00274,
+  "joint_seam_ratio": 0.147,
+  "accel_seam_ratio": 0.298,
+  "mp4_kb": 42.8,
+  "passed": true
+}

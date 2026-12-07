@@ -1,0 +1,22 @@
+{
+  "key": "catalog-200212",
+  "englishName": "Machine Standing Hip Abductor(Standing Outter Thigh Machine)",
+  "family": "leg_machine_standing_abductor",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_boundary_mae": 0.00047,
+  "pixel_interior_mean_mae": 0.00125,
+  "pixel_seam_ratio": 0.376,
+  "joint_boundary_step_m": 0.0004,
+  "joint_interior_mean_m": 0.00202,
+  "joint_seam_ratio": 0.199,
+  "accel_seam_ratio": 0.219,
+  "mp4_kb": 41.4,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15150",
+  "englishName": "Single-Leg Band Kickback",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:leg_kick",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.138,
+  "joint_seam_ratio": 0.113,
+  "accel_seam_ratio": 2.492,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 27.83,
+  "mp4_kb": 33.5,
+  "qa_strip": null,
+  "passed": true
+}

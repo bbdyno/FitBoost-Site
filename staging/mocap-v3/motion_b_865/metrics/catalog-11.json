@@ -1,0 +1,26 @@
+{
+  "key": "catalog-11",
+  "englishName": "Burpee",
+  "family": "training_mat",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "triceps",
+    "delts",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00199,
+  "pixel_interior_mean_mae": 0.00586,
+  "pixel_seam_ratio": 0.339,
+  "joint_boundary_step_m": 0.0144,
+  "joint_interior_mean_m": 0.04984,
+  "joint_seam_ratio": 0.289,
+  "accel_seam_ratio": 1.357,
+  "mp4_kb": 81.8,
+  "passed": true
+}

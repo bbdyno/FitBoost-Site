@@ -1,0 +1,23 @@
+{
+  "key": "catalog-172",
+  "englishName": "Barbell Upright Row",
+  "family": "fw_upright_row",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "traps"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00128,
+  "pixel_interior_mean_mae": 0.00436,
+  "pixel_seam_ratio": 0.292,
+  "joint_boundary_step_m": 0.0001,
+  "joint_interior_mean_m": 0.0036,
+  "joint_seam_ratio": 0.028,
+  "accel_seam_ratio": 0.017,
+  "mp4_kb": 53.5,
+  "passed": true
+}

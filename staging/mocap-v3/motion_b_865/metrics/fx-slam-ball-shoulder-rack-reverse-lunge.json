@@ -1,0 +1,25 @@
+{
+  "key": "fx-slam-ball-shoulder-rack-reverse-lunge",
+  "englishName": "Slam Ball Shoulder Rack Reverse Lunge",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.564,
+  "joint_seam_ratio": 0.414,
+  "accel_seam_ratio": 4.453,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.59,
+  "render_sec": 25.16,
+  "mp4_kb": 56.2,
+  "qa_strip": null,
+  "passed": true
+}

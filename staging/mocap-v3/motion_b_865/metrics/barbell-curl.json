@@ -1,0 +1,22 @@
+{
+  "key": "barbell-curl",
+  "englishName": "Barbell Bicep Curl",
+  "family": "fw_curl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00148,
+  "pixel_interior_mean_mae": 0.00532,
+  "pixel_seam_ratio": 0.279,
+  "joint_boundary_step_m": 0.00055,
+  "joint_interior_mean_m": 0.00356,
+  "joint_seam_ratio": 0.154,
+  "accel_seam_ratio": 0.092,
+  "mp4_kb": 57.0,
+  "passed": true
+}

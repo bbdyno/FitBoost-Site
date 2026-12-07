@@ -1,0 +1,25 @@
+{
+  "key": "fx-ab-3-way-wheel-rollout",
+  "englishName": "Ab Wheel 3 Way Rollout",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:rollout",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.263,
+  "joint_seam_ratio": 0.257,
+  "accel_seam_ratio": 1.247,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.235,
+  "render_sec": 12.67,
+  "mp4_kb": 54.7,
+  "qa_strip": null,
+  "passed": true
+}

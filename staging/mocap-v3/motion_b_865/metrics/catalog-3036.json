@@ -1,0 +1,27 @@
+{
+  "key": "catalog-3036",
+  "englishName": "Single-Leg Barbell Deadlift",
+  "family": "fw_single_leg_dl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00073,
+  "pixel_interior_mean_mae": 0.00517,
+  "pixel_seam_ratio": 0.142,
+  "joint_boundary_step_m": 0.00141,
+  "joint_interior_mean_m": 0.01209,
+  "joint_seam_ratio": 0.117,
+  "accel_seam_ratio": 0.612,
+  "mp4_kb": 63.1,
+  "passed": true
+}

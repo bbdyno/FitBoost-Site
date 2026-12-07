@@ -1,0 +1,26 @@
+{
+  "key": "bike-erg",
+  "englishName": "BikeErg",
+  "family": "bike_spin",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "lats",
+    "abs",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00472,
+  "pixel_interior_mean_mae": 0.00482,
+  "pixel_seam_ratio": 0.98,
+  "joint_boundary_step_m": 0.01715,
+  "joint_interior_mean_m": 0.01528,
+  "joint_seam_ratio": 1.122,
+  "accel_seam_ratio": 1.046,
+  "mp4_kb": 69.5,
+  "passed": true
+}

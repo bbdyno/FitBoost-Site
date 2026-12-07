@@ -1,0 +1,25 @@
+{
+  "key": "fx-landmine-hip-squat",
+  "englishName": "Landmine Hip Squat",
+  "family": "landmine_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors"
+  ],
+  "pixel_boundary_mae": 0.00081,
+  "pixel_interior_mean_mae": 0.00453,
+  "pixel_seam_ratio": 0.178,
+  "joint_boundary_step_m": 0.00186,
+  "joint_interior_mean_m": 0.01341,
+  "joint_seam_ratio": 0.138,
+  "accel_seam_ratio": 0.848,
+  "mp4_kb": 51.0,
+  "passed": true
+}

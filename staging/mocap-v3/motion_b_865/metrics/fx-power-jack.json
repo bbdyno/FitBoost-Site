@@ -1,0 +1,25 @@
+{
+  "key": "fx-power-jack",
+  "englishName": "Power Jack",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:jumping_jack",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "calves",
+    "delts"
+  ],
+  "pixel_seam_ratio": 1.147,
+  "joint_seam_ratio": 1.053,
+  "accel_seam_ratio": 1.214,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 14.12,
+  "mp4_kb": 55.8,
+  "qa_strip": null,
+  "passed": true
+}

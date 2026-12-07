@@ -1,0 +1,23 @@
+{
+  "key": "catalog-58",
+  "englishName": "Cable Chest Press",
+  "family": "cable_dual_cable_chest_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00083,
+  "pixel_interior_mean_mae": 0.0028,
+  "pixel_seam_ratio": 0.297,
+  "joint_boundary_step_m": 0.00058,
+  "joint_interior_mean_m": 0.00431,
+  "joint_seam_ratio": 0.134,
+  "accel_seam_ratio": 0.168,
+  "mp4_kb": 59.0,
+  "passed": true
+}

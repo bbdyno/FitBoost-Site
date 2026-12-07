@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15126",
+  "englishName": "Dumbbell Lying Floor Hammer Press",
+  "family": "fw_bench_mat_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00024,
+  "pixel_interior_mean_mae": 0.00126,
+  "pixel_seam_ratio": 0.194,
+  "joint_boundary_step_m": 0.00057,
+  "joint_interior_mean_m": 0.00299,
+  "joint_seam_ratio": 0.191,
+  "accel_seam_ratio": 0.331,
+  "mp4_kb": 41.5,
+  "passed": true
+}

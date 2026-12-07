@@ -1,0 +1,24 @@
+{
+  "key": "fn-hand-release-push-up",
+  "englishName": "Hand Release Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.125,
+  "joint_seam_ratio": 0.111,
+  "accel_seam_ratio": 1.915,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.17,
+  "render_sec": 40.13,
+  "mp4_kb": 44.7,
+  "qa_strip": null,
+  "passed": true
+}

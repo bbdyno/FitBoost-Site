@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15145",
+  "englishName": "Cable Twist",
+  "family": "cable_cable_twist",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.001,
+  "pixel_interior_mean_mae": 0.00306,
+  "pixel_seam_ratio": 0.325,
+  "joint_boundary_step_m": 0.00118,
+  "joint_interior_mean_m": 0.00889,
+  "joint_seam_ratio": 0.132,
+  "accel_seam_ratio": 0.232,
+  "mp4_kb": 47.8,
+  "passed": true
+}

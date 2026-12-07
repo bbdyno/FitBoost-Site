@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3104",
+  "englishName": "Elbows Back Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.212,
+  "joint_seam_ratio": 0.085,
+  "accel_seam_ratio": 0.65,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 14.56,
+  "mp4_kb": 36.7,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15172",
+  "englishName": "Dumbbell Underhand Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00045,
+  "pixel_interior_mean_mae": 0.00146,
+  "pixel_seam_ratio": 0.312,
+  "joint_boundary_step_m": 0.001,
+  "joint_interior_mean_m": 0.00403,
+  "joint_seam_ratio": 0.249,
+  "accel_seam_ratio": 0.243,
+  "mp4_kb": 38.2,
+  "passed": true
+}

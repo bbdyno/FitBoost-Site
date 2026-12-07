@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15125",
+  "englishName": "Cable Bench Press",
+  "family": "cable_dual_bench_cable_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00066,
+  "pixel_interior_mean_mae": 0.00311,
+  "pixel_seam_ratio": 0.211,
+  "joint_boundary_step_m": 0.00063,
+  "joint_interior_mean_m": 0.00501,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 0.231,
+  "mp4_kb": 51.5,
+  "passed": true
+}

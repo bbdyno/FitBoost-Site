@@ -1,0 +1,116 @@
+[
+  {
+    "exercise": "bike",
+    "n_frames": 48,
+    "fps": 30,
+    "pixel_boundary_mae": 0.00496,
+    "pixel_interior_mean_mae": 0.00507,
+    "pixel_max_interior_mae": 0.00684,
+    "pixel_seam_ratio": 0.979,
+    "joint_boundary_step_m": 0.01723,
+    "joint_interior_mean_m": 0.0153,
+    "joint_seam_ratio": 1.126,
+    "accel_seam_ratio": 1.045,
+    "extra": {
+      "pedal_lock_err_mm": 0.039292989955964225
+    },
+    "passed": true,
+    "mp4": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/bike.mp4",
+    "gif": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/bike.gif",
+    "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/qa_strips/bike_strip.png",
+    "mp4_kb": 69.5,
+    "gif_kb": 1527.8
+  },
+  {
+    "exercise": "running",
+    "n_frames": 48,
+    "fps": 30,
+    "pixel_boundary_mae": 0.01191,
+    "pixel_interior_mean_mae": 0.01076,
+    "pixel_max_interior_mae": 0.01338,
+    "pixel_seam_ratio": 1.107,
+    "joint_boundary_step_m": 0.03905,
+    "joint_interior_mean_m": 0.03215,
+    "joint_seam_ratio": 1.215,
+    "accel_seam_ratio": 0.958,
+    "extra": {
+      "slats_per_loop": 28.0,
+      "slat_phase_err_mm": 0.0
+    },
+    "passed": true,
+    "mp4": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/running.mp4",
+    "gif": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/running.gif",
+    "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/qa_strips/running_strip.png",
+    "mp4_kb": 87.8,
+    "gif_kb": 1730.4
+  },
+  {
+    "exercise": "squat",
+    "n_frames": 78,
+    "fps": 30,
+    "pixel_boundary_mae": 0.00086,
+    "pixel_interior_mean_mae": 0.00475,
+    "pixel_max_interior_mae": 0.00752,
+    "pixel_seam_ratio": 0.181,
+    "joint_boundary_step_m": 0.002,
+    "joint_interior_mean_m": 0.00914,
+    "joint_seam_ratio": 0.219,
+    "accel_seam_ratio": 1.127,
+    "extra": {
+      "foot_slip_mm": 0.00011920928955078125
+    },
+    "passed": true,
+    "mp4": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/squat.mp4",
+    "gif": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/squat.gif",
+    "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/qa_strips/squat_strip.png",
+    "mp4_kb": 80.7,
+    "gif_kb": 2388.8
+  },
+  {
+    "exercise": "lat-pulldown",
+    "n_frames": 78,
+    "fps": 30,
+    "pixel_boundary_mae": 0.00091,
+    "pixel_interior_mean_mae": 0.00251,
+    "pixel_max_interior_mae": 0.00634,
+    "pixel_seam_ratio": 0.362,
+    "joint_boundary_step_m": 0.00086,
+    "joint_interior_mean_m": 0.00389,
+    "joint_seam_ratio": 0.222,
+    "accel_seam_ratio": 0.141,
+    "extra": {
+      "bar_travel_m": 0.48000001907348633,
+      "stack_lift_m": 0.4803810119628906,
+      "max_hand_grip_err_mm": 17.033604591823472
+    },
+    "passed": true,
+    "mp4": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/lat-pulldown.mp4",
+    "gif": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/lat-pulldown.gif",
+    "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/qa_strips/lat-pulldown_strip.png",
+    "mp4_kb": 67.0,
+    "gif_kb": 1594.8
+  },
+  {
+    "exercise": "burpee",
+    "n_frames": 96,
+    "fps": 30,
+    "pixel_boundary_mae": 0.00131,
+    "pixel_interior_mean_mae": 0.00464,
+    "pixel_max_interior_mae": 0.00983,
+    "pixel_seam_ratio": 0.283,
+    "joint_boundary_step_m": 0.01017,
+    "joint_interior_mean_m": 0.03756,
+    "joint_seam_ratio": 0.271,
+    "accel_seam_ratio": 1.446,
+    "extra": {
+      "pelvis_return_err_m": 0.0017104451169448437,
+      "pelvis_return_ratio": 0.058381343315093384
+    },
+    "passed": true,
+    "mp4": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/burpee.mp4",
+    "gif": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/burpee.gif",
+    "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/pilot_b/qa_strips/burpee_strip.png",
+    "mp4_kb": 95.2,
+    "gif_kb": 1826.3
+  }
+]

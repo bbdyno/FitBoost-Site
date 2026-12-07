@@ -1,0 +1,23 @@
+{
+  "key": "catalog-198",
+  "englishName": "Dumbbell Side Bend",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:side_bend",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 1.492,
+  "joint_seam_ratio": 1.591,
+  "accel_seam_ratio": 0.425,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 14.28,
+  "mp4_kb": 37.3,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/side_bend__\ub364\ubca8__catalog-198.png",
+  "passed": true
+}

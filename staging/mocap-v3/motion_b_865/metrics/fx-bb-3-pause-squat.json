@@ -1,0 +1,23 @@
+{
+  "key": "fx-bb-3-pause-squat",
+  "englishName": "Barbell 3 Pause Squat",
+  "family": "fw_barbell_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00109,
+  "pixel_interior_mean_mae": 0.00611,
+  "pixel_seam_ratio": 0.178,
+  "joint_boundary_step_m": 0.00212,
+  "joint_interior_mean_m": 0.0149,
+  "joint_seam_ratio": 0.142,
+  "accel_seam_ratio": 1.275,
+  "mp4_kb": 59.7,
+  "passed": true
+}

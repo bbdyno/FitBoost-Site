@@ -1,0 +1,22 @@
+{
+  "key": "fx-cable-chest-fly",
+  "englishName": "Cable Chest Fly (Low to High)",
+  "family": "cable_dual_cable_fly",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00137,
+  "pixel_interior_mean_mae": 0.00416,
+  "pixel_seam_ratio": 0.329,
+  "joint_boundary_step_m": 0.00022,
+  "joint_interior_mean_m": 0.00725,
+  "joint_seam_ratio": 0.031,
+  "accel_seam_ratio": 0.038,
+  "mp4_kb": 57.7,
+  "passed": true
+}

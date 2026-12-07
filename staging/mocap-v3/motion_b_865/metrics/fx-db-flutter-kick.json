@@ -1,0 +1,23 @@
+{
+  "key": "fx-db-flutter-kick",
+  "englishName": "Dumbbell Flutter Kick",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:flutter",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_seam_ratio": 1.496,
+  "joint_seam_ratio": 1.474,
+  "accel_seam_ratio": 0.347,
+  "min_foot_z_m": 0.2542,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 46.2,
+  "mp4_kb": 34.1,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/flutter__\ub364\ubca8__fx-db-flutter-kick.png",
+  "passed": true
+}

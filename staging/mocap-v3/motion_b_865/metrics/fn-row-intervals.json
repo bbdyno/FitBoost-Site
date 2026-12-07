@@ -1,0 +1,24 @@
+{
+  "key": "fn-row-intervals",
+  "englishName": "Row Intervals",
+  "family": "rowing_erg",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "glutes",
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00025,
+  "pixel_interior_mean_mae": 0.00327,
+  "pixel_seam_ratio": 0.076,
+  "joint_boundary_step_m": 0.00036,
+  "joint_interior_mean_m": 0.02064,
+  "joint_seam_ratio": 0.018,
+  "accel_seam_ratio": 0.019,
+  "mp4_kb": 44.8,
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "key": "catalog-3100",
+  "englishName": "Barbell Overhead Squat",
+  "family": "fw_squat_overhead",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00135,
+  "pixel_interior_mean_mae": 0.00768,
+  "pixel_seam_ratio": 0.176,
+  "joint_boundary_step_m": 0.00213,
+  "joint_interior_mean_m": 0.015,
+  "joint_seam_ratio": 0.142,
+  "accel_seam_ratio": 0.849,
+  "mp4_kb": 70.7,
+  "passed": true
+}

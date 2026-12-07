@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3071",
+  "englishName": "Cable Y-Raise",
+  "family": "cable_dual_cable_y_raise",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00093,
+  "pixel_interior_mean_mae": 0.00552,
+  "pixel_seam_ratio": 0.169,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.00557,
+  "joint_seam_ratio": 0.082,
+  "accel_seam_ratio": 0.108,
+  "mp4_kb": 75.0,
+  "passed": true
+}

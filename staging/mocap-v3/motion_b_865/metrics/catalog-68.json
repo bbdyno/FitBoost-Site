@@ -1,0 +1,27 @@
+{
+  "key": "catalog-68",
+  "englishName": "Snatch",
+  "family": "fw_snatch",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "traps",
+    "delts",
+    "biceps",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00284,
+  "pixel_interior_mean_mae": 0.00812,
+  "pixel_seam_ratio": 0.349,
+  "joint_boundary_step_m": 0.00197,
+  "joint_interior_mean_m": 0.01341,
+  "joint_seam_ratio": 0.147,
+  "accel_seam_ratio": 0.073,
+  "mp4_kb": 91.2,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3001",
+  "englishName": "Barbell Step Up",
+  "family": "fw_step_up",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00104,
+  "pixel_interior_mean_mae": 0.00716,
+  "pixel_seam_ratio": 0.145,
+  "joint_boundary_step_m": 0.00217,
+  "joint_interior_mean_m": 0.01852,
+  "joint_seam_ratio": 0.117,
+  "accel_seam_ratio": 0.563,
+  "mp4_kb": 66.4,
+  "passed": true
+}

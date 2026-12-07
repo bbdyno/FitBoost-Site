@@ -1,0 +1,23 @@
+{
+  "key": "fx-single-db-front-raise",
+  "englishName": "Dumbbell One Arm Front Raise",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:one_side",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "chest"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 1.542,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 17.84,
+  "mp4_kb": 30.6,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15015",
+  "englishName": "Wide Grip Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00076,
+  "pixel_interior_mean_mae": 0.00404,
+  "pixel_seam_ratio": 0.187,
+  "joint_boundary_step_m": 0.0005,
+  "joint_interior_mean_m": 0.00387,
+  "joint_seam_ratio": 0.129,
+  "accel_seam_ratio": 0.249,
+  "mp4_kb": 43.4,
+  "passed": true
+}

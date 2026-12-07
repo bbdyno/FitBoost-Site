@@ -1,0 +1,27 @@
+{
+  "key": "catalog-83",
+  "englishName": "Sumo Deadlift",
+  "family": "fw_sumo",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00084,
+  "pixel_interior_mean_mae": 0.00661,
+  "pixel_seam_ratio": 0.128,
+  "joint_boundary_step_m": 0.00141,
+  "joint_interior_mean_m": 0.01226,
+  "joint_seam_ratio": 0.115,
+  "accel_seam_ratio": 0.656,
+  "mp4_kb": 58.8,
+  "passed": true
+}

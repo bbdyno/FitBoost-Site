@@ -1,0 +1,24 @@
+{
+  "key": "fn-half-burpee",
+  "englishName": "Half Burpee",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:burpee",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "abs"
+  ],
+  "pixel_seam_ratio": 1.381,
+  "joint_seam_ratio": 1.137,
+  "accel_seam_ratio": 1.268,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.4169,
+  "render_sec": 41.35,
+  "mp4_kb": 69.2,
+  "qa_strip": null,
+  "passed": true
+}

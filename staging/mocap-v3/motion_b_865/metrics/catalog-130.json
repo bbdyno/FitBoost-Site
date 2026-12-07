@@ -1,0 +1,22 @@
+{
+  "key": "catalog-130",
+  "englishName": "Cable Preacher Curl",
+  "family": "cable_cable_preacher",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00058,
+  "pixel_interior_mean_mae": 0.00215,
+  "pixel_seam_ratio": 0.271,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.00245,
+  "joint_seam_ratio": 0.268,
+  "accel_seam_ratio": 0.46,
+  "mp4_kb": 45.7,
+  "passed": true
+}

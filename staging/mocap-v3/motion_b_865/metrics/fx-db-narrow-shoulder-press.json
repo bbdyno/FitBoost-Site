@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-narrow-shoulder-press",
+  "englishName": "Dumbbell Narrow Shoulder Press",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "chest"
+  ],
+  "pixel_seam_ratio": 0.132,
+  "joint_seam_ratio": 0.089,
+  "accel_seam_ratio": 1.999,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 38.66,
+  "mp4_kb": 34.7,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/seated_band_row__\ub364\ubca8__fx-db-narrow-shoulder-press.png",
+  "passed": true
+}

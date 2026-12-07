@@ -1,0 +1,24 @@
+{
+  "key": "catalog-170",
+  "englishName": "One Arm Dumbbell Row",
+  "family": "fw_one_arm_row",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00028,
+  "pixel_interior_mean_mae": 0.00098,
+  "pixel_seam_ratio": 0.283,
+  "joint_boundary_step_m": 0.00044,
+  "joint_interior_mean_m": 0.00208,
+  "joint_seam_ratio": 0.211,
+  "accel_seam_ratio": 0.159,
+  "mp4_kb": 41.2,
+  "passed": true
+}

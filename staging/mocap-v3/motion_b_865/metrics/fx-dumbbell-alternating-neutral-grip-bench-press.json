@@ -1,0 +1,24 @@
+{
+  "key": "fx-dumbbell-alternating-neutral-grip-bench-press",
+  "englishName": "Dumbbell Alternating Neutral Grip Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00021,
+  "pixel_interior_mean_mae": 0.00163,
+  "pixel_seam_ratio": 0.128,
+  "joint_boundary_step_m": 0.00035,
+  "joint_interior_mean_m": 0.00377,
+  "joint_seam_ratio": 0.093,
+  "accel_seam_ratio": 0.788,
+  "mp4_kb": 35.6,
+  "passed": true
+}

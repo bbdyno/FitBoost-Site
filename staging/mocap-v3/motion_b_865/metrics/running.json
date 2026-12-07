@@ -1,0 +1,25 @@
+{
+  "key": "running",
+  "englishName": "Outdoor Running",
+  "family": "treadmill_run",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "abs",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.01165,
+  "pixel_interior_mean_mae": 0.01068,
+  "pixel_seam_ratio": 1.091,
+  "joint_boundary_step_m": 0.03905,
+  "joint_interior_mean_m": 0.03233,
+  "joint_seam_ratio": 1.208,
+  "accel_seam_ratio": 0.953,
+  "mp4_kb": 85.9,
+  "passed": true
+}

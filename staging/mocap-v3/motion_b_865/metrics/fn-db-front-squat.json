@@ -1,0 +1,24 @@
+{
+  "key": "fn-db-front-squat",
+  "englishName": "Dumbbell Front Squat",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.094,
+  "joint_seam_ratio": 0.066,
+  "accel_seam_ratio": 1.499,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.4858,
+  "render_sec": 8.49,
+  "mp4_kb": 47.8,
+  "qa_strip": null,
+  "passed": true
+}

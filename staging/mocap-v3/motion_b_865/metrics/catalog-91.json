@@ -1,0 +1,20 @@
+{
+  "key": "catalog-91",
+  "englishName": "Leg Extension",
+  "family": "leg_machine_extension",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00064,
+  "pixel_interior_mean_mae": 0.00261,
+  "pixel_seam_ratio": 0.245,
+  "joint_boundary_step_m": 0.00099,
+  "joint_interior_mean_m": 0.00527,
+  "joint_seam_ratio": 0.189,
+  "accel_seam_ratio": 0.149,
+  "mp4_kb": 57.5,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "fx-incline-narrow-push-up",
+  "englishName": "Incline Narrow Push Up",
+  "family": "fw_bench_flat_incline_pushup",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00025,
+  "pixel_interior_mean_mae": 0.00178,
+  "pixel_seam_ratio": 0.142,
+  "joint_boundary_step_m": 0.0007,
+  "joint_interior_mean_m": 0.00575,
+  "joint_seam_ratio": 0.122,
+  "accel_seam_ratio": 0.183,
+  "mp4_kb": 43.4,
+  "passed": true
+}

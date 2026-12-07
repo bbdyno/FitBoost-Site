@@ -1,0 +1,20 @@
+{
+  "key": "catalog-229",
+  "englishName": "Cable Rope Tricep Extension(Tricep Rope Pushdown)",
+  "family": "cable_pushdown",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00027,
+  "pixel_interior_mean_mae": 0.00164,
+  "pixel_seam_ratio": 0.167,
+  "joint_boundary_step_m": 0.00049,
+  "joint_interior_mean_m": 0.00265,
+  "joint_seam_ratio": 0.183,
+  "accel_seam_ratio": 0.322,
+  "mp4_kb": 43.0,
+  "passed": true
+}

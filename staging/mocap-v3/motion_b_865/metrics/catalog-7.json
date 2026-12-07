@@ -1,0 +1,25 @@
+{
+  "key": "catalog-7",
+  "englishName": "Russian Twist",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:russian_twist",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "delts"
+  ],
+  "pixel_seam_ratio": 1.524,
+  "joint_seam_ratio": 1.694,
+  "accel_seam_ratio": 0.974,
+  "min_foot_z_m": 0.2553,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 14.63,
+  "mp4_kb": 43.0,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/russian_twist__\ub9e8\ubab8__catalog-7.png",
+  "passed": true
+}

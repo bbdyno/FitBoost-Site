@@ -1,0 +1,22 @@
+{
+  "key": "catalog-94",
+  "englishName": "Dumbbell Incline Fly",
+  "family": "fw_bench_incline_fly",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00039,
+  "pixel_interior_mean_mae": 0.0019,
+  "pixel_seam_ratio": 0.205,
+  "joint_boundary_step_m": 0.0004,
+  "joint_interior_mean_m": 0.00494,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 0.118,
+  "mp4_kb": 45.0,
+  "passed": true
+}

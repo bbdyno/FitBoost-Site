@@ -1,0 +1,25 @@
+{
+  "key": "catalog-3102",
+  "englishName": "Barbell Good Morning",
+  "family": "fw_good_morning",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00055,
+  "pixel_interior_mean_mae": 0.00529,
+  "pixel_seam_ratio": 0.103,
+  "joint_boundary_step_m": 0.00084,
+  "joint_interior_mean_m": 0.01056,
+  "joint_seam_ratio": 0.079,
+  "accel_seam_ratio": 0.476,
+  "mp4_kb": 49.5,
+  "passed": true
+}

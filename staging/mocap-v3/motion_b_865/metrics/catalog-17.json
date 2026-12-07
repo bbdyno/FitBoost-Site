@@ -1,0 +1,24 @@
+{
+  "key": "catalog-17",
+  "englishName": "Walking",
+  "family": "treadmill_walk",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "abs",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00684,
+  "pixel_interior_mean_mae": 0.00697,
+  "pixel_seam_ratio": 0.982,
+  "joint_boundary_step_m": 0.02197,
+  "joint_interior_mean_m": 0.01916,
+  "joint_seam_ratio": 1.147,
+  "accel_seam_ratio": 1.242,
+  "mp4_kb": 69.1,
+  "passed": true
+}

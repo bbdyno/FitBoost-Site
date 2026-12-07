@@ -1,0 +1,25 @@
+{
+  "key": "fx-slam-ball-good-morning",
+  "englishName": "Slam Ball Good Morning",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.125,
+  "joint_seam_ratio": 0.088,
+  "accel_seam_ratio": 1.86,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 14.99,
+  "mp4_kb": 43.0,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,26 @@
+{
+  "key": "fx-slam-ball-kneeling-slam",
+  "englishName": "Slam Ball Kneeling Slam",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:posture",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors",
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.585,
+  "joint_seam_ratio": 0.519,
+  "accel_seam_ratio": 0.771,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.2799,
+  "render_sec": 15.77,
+  "mp4_kb": 47.6,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/kneeling_slam__\uc2ac\ub7a8\ubcfc__fx-slam-ball-kneeling-slam.png",
+  "passed": true
+}

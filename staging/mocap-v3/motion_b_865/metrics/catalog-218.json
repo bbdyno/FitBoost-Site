@@ -1,0 +1,23 @@
+{
+  "key": "catalog-218",
+  "englishName": "Dumbbell Tricep Kickback",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:triceps",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.178,
+  "joint_seam_ratio": 0.162,
+  "accel_seam_ratio": 2.016,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.84,
+  "render_sec": 14.76,
+  "mp4_kb": 34.1,
+  "qa_strip": null,
+  "passed": true
+}

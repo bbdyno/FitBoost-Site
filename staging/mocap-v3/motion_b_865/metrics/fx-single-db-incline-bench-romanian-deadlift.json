@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-db-incline-bench-romanian-deadlift",
+  "englishName": "Single Dumbbell Incline Bench Romanian Deadlift",
+  "family": "fw_rdl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_boundary_mae": 0.00045,
+  "pixel_interior_mean_mae": 0.00278,
+  "pixel_seam_ratio": 0.162,
+  "joint_boundary_step_m": 0.00118,
+  "joint_interior_mean_m": 0.01,
+  "joint_seam_ratio": 0.118,
+  "accel_seam_ratio": 0.535,
+  "mp4_kb": 44.2,
+  "passed": true
+}

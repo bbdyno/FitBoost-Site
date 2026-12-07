@@ -1,0 +1,24 @@
+{
+  "key": "fx-band-squat-side-shuffle",
+  "englishName": "Band Squat Side Shuffle",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:shuffle",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.703,
+  "joint_seam_ratio": 0.602,
+  "accel_seam_ratio": 4.347,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.72,
+  "render_sec": 25.42,
+  "mp4_kb": 42.3,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/shuffle__\ubc34\ub4dc__fx-band-squat-side-shuffle.png",
+  "passed": true
+}

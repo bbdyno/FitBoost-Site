@@ -1,0 +1,24 @@
+{
+  "key": "fn-plank-shoulder-tap",
+  "englishName": "Plank Shoulder Tap",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:plank_move",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "chest"
+  ],
+  "pixel_seam_ratio": 0.181,
+  "joint_seam_ratio": 0.124,
+  "accel_seam_ratio": 0.594,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.445,
+  "render_sec": 11.89,
+  "mp4_kb": 37.8,
+  "qa_strip": null,
+  "passed": true
+}

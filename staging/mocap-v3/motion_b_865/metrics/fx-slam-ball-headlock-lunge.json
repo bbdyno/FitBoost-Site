@@ -1,0 +1,25 @@
+{
+  "key": "fx-slam-ball-headlock-lunge",
+  "englishName": "Slam Ball Headlock Lunge",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "abs",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.655,
+  "joint_seam_ratio": 0.755,
+  "accel_seam_ratio": 5.511,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.59,
+  "render_sec": 16.67,
+  "mp4_kb": 68.9,
+  "qa_strip": null,
+  "passed": true
+}

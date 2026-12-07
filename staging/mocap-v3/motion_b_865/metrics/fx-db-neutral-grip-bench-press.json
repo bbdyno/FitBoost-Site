@@ -1,0 +1,23 @@
+{
+  "key": "fx-db-neutral-grip-bench-press",
+  "englishName": "Dumbbell Neutral Grip Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00031,
+  "pixel_interior_mean_mae": 0.00162,
+  "pixel_seam_ratio": 0.19,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.00376,
+  "joint_seam_ratio": 0.176,
+  "accel_seam_ratio": 0.351,
+  "mp4_kb": 34.7,
+  "passed": true
+}

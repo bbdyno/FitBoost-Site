@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-dumbbell-offset-forward-lunge",
+  "englishName": "Double Dumbbell Offset Forward Lunge",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.588,
+  "joint_seam_ratio": 0.762,
+  "accel_seam_ratio": 5.534,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 57.14,
+  "mp4_kb": 70.1,
+  "qa_strip": null,
+  "passed": true
+}

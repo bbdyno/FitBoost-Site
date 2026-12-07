@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15035",
+  "englishName": "Smith Machine Close Grip Bench Press",
+  "family": "smith_bench_flat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00075,
+  "pixel_interior_mean_mae": 0.00366,
+  "pixel_seam_ratio": 0.205,
+  "joint_boundary_step_m": 0.00093,
+  "joint_interior_mean_m": 0.00363,
+  "joint_seam_ratio": 0.257,
+  "accel_seam_ratio": 0.489,
+  "mp4_kb": 46.0,
+  "passed": true
+}

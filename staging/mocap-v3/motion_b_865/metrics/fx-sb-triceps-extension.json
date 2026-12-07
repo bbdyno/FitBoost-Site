@@ -1,0 +1,24 @@
+{
+  "key": "fx-sb-triceps-extension",
+  "englishName": "Slam Ball Triceps Extension",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:triceps",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.101,
+  "joint_seam_ratio": 0.113,
+  "accel_seam_ratio": 2.497,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 12.46,
+  "mp4_kb": 35.2,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/triceps__\uc2ac\ub7a8\ubcfc__fx-sb-triceps-extension.png",
+  "passed": true
+}

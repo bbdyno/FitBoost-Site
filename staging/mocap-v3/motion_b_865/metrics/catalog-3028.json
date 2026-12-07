@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3028",
+  "englishName": "Plate Loaded Chest Press",
+  "family": "lever_chest_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00059,
+  "pixel_interior_mean_mae": 0.0031,
+  "pixel_seam_ratio": 0.191,
+  "joint_boundary_step_m": 0.00067,
+  "joint_interior_mean_m": 0.00503,
+  "joint_seam_ratio": 0.133,
+  "accel_seam_ratio": 0.242,
+  "mp4_kb": 48.6,
+  "passed": true
+}

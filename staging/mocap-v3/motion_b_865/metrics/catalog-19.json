@@ -1,0 +1,22 @@
+{
+  "key": "catalog-19",
+  "englishName": "Machine Thigh Adductor(Inner Thigh Machine, Machine Hip Adductor)",
+  "family": "leg_machine_adductor",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_boundary_mae": 0.00067,
+  "pixel_interior_mean_mae": 0.00222,
+  "pixel_seam_ratio": 0.304,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.00238,
+  "joint_seam_ratio": 0.195,
+  "accel_seam_ratio": 0.172,
+  "mp4_kb": 61.4,
+  "passed": true
+}

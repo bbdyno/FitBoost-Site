@@ -1,0 +1,23 @@
+{
+  "key": "lat-pulldown",
+  "englishName": "Lat Pulldown",
+  "family": "lat_pulldown",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00111,
+  "pixel_interior_mean_mae": 0.00284,
+  "pixel_seam_ratio": 0.39,
+  "joint_boundary_step_m": 0.00109,
+  "joint_interior_mean_m": 0.00501,
+  "joint_seam_ratio": 0.218,
+  "accel_seam_ratio": 0.184,
+  "mp4_kb": 58.8,
+  "passed": true
+}

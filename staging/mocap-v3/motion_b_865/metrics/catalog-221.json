@@ -1,0 +1,23 @@
+{
+  "key": "catalog-221",
+  "englishName": "One Arm Dumbbell Tricep Extension",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:one_side",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.125,
+  "accel_seam_ratio": 2.59,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 15.45,
+  "mp4_kb": 33.2,
+  "qa_strip": null,
+  "passed": true
+}

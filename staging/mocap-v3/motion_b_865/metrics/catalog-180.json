@@ -1,0 +1,22 @@
+{
+  "key": "catalog-180",
+  "englishName": "Inverted Row",
+  "family": "station_inverted_row_inverted_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00053,
+  "pixel_interior_mean_mae": 0.00242,
+  "pixel_seam_ratio": 0.218,
+  "joint_boundary_step_m": 0.00235,
+  "joint_interior_mean_m": 0.01192,
+  "joint_seam_ratio": 0.198,
+  "accel_seam_ratio": 0.172,
+  "mp4_kb": 43.0,
+  "passed": true
+}

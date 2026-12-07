@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15149",
+  "englishName": "Band Leg Side Kick",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:leg_kick",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.118,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 3.347,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 29.18,
+  "mp4_kb": 40.6,
+  "qa_strip": null,
+  "passed": true
+}

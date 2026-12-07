@@ -1,0 +1,24 @@
+{
+  "key": "catalog-200236",
+  "englishName": "Plate Driver",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:chop",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 1.493,
+  "joint_seam_ratio": 1.534,
+  "accel_seam_ratio": 1.01,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 28.66,
+  "mp4_kb": 39.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/chop__\ud50c\ub808\uc774\ud2b8__catalog-200236.png",
+  "passed": true
+}

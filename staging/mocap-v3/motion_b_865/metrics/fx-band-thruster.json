@@ -1,0 +1,25 @@
+{
+  "key": "fx-band-thruster",
+  "englishName": "Band Thruster",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:thruster",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "delts"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.084,
+  "joint_seam_ratio": 0.071,
+  "accel_seam_ratio": 1.299,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5,
+  "render_sec": 34.58,
+  "mp4_kb": 59.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/thruster__\ubc34\ub4dc__fx-band-thruster.png",
+  "passed": true
+}

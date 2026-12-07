@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-db-bench-arnold-thruster",
+  "englishName": "Double Dumbbell Bench Arnold Thruster",
+  "family": "fw_thruster",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00083,
+  "pixel_interior_mean_mae": 0.00427,
+  "pixel_seam_ratio": 0.194,
+  "joint_boundary_step_m": 0.00183,
+  "joint_interior_mean_m": 0.01451,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 1.52,
+  "mp4_kb": 57.3,
+  "passed": true
+}

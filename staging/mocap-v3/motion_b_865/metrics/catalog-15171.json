@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15171",
+  "englishName": "Cable Seated Wide Grip Row",
+  "family": "seated_cable_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00074,
+  "pixel_interior_mean_mae": 0.00274,
+  "pixel_seam_ratio": 0.271,
+  "joint_boundary_step_m": 0.00049,
+  "joint_interior_mean_m": 0.00589,
+  "joint_seam_ratio": 0.083,
+  "accel_seam_ratio": 0.084,
+  "mp4_kb": 48.7,
+  "passed": true
+}

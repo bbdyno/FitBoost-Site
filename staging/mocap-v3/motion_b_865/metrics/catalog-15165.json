@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15165",
+  "englishName": "Lever Reverse Grip High Row",
+  "family": "lever_high_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00078,
+  "pixel_interior_mean_mae": 0.00247,
+  "pixel_seam_ratio": 0.316,
+  "joint_boundary_step_m": 0.00028,
+  "joint_interior_mean_m": 0.00608,
+  "joint_seam_ratio": 0.045,
+  "accel_seam_ratio": 0.035,
+  "mp4_kb": 50.1,
+  "passed": true
+}

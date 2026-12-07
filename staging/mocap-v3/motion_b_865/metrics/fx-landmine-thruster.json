@@ -1,0 +1,24 @@
+{
+  "key": "fx-landmine-thruster",
+  "englishName": "Landmine Thruster",
+  "family": "landmine_thruster",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "delts"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00166,
+  "pixel_interior_mean_mae": 0.00622,
+  "pixel_seam_ratio": 0.268,
+  "joint_boundary_step_m": 0.0024,
+  "joint_interior_mean_m": 0.01824,
+  "joint_seam_ratio": 0.131,
+  "accel_seam_ratio": 1.086,
+  "mp4_kb": 57.5,
+  "passed": true
+}

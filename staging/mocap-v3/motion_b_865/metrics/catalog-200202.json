@@ -1,0 +1,22 @@
+{
+  "key": "catalog-200202",
+  "englishName": "Cable Crossover High Fly",
+  "family": "cable_dual_cable_fly",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00196,
+  "pixel_interior_mean_mae": 0.00479,
+  "pixel_seam_ratio": 0.41,
+  "joint_boundary_step_m": 0.00205,
+  "joint_interior_mean_m": 0.00744,
+  "joint_seam_ratio": 0.275,
+  "accel_seam_ratio": 0.384,
+  "mp4_kb": 66.1,
+  "passed": true
+}

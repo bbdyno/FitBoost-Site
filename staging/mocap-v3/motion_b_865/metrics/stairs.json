@@ -1,0 +1,25 @@
+{
+  "key": "stairs",
+  "englishName": "Stair Stepper",
+  "family": "stair_climber",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "abs",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00253,
+  "pixel_interior_mean_mae": 0.00202,
+  "pixel_seam_ratio": 1.248,
+  "joint_boundary_step_m": 0.00907,
+  "joint_interior_mean_m": 0.00893,
+  "joint_seam_ratio": 1.015,
+  "accel_seam_ratio": 2.494,
+  "mp4_kb": 49.8,
+  "passed": true
+}

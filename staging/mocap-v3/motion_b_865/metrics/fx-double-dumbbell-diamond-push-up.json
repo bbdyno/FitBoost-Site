@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-dumbbell-diamond-push-up",
+  "englishName": "Double Dumbbell Diamond Push-Up",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:pushup_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.13,
+  "joint_seam_ratio": 0.117,
+  "accel_seam_ratio": 2.561,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.17,
+  "render_sec": 42.15,
+  "mp4_kb": 43.7,
+  "qa_strip": null,
+  "passed": true
+}

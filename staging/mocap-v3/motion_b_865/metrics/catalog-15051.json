@@ -1,0 +1,20 @@
+{
+  "key": "catalog-15051",
+  "englishName": "Cable Reverse Grip Pushdown",
+  "family": "cable_pushdown",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00055,
+  "pixel_interior_mean_mae": 0.00222,
+  "pixel_seam_ratio": 0.246,
+  "joint_boundary_step_m": 0.00045,
+  "joint_interior_mean_m": 0.00254,
+  "joint_seam_ratio": 0.178,
+  "accel_seam_ratio": 0.314,
+  "mp4_kb": 46.4,
+  "passed": true
+}

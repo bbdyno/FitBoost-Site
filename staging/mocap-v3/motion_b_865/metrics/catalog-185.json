@@ -1,0 +1,22 @@
+{
+  "key": "catalog-185",
+  "englishName": "Barbell Shoulder Press(Overhead Press, Military Press)",
+  "family": "fw_ohp",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00099,
+  "pixel_interior_mean_mae": 0.00421,
+  "pixel_seam_ratio": 0.234,
+  "joint_boundary_step_m": 0.00098,
+  "joint_interior_mean_m": 0.00463,
+  "joint_seam_ratio": 0.211,
+  "accel_seam_ratio": 0.33,
+  "mp4_kb": 61.7,
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "key": "fx-lunge-to-reach-stretch",
+  "englishName": "Lunge to Reach Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.126,
+  "joint_seam_ratio": 0.075,
+  "accel_seam_ratio": 0.371,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.455,
+  "render_sec": 17.88,
+  "mp4_kb": 45.9,
+  "qa_strip": null,
+  "passed": true
+}

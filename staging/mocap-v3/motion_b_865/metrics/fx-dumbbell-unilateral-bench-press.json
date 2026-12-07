@@ -1,0 +1,24 @@
+{
+  "key": "fx-dumbbell-unilateral-bench-press",
+  "englishName": "Dumbbell Unilateral Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00018,
+  "pixel_interior_mean_mae": 0.00095,
+  "pixel_seam_ratio": 0.188,
+  "joint_boundary_step_m": 0.00033,
+  "joint_interior_mean_m": 0.00188,
+  "joint_seam_ratio": 0.176,
+  "accel_seam_ratio": 0.351,
+  "mp4_kb": 30.8,
+  "passed": true
+}

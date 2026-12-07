@@ -1,0 +1,22 @@
+{
+  "key": "fx-cable-alt-curl",
+  "englishName": "Cable Alternating Curl",
+  "family": "cable_dual_cable_curl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00209,
+  "pixel_interior_mean_mae": 0.00458,
+  "pixel_seam_ratio": 0.457,
+  "joint_boundary_step_m": 0.00129,
+  "joint_interior_mean_m": 0.00294,
+  "joint_seam_ratio": 0.439,
+  "accel_seam_ratio": 0.733,
+  "mp4_kb": 71.2,
+  "passed": true
+}

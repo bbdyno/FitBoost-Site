@@ -1,0 +1,26 @@
+{
+  "key": "catalog-5",
+  "englishName": "Jumping Jack",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:jumping_jack",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "glutes",
+    "delts",
+    "calves"
+  ],
+  "pixel_seam_ratio": 1.146,
+  "joint_seam_ratio": 1.053,
+  "accel_seam_ratio": 1.214,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 17.19,
+  "mp4_kb": 55.8,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/jumping_jack__\ub9e8\ubab8__catalog-5.png",
+  "passed": true
+}

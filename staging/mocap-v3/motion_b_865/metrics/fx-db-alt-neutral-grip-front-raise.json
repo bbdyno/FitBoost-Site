@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-alt-neutral-grip-front-raise",
+  "englishName": "Dumbbell Alternating Neutral Grip Front Raise",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:raise_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.321,
+  "joint_seam_ratio": 0.338,
+  "accel_seam_ratio": 2.262,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 26.12,
+  "mp4_kb": 39.2,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/raise_more__\ub364\ubca8__fx-db-alt-neutral-grip-front-raise.png",
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "key": "fx-plate-deficit-single-kb-sumo-deadlift",
+  "englishName": "Plate Deficit Single Kettlebell Sumo Deadlift",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:hinge_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.093,
+  "joint_seam_ratio": 0.085,
+  "accel_seam_ratio": 1.772,
+  "min_foot_z_m": 0.045,
+  "min_pelvis_z_m": 0.82,
+  "render_sec": 18.4,
+  "mp4_kb": 48.8,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "catalog-97",
+  "englishName": "Machine Reverse Fly(Peckdeck Rear Delt, Machine Rear Delt Fly)",
+  "family": "lever_rear_delt",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00099,
+  "pixel_interior_mean_mae": 0.00268,
+  "pixel_seam_ratio": 0.37,
+  "joint_boundary_step_m": 0.00151,
+  "joint_interior_mean_m": 0.00659,
+  "joint_seam_ratio": 0.229,
+  "accel_seam_ratio": 0.363,
+  "mp4_kb": 51.2,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15170",
+  "englishName": "Cable Seated Underhand Row",
+  "family": "seated_cable_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00072,
+  "pixel_interior_mean_mae": 0.00265,
+  "pixel_seam_ratio": 0.271,
+  "joint_boundary_step_m": 0.00045,
+  "joint_interior_mean_m": 0.00579,
+  "joint_seam_ratio": 0.079,
+  "accel_seam_ratio": 0.079,
+  "mp4_kb": 48.6,
+  "passed": true
+}

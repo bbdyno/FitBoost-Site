@@ -1,0 +1,20 @@
+{
+  "key": "catalog-222",
+  "englishName": "Barbell Incline Triceps Extension(Skullcrusher)",
+  "family": "fw_bench_incline_skullcrusher",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00072,
+  "pixel_interior_mean_mae": 0.00326,
+  "pixel_seam_ratio": 0.222,
+  "joint_boundary_step_m": 0.00044,
+  "joint_interior_mean_m": 0.00262,
+  "joint_seam_ratio": 0.166,
+  "accel_seam_ratio": 0.243,
+  "mp4_kb": 49.1,
+  "passed": true
+}

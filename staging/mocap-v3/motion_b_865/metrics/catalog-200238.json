@@ -1,0 +1,24 @@
+{
+  "key": "catalog-200238",
+  "englishName": "Barbell Bulgarian Split Squat",
+  "family": "fw_bulgarian",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00063,
+  "pixel_interior_mean_mae": 0.00433,
+  "pixel_seam_ratio": 0.146,
+  "joint_boundary_step_m": 0.00107,
+  "joint_interior_mean_m": 0.00954,
+  "joint_seam_ratio": 0.112,
+  "accel_seam_ratio": 0.71,
+  "mp4_kb": 56.1,
+  "passed": true
+}

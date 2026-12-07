@@ -1,0 +1,23 @@
+{
+  "key": "fx-double-plate-lateral-raise",
+  "englishName": "Double Plate Lateral Raise",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps"
+  ],
+  "pixel_seam_ratio": 0.138,
+  "joint_seam_ratio": 0.119,
+  "accel_seam_ratio": 2.432,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 36.21,
+  "mp4_kb": 42.5,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3009",
+  "englishName": "Sprint",
+  "family": "treadmill_sprint",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.01168,
+  "pixel_interior_mean_mae": 0.01081,
+  "pixel_seam_ratio": 1.08,
+  "joint_boundary_step_m": 0.04448,
+  "joint_interior_mean_m": 0.03681,
+  "joint_seam_ratio": 1.208,
+  "accel_seam_ratio": 0.973,
+  "mp4_kb": 84.3,
+  "passed": true
+}

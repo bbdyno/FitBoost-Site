@@ -1,0 +1,22 @@
+{
+  "key": "catalog-102",
+  "englishName": "Glute Kickback Machine(Machine Hip Extension)",
+  "family": "leg_machine_glute_kickback",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00053,
+  "pixel_interior_mean_mae": 0.0014,
+  "pixel_seam_ratio": 0.378,
+  "joint_boundary_step_m": 0.0006,
+  "joint_interior_mean_m": 0.00309,
+  "joint_seam_ratio": 0.193,
+  "accel_seam_ratio": 0.163,
+  "mp4_kb": 46.9,
+  "passed": true
+}

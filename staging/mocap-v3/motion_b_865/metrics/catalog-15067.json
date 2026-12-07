@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15067",
+  "englishName": "Weighted Back Extension",
+  "family": "back_ext_bench",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "erectors",
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00036,
+  "pixel_interior_mean_mae": 0.0033,
+  "pixel_seam_ratio": 0.109,
+  "joint_boundary_step_m": 0.00083,
+  "joint_interior_mean_m": 0.00846,
+  "joint_seam_ratio": 0.098,
+  "accel_seam_ratio": 0.596,
+  "mp4_kb": 38.9,
+  "passed": true
+}

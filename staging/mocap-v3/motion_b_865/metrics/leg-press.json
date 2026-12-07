@@ -1,0 +1,24 @@
+{
+  "key": "leg-press",
+  "englishName": "Leg Press",
+  "family": "sled_leg_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00025,
+  "pixel_interior_mean_mae": 0.00281,
+  "pixel_seam_ratio": 0.088,
+  "joint_boundary_step_m": 4e-05,
+  "joint_interior_mean_m": 0.00496,
+  "joint_seam_ratio": 0.008,
+  "accel_seam_ratio": 0.042,
+  "mp4_kb": 45.2,
+  "passed": true
+}

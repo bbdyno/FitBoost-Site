@@ -1,0 +1,23 @@
+{
+  "key": "catalog-31",
+  "englishName": "Close Grip Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00085,
+  "pixel_interior_mean_mae": 0.004,
+  "pixel_seam_ratio": 0.212,
+  "joint_boundary_step_m": 0.00093,
+  "joint_interior_mean_m": 0.00363,
+  "joint_seam_ratio": 0.257,
+  "accel_seam_ratio": 0.489,
+  "mp4_kb": 42.5,
+  "passed": true
+}

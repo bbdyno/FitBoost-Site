@@ -1,0 +1,20 @@
+{
+  "key": "catalog-15152",
+  "englishName": "Cable Lying Triceps Extension",
+  "family": "cable_bench_cable_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.0003,
+  "pixel_interior_mean_mae": 0.0019,
+  "pixel_seam_ratio": 0.16,
+  "joint_boundary_step_m": 0.00063,
+  "joint_interior_mean_m": 0.00501,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 0.231,
+  "mp4_kb": 41.9,
+  "passed": true
+}

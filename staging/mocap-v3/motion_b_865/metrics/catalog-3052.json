@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3052",
+  "englishName": "Pilates Swan",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.12,
+  "joint_seam_ratio": 0.097,
+  "accel_seam_ratio": 1.059,
+  "min_foot_z_m": 0.0976,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 29.68,
+  "mp4_kb": 38.6,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/stretch_prone_cobra__\uc2a4\ud2b8\ub808\uce6d__catalog-3052.png",
+  "passed": true
+}

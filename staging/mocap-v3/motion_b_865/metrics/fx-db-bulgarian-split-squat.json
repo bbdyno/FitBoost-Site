@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-bulgarian-split-squat",
+  "englishName": "Dumbbell Bulgarian Split Squat",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:lunge_more",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.067,
+  "accel_seam_ratio": 2.604,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.53,
+  "render_sec": 11.37,
+  "mp4_kb": 49.1,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/lunge_bulgarian_bench__\ub364\ubca8__fx-db-bulgarian-split-squat.png",
+  "passed": true
+}

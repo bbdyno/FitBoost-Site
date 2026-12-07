@@ -1,0 +1,22 @@
+{
+  "key": "catalog-110",
+  "englishName": "One Arm Lat Pulldown",
+  "family": "lat_pulldown",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00101,
+  "pixel_interior_mean_mae": 0.00281,
+  "pixel_seam_ratio": 0.362,
+  "joint_boundary_step_m": 0.00072,
+  "joint_interior_mean_m": 0.0041,
+  "joint_seam_ratio": 0.175,
+  "accel_seam_ratio": 0.174,
+  "mp4_kb": 45.6,
+  "passed": true
+}

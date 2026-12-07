@@ -1,0 +1,23 @@
+{
+  "key": "catalog-186",
+  "englishName": "Push Press",
+  "family": "fw_push_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00311,
+  "pixel_interior_mean_mae": 0.00565,
+  "pixel_seam_ratio": 0.55,
+  "joint_boundary_step_m": 0.00759,
+  "joint_interior_mean_m": 0.01169,
+  "joint_seam_ratio": 0.649,
+  "accel_seam_ratio": 0.248,
+  "mp4_kb": 68.3,
+  "passed": true
+}

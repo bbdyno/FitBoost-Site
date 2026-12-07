@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-dumbbell-box-step-up",
+  "englishName": "Single Dumbbell Box Step-Up",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:step_up",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.0,
+  "joint_seam_ratio": 0.0,
+  "accel_seam_ratio": 0.0,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.86,
+  "render_sec": 23.58,
+  "mp4_kb": 44.5,
+  "qa_strip": null,
+  "passed": true
+}

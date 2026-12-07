@@ -1,0 +1,26 @@
+{
+  "key": "fn-kb-suitcase-deadlift",
+  "englishName": "Kettlebell Suitcase Deadlift",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.116,
+  "joint_seam_ratio": 0.087,
+  "accel_seam_ratio": 1.95,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 9.54,
+  "mp4_kb": 48.1,
+  "qa_strip": null,
+  "passed": true
+}

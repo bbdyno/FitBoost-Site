@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3026",
+  "englishName": "Barbell Drag Curl",
+  "family": "fw_drag_curl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00135,
+  "pixel_interior_mean_mae": 0.00454,
+  "pixel_seam_ratio": 0.298,
+  "joint_boundary_step_m": 8e-05,
+  "joint_interior_mean_m": 0.00256,
+  "joint_seam_ratio": 0.029,
+  "accel_seam_ratio": 0.017,
+  "mp4_kb": 53.1,
+  "passed": true
+}

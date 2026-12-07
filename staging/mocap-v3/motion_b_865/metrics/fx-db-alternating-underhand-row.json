@@ -1,0 +1,24 @@
+{
+  "key": "fx-db-alternating-underhand-row",
+  "englishName": "Dumbbell Alternating Underhand Row",
+  "family": "fw_bent_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "traps"
+  ],
+  "pixel_boundary_mae": 0.00059,
+  "pixel_interior_mean_mae": 0.00142,
+  "pixel_seam_ratio": 0.413,
+  "joint_boundary_step_m": 0.00151,
+  "joint_interior_mean_m": 0.00402,
+  "joint_seam_ratio": 0.376,
+  "accel_seam_ratio": 0.655,
+  "mp4_kb": 37.0,
+  "passed": true
+}

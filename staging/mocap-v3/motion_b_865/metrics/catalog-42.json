@@ -1,0 +1,23 @@
+{
+  "key": "catalog-42",
+  "englishName": "Dumbbell Incline Curl",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:curl_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.086,
+  "joint_seam_ratio": 0.072,
+  "accel_seam_ratio": 1.265,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.53,
+  "render_sec": 17.44,
+  "mp4_kb": 40.7,
+  "qa_strip": null,
+  "passed": true
+}

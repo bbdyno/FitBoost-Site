@@ -1,0 +1,25 @@
+{
+  "key": "fx-single-plate-front-hold-good-morning",
+  "englishName": "Single Plate Front Hold Good Morning",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.136,
+  "joint_seam_ratio": 0.088,
+  "accel_seam_ratio": 2.004,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 16.14,
+  "mp4_kb": 48.1,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "fx-step-box-mountain-climber",
+  "englishName": "Step Box Mountain Climber",
+  "equipment": "\ubc15\uc2a4",
+  "template_hint": "template:mountain_climber",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.2,
+  "joint_seam_ratio": 0.096,
+  "accel_seam_ratio": 0.974,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.4857,
+  "render_sec": 21.24,
+  "mp4_kb": 37.0,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/mountain_climber__\ubc15\uc2a4__fx-step-box-mountain-climber.png",
+  "passed": true
+}

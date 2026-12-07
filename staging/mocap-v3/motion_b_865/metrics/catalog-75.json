@@ -1,0 +1,23 @@
+{
+  "key": "catalog-75",
+  "englishName": "Decline Crunch",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:crunch_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.084,
+  "joint_seam_ratio": 0.09,
+  "accel_seam_ratio": 2.335,
+  "min_foot_z_m": 0.235,
+  "min_pelvis_z_m": 0.355,
+  "render_sec": 28.62,
+  "mp4_kb": 34.6,
+  "qa_strip": null,
+  "passed": true
+}

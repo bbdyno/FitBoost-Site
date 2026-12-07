@@ -1,0 +1,24 @@
+{
+  "key": "fx-narrow-push-up",
+  "englishName": "Narrow Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.122,
+  "joint_seam_ratio": 0.108,
+  "accel_seam_ratio": 2.011,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.17,
+  "render_sec": 16.6,
+  "mp4_kb": 44.9,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/seated_band_row__\ub9e8\ubab8__fx-narrow-push-up.png",
+  "passed": true
+}

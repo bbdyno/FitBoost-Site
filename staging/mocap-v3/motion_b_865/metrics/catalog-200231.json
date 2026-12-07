@@ -1,0 +1,22 @@
+{
+  "key": "catalog-200231",
+  "englishName": "Smith Machine Hip Thrust",
+  "family": "smith_hip_thrust",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00061,
+  "pixel_interior_mean_mae": 0.00334,
+  "pixel_seam_ratio": 0.183,
+  "joint_boundary_step_m": 0.00109,
+  "joint_interior_mean_m": 0.00709,
+  "joint_seam_ratio": 0.154,
+  "accel_seam_ratio": 0.314,
+  "mp4_kb": 51.3,
+  "passed": true
+}

@@ -1,0 +1,25 @@
+{
+  "key": "catalog-15104",
+  "englishName": "Smith Machine Good morning",
+  "family": "smith_good_morning",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00031,
+  "pixel_interior_mean_mae": 0.00437,
+  "pixel_seam_ratio": 0.07,
+  "joint_boundary_step_m": 0.00071,
+  "joint_interior_mean_m": 0.01021,
+  "joint_seam_ratio": 0.07,
+  "accel_seam_ratio": 0.433,
+  "mp4_kb": 54.3,
+  "passed": true
+}

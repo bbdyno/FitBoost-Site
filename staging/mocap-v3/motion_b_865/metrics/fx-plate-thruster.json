@@ -1,0 +1,25 @@
+{
+  "key": "fx-plate-thruster",
+  "englishName": "Plate Thruster",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:thruster",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.088,
+  "joint_seam_ratio": 0.077,
+  "accel_seam_ratio": 1.351,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5,
+  "render_sec": 16.52,
+  "mp4_kb": 56.9,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/thruster__\ud50c\ub808\uc774\ud2b8__fx-plate-thruster.png",
+  "passed": true
+}

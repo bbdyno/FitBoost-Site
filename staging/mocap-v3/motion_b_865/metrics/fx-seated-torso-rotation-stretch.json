@@ -1,0 +1,24 @@
+{
+  "key": "fx-seated-torso-rotation-stretch",
+  "englishName": "Seated Torso Rotation Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.102,
+  "joint_seam_ratio": 0.09,
+  "accel_seam_ratio": 0.635,
+  "min_foot_z_m": 0.183,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 25.64,
+  "mp4_kb": 49.4,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "cycling-recumbent",
+  "englishName": "Recumbent Bike",
+  "family": "bike_recumbent",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00279,
+  "pixel_interior_mean_mae": 0.00426,
+  "pixel_seam_ratio": 0.654,
+  "joint_boundary_step_m": 0.01243,
+  "joint_interior_mean_m": 0.01305,
+  "joint_seam_ratio": 0.952,
+  "accel_seam_ratio": 1.007,
+  "mp4_kb": 63.7,
+  "passed": true
+}

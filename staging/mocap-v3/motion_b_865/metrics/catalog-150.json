@@ -1,0 +1,20 @@
+{
+  "key": "catalog-150",
+  "englishName": "Barbell Front Raise",
+  "family": "fw_front_raise",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.0009,
+  "pixel_interior_mean_mae": 0.00536,
+  "pixel_seam_ratio": 0.168,
+  "joint_boundary_step_m": 0.00065,
+  "joint_interior_mean_m": 0.00458,
+  "joint_seam_ratio": 0.141,
+  "accel_seam_ratio": 0.219,
+  "mp4_kb": 60.7,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "fx-seated-shell-stretch",
+  "englishName": "Seated Shell Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.15,
+  "joint_seam_ratio": 0.124,
+  "accel_seam_ratio": 1.244,
+  "min_foot_z_m": 0.183,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 14.95,
+  "mp4_kb": 38.9,
+  "qa_strip": null,
+  "passed": true
+}

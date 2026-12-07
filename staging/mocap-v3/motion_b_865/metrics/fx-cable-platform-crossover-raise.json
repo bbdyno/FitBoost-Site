@@ -1,0 +1,23 @@
+{
+  "key": "fx-cable-platform-crossover-raise",
+  "englishName": "Cable Platform Crossover Raise",
+  "family": "cable_dual_cable_fly",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00169,
+  "pixel_interior_mean_mae": 0.00434,
+  "pixel_seam_ratio": 0.389,
+  "joint_boundary_step_m": 0.00205,
+  "joint_interior_mean_m": 0.00744,
+  "joint_seam_ratio": 0.275,
+  "accel_seam_ratio": 0.384,
+  "mp4_kb": 62.1,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15134",
+  "englishName": "Weighted Decline Sit-up",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:crunch_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.097,
+  "joint_seam_ratio": 0.093,
+  "accel_seam_ratio": 2.097,
+  "min_foot_z_m": 0.235,
+  "min_pelvis_z_m": 0.355,
+  "render_sec": 33.77,
+  "mp4_kb": 45.2,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/crunch_more__\ud50c\ub808\uc774\ud2b8__catalog-15134.png",
+  "passed": true
+}

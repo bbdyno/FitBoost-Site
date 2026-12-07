@@ -1,0 +1,23 @@
+{
+  "key": "fx-band-single-arm-push-down",
+  "englishName": "Band Single Arm Push Down",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:one_side",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.182,
+  "joint_seam_ratio": 0.16,
+  "accel_seam_ratio": 3.313,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 27.02,
+  "mp4_kb": 32.4,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/one_side_rack_band__\ubc34\ub4dc__fx-band-single-arm-push-down.png",
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15061",
+  "englishName": "Barbell Pause Full Squat",
+  "family": "fw_barbell_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00111,
+  "pixel_interior_mean_mae": 0.00616,
+  "pixel_seam_ratio": 0.181,
+  "joint_boundary_step_m": 0.00212,
+  "joint_interior_mean_m": 0.0149,
+  "joint_seam_ratio": 0.142,
+  "accel_seam_ratio": 1.275,
+  "mp4_kb": 60.9,
+  "passed": true
+}

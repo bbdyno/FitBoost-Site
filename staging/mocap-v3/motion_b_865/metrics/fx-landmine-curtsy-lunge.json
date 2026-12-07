@@ -1,0 +1,24 @@
+{
+  "key": "fx-landmine-curtsy-lunge",
+  "englishName": "Landmine Curtsy Lunge",
+  "family": "landmine_lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00041,
+  "pixel_interior_mean_mae": 0.00287,
+  "pixel_seam_ratio": 0.144,
+  "joint_boundary_step_m": 0.00111,
+  "joint_interior_mean_m": 0.00917,
+  "joint_seam_ratio": 0.121,
+  "accel_seam_ratio": 0.635,
+  "mp4_kb": 57.9,
+  "passed": true
+}

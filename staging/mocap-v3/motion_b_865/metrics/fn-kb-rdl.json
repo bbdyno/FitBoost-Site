@@ -1,0 +1,25 @@
+{
+  "key": "fn-kb-rdl",
+  "englishName": "Kettlebell Romanian Deadlift",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.117,
+  "joint_seam_ratio": 0.087,
+  "accel_seam_ratio": 1.95,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 9.64,
+  "mp4_kb": 47.2,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15143",
+  "englishName": "Incline Chest Press",
+  "family": "lever_incline_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00064,
+  "pixel_interior_mean_mae": 0.00326,
+  "pixel_seam_ratio": 0.198,
+  "joint_boundary_step_m": 0.00086,
+  "joint_interior_mean_m": 0.0048,
+  "joint_seam_ratio": 0.18,
+  "accel_seam_ratio": 0.298,
+  "mp4_kb": 51.7,
+  "passed": true
+}

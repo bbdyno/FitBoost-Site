@@ -1,0 +1,23 @@
+{
+  "key": "fx-decline-narrow-push-up",
+  "englishName": "Decline Narrow Push Up",
+  "family": "fw_bench_flat_decline_pushup",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00034,
+  "pixel_interior_mean_mae": 0.00219,
+  "pixel_seam_ratio": 0.154,
+  "joint_boundary_step_m": 0.00092,
+  "joint_interior_mean_m": 0.00731,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 0.211,
+  "mp4_kb": 39.3,
+  "passed": true
+}

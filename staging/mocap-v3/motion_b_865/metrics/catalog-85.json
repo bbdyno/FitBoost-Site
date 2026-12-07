@@ -1,0 +1,29 @@
+{
+  "key": "catalog-85",
+  "englishName": "Band Deadlift",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.118,
+  "joint_seam_ratio": 0.086,
+  "accel_seam_ratio": 1.932,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 28.56,
+  "mp4_kb": 50.6,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "pull-up",
+  "englishName": "Pull Up",
+  "family": "station_pullup_pullup",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00086,
+  "pixel_interior_mean_mae": 0.00329,
+  "pixel_seam_ratio": 0.262,
+  "joint_boundary_step_m": 0.00414,
+  "joint_interior_mean_m": 0.0195,
+  "joint_seam_ratio": 0.212,
+  "accel_seam_ratio": 0.225,
+  "mp4_kb": 44.4,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "fn-slam-ball-push-press",
+  "englishName": "Slam Ball Push Press",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:press_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.439,
+  "joint_seam_ratio": 0.302,
+  "accel_seam_ratio": 1.468,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.776,
+  "render_sec": 29.91,
+  "mp4_kb": 46.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/press_more__\uc2ac\ub7a8\ubcfc__fn-slam-ball-push-press.png",
+  "passed": true
+}

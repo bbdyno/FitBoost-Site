@@ -1,0 +1,23 @@
+{
+  "key": "fx-slam-ball-goblet-banded-squat",
+  "englishName": "Slam Ball Goblet Banded Squat",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.066,
+  "accel_seam_ratio": 1.506,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.5008,
+  "render_sec": 15.66,
+  "mp4_kb": 47.4,
+  "qa_strip": null,
+  "passed": true
+}

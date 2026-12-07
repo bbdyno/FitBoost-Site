@@ -1,0 +1,23 @@
+{
+  "key": "catalog-142",
+  "englishName": "Knee Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.123,
+  "joint_seam_ratio": 0.112,
+  "accel_seam_ratio": 2.815,
+  "min_foot_z_m": 0.0854,
+  "min_pelvis_z_m": 0.175,
+  "render_sec": 20.35,
+  "mp4_kb": 38.1,
+  "qa_strip": null,
+  "passed": true
+}

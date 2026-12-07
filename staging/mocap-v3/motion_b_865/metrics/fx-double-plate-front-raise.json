@@ -1,0 +1,24 @@
+{
+  "key": "fx-double-plate-front-raise",
+  "englishName": "Double Plate Front Raise",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.097,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 1.542,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 32.81,
+  "mp4_kb": 47.8,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "fx-single-db-suitcase-bench-curtsy-step-down",
+  "englishName": "Single Dumbbell Suitcase Bench Curtsy Step Down",
+  "family": "fw_step_up",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00061,
+  "pixel_interior_mean_mae": 0.00478,
+  "pixel_seam_ratio": 0.127,
+  "joint_boundary_step_m": 0.00246,
+  "joint_interior_mean_m": 0.02312,
+  "joint_seam_ratio": 0.106,
+  "accel_seam_ratio": 0.569,
+  "mp4_kb": 43.9,
+  "passed": true
+}

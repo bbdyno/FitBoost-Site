@@ -1,0 +1,26 @@
+{
+  "key": "catalog-207",
+  "englishName": "Goblet Squat(Kettlebell Front Squat)",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "delts",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.066,
+  "accel_seam_ratio": 1.506,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.4858,
+  "render_sec": 18.34,
+  "mp4_kb": 47.7,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/squat__\ucf00\ud2c0\ubca8__catalog-207.png",
+  "passed": true
+}

@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3086",
+  "englishName": "Band Seated Row",
+  "family": "fw_band_seated_row",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00017,
+  "pixel_interior_mean_mae": 0.00091,
+  "pixel_seam_ratio": 0.182,
+  "joint_boundary_step_m": 0.00041,
+  "joint_interior_mean_m": 0.00392,
+  "joint_seam_ratio": 0.104,
+  "accel_seam_ratio": 0.094,
+  "mp4_kb": 46.3,
+  "passed": true
+}

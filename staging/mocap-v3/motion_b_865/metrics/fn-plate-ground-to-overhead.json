@@ -1,0 +1,25 @@
+{
+  "key": "fn-plate-ground-to-overhead",
+  "englishName": "Plate Ground to Overhead",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:slam",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.153,
+  "joint_seam_ratio": 0.137,
+  "accel_seam_ratio": 0.428,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5164,
+  "render_sec": 41.36,
+  "mp4_kb": 70.3,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/slam__\ud50c\ub808\uc774\ud2b8__fn-plate-ground-to-overhead.png",
+  "passed": true
+}

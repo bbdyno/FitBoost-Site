@@ -1,0 +1,25 @@
+{
+  "key": "catalog-200217",
+  "englishName": "High Knee Skips",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:high_knees",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "calves"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 1.054,
+  "joint_seam_ratio": 1.038,
+  "accel_seam_ratio": 1.345,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 27.06,
+  "mp4_kb": 52.4,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/high_knees__\ub9e8\ubab8__catalog-200217.png",
+  "passed": true
+}

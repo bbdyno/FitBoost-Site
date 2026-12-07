@@ -1,0 +1,23 @@
+{
+  "key": "catalog-89",
+  "englishName": "Dips",
+  "family": "station_dips_dips",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps",
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00047,
+  "pixel_interior_mean_mae": 0.0027,
+  "pixel_seam_ratio": 0.172,
+  "joint_boundary_step_m": 0.0019,
+  "joint_interior_mean_m": 0.01769,
+  "joint_seam_ratio": 0.108,
+  "accel_seam_ratio": 0.165,
+  "mp4_kb": 42.1,
+  "passed": true
+}

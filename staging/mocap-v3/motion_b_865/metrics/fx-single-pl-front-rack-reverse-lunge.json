@@ -1,0 +1,25 @@
+{
+  "key": "fx-single-pl-front-rack-reverse-lunge",
+  "englishName": "Plate Front Rack Reverse Lunge",
+  "equipment": "\ud50c\ub808\uc774\ud2b8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.568,
+  "joint_seam_ratio": 0.413,
+  "accel_seam_ratio": 4.445,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 23.64,
+  "mp4_kb": 58.5,
+  "qa_strip": null,
+  "passed": true
+}

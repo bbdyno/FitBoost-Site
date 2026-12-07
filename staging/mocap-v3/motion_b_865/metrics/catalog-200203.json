@@ -1,0 +1,23 @@
+{
+  "key": "catalog-200203",
+  "englishName": "Dumbbell Standing Calf Raise",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:calf_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "calves"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.118,
+  "joint_seam_ratio": 0.092,
+  "accel_seam_ratio": 2.113,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.905,
+  "render_sec": 14.29,
+  "mp4_kb": 33.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/calf_raise__\ub364\ubca8__catalog-200203.png",
+  "passed": true
+}

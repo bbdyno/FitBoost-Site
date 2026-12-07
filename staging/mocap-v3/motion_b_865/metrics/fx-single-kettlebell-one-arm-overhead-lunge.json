@@ -1,0 +1,25 @@
+{
+  "key": "fx-single-kettlebell-one-arm-overhead-lunge",
+  "englishName": "Single Kettlebell One Arm Overhead Lunge",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.593,
+  "joint_seam_ratio": 0.75,
+  "accel_seam_ratio": 5.494,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 25.38,
+  "mp4_kb": 63.6,
+  "qa_strip": null,
+  "passed": true
+}

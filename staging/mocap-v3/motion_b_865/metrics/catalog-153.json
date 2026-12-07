@@ -1,0 +1,24 @@
+{
+  "key": "catalog-153",
+  "englishName": "Cable Face Pull",
+  "family": "cable_face_pull",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "traps",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00026,
+  "pixel_interior_mean_mae": 0.00143,
+  "pixel_seam_ratio": 0.179,
+  "joint_boundary_step_m": 0.00086,
+  "joint_interior_mean_m": 0.0042,
+  "joint_seam_ratio": 0.205,
+  "accel_seam_ratio": 0.164,
+  "mp4_kb": 45.4,
+  "passed": true
+}

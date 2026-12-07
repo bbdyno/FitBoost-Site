@@ -1,0 +1,24 @@
+{
+  "key": "catalog-3081",
+  "englishName": "Band Upright Row",
+  "equipment": "\ubc34\ub4dc",
+  "template_hint": "template:upright_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "traps"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_seam_ratio": 0.12,
+  "joint_seam_ratio": 0.096,
+  "accel_seam_ratio": 2.323,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 30.07,
+  "mp4_kb": 36.2,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/upright_row__\ubc34\ub4dc__catalog-3081.png",
+  "passed": true
+}

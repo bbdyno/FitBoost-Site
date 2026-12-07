@@ -1,0 +1,24 @@
+{
+  "key": "catalog-141",
+  "englishName": "Incline Push Up",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:pushup_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.125,
+  "joint_seam_ratio": 0.108,
+  "accel_seam_ratio": 2.387,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.455,
+  "render_sec": 19.95,
+  "mp4_kb": 44.5,
+  "qa_strip": null,
+  "passed": true
+}

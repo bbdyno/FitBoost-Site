@@ -1,0 +1,25 @@
+{
+  "key": "fx-plate-deficit-barbell-deadlift",
+  "englishName": "Plate Deficit Barbell Deadlift",
+  "family": "fw_deadlift",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00093,
+  "pixel_interior_mean_mae": 0.00649,
+  "pixel_seam_ratio": 0.143,
+  "joint_boundary_step_m": 0.00149,
+  "joint_interior_mean_m": 0.01196,
+  "joint_seam_ratio": 0.125,
+  "accel_seam_ratio": 0.718,
+  "mp4_kb": 57.3,
+  "passed": true
+}

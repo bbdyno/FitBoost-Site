@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15161",
+  "englishName": "Lying Barbell Pullover",
+  "family": "fw_bench_flat_pullover",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00091,
+  "pixel_interior_mean_mae": 0.00386,
+  "pixel_seam_ratio": 0.235,
+  "joint_boundary_step_m": 0.00048,
+  "joint_interior_mean_m": 0.00405,
+  "joint_seam_ratio": 0.119,
+  "accel_seam_ratio": 0.158,
+  "mp4_kb": 49.6,
+  "passed": true
+}

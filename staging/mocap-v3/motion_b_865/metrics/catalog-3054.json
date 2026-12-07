@@ -1,0 +1,23 @@
+{
+  "key": "catalog-3054",
+  "englishName": "Pilates Bicycle",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:crunch_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "glutes"
+  ],
+  "pixel_seam_ratio": 0.726,
+  "joint_seam_ratio": 0.443,
+  "accel_seam_ratio": 3.076,
+  "min_foot_z_m": 0.3153,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 13.07,
+  "mp4_kb": 49.9,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/crunch_more__\uc2a4\ud2b8\ub808\uce6d__catalog-3054.png",
+  "passed": true
+}

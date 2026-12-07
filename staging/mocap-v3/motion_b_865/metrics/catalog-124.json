@@ -1,0 +1,24 @@
+{
+  "key": "catalog-124",
+  "englishName": "Reverse Plank",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:reverse_plank",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.1,
+  "joint_seam_ratio": 0.084,
+  "accel_seam_ratio": 1.605,
+  "min_foot_z_m": 0.183,
+  "min_pelvis_z_m": 0.355,
+  "render_sec": 21.14,
+  "mp4_kb": 30.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/reverse_plank__\ub9e8\ubab8__catalog-124.png",
+  "passed": true
+}

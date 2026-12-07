@@ -1,0 +1,23 @@
+{
+  "key": "catalog-59",
+  "englishName": "Cable Incline Chest Press",
+  "family": "cable_dual_bench_cable_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00093,
+  "pixel_interior_mean_mae": 0.0036,
+  "pixel_seam_ratio": 0.259,
+  "joint_boundary_step_m": 0.00074,
+  "joint_interior_mean_m": 0.00512,
+  "joint_seam_ratio": 0.145,
+  "accel_seam_ratio": 0.26,
+  "mp4_kb": 55.7,
+  "passed": true
+}

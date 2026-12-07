@@ -1,0 +1,26 @@
+{
+  "key": "cycling-upright",
+  "englishName": "Upright Bike",
+  "family": "bike_spin",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "lats",
+    "abs",
+    "calves",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.0048,
+  "pixel_interior_mean_mae": 0.00498,
+  "pixel_seam_ratio": 0.964,
+  "joint_boundary_step_m": 0.01729,
+  "joint_interior_mean_m": 0.01534,
+  "joint_seam_ratio": 1.128,
+  "accel_seam_ratio": 1.039,
+  "mp4_kb": 71.0,
+  "passed": true
+}

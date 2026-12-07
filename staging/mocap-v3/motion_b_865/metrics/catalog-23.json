@@ -1,0 +1,24 @@
+{
+  "key": "catalog-23",
+  "englishName": "Superman(Lying Back Extension)",
+  "family": "fw_floor_superman",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00033,
+  "pixel_interior_mean_mae": 0.00292,
+  "pixel_seam_ratio": 0.113,
+  "joint_boundary_step_m": 0.00065,
+  "joint_interior_mean_m": 0.00663,
+  "joint_seam_ratio": 0.099,
+  "accel_seam_ratio": 0.685,
+  "mp4_kb": 44.8,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-200213",
+  "englishName": "Cable Stiff Leg Deadlift",
+  "family": "cable_cable_deadlift",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_boundary_mae": 0.00083,
+  "pixel_interior_mean_mae": 0.00364,
+  "pixel_seam_ratio": 0.228,
+  "joint_boundary_step_m": 0.00176,
+  "joint_interior_mean_m": 0.01149,
+  "joint_seam_ratio": 0.153,
+  "accel_seam_ratio": 0.309,
+  "mp4_kb": 52.1,
+  "passed": true
+}

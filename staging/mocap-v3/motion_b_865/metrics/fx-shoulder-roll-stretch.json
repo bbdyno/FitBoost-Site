@@ -1,0 +1,23 @@
+{
+  "key": "fx-shoulder-roll-stretch",
+  "englishName": "Shoulder Roll Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "traps"
+  ],
+  "secondary_muscles": [
+    "chest"
+  ],
+  "pixel_seam_ratio": 0.141,
+  "joint_seam_ratio": 0.133,
+  "accel_seam_ratio": 1.226,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 14.43,
+  "mp4_kb": 40.5,
+  "qa_strip": null,
+  "passed": true
+}

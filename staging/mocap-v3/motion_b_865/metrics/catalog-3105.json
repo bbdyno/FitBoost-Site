@@ -1,0 +1,23 @@
+{
+  "key": "catalog-3105",
+  "englishName": "Seated Calf Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "calves"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.2,
+  "joint_seam_ratio": 0.124,
+  "accel_seam_ratio": 1.244,
+  "min_foot_z_m": 0.183,
+  "min_pelvis_z_m": 0.14,
+  "render_sec": 14.42,
+  "mp4_kb": 39.5,
+  "qa_strip": null,
+  "passed": true
+}

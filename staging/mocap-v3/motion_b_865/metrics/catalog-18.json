@@ -1,0 +1,20 @@
+{
+  "key": "catalog-18",
+  "englishName": "Machine Thigh Abductor(Outter Thigh Machine, Machine Hip Abductor)",
+  "family": "leg_machine_abductor",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00071,
+  "pixel_interior_mean_mae": 0.0022,
+  "pixel_seam_ratio": 0.322,
+  "joint_boundary_step_m": 0.00046,
+  "joint_interior_mean_m": 0.00238,
+  "joint_seam_ratio": 0.193,
+  "accel_seam_ratio": 0.17,
+  "mp4_kb": 60.2,
+  "passed": true
+}

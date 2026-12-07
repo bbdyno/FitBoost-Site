@@ -1,0 +1,26 @@
+{
+  "key": "race-sled-push",
+  "englishName": "Sled Push",
+  "family": "prowler_sled",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves",
+    "delts",
+    "triceps",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00652,
+  "pixel_interior_mean_mae": 0.00658,
+  "pixel_seam_ratio": 0.99,
+  "joint_boundary_step_m": 0.0195,
+  "joint_interior_mean_m": 0.02073,
+  "joint_seam_ratio": 0.941,
+  "accel_seam_ratio": 2.32,
+  "mp4_kb": 72.0,
+  "passed": true
+}

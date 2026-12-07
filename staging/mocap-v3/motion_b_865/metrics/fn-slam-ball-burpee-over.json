@@ -1,0 +1,26 @@
+{
+  "key": "fn-slam-ball-burpee-over",
+  "englishName": "Burpee Over Slam Ball",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:burpee",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "triceps",
+    "delts",
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.366,
+  "joint_seam_ratio": 0.208,
+  "accel_seam_ratio": 1.079,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.1734,
+  "render_sec": 33.95,
+  "mp4_kb": 82.3,
+  "qa_strip": null,
+  "passed": true
+}

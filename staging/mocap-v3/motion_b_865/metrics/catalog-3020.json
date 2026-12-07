@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3020",
+  "englishName": "Dumbbell Squeeze Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.0003,
+  "pixel_interior_mean_mae": 0.00137,
+  "pixel_seam_ratio": 0.217,
+  "joint_boundary_step_m": 0.00112,
+  "joint_interior_mean_m": 0.0046,
+  "joint_seam_ratio": 0.244,
+  "accel_seam_ratio": 0.36,
+  "mp4_kb": 33.4,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "catalog-10",
+  "englishName": "Toes to Bars",
+  "family": "station_pullup_hanging_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "lats",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.0008,
+  "pixel_interior_mean_mae": 0.00376,
+  "pixel_seam_ratio": 0.213,
+  "joint_boundary_step_m": 0.00559,
+  "joint_interior_mean_m": 0.02956,
+  "joint_seam_ratio": 0.189,
+  "accel_seam_ratio": 0.131,
+  "mp4_kb": 47.1,
+  "passed": true
+}

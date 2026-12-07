@@ -1,0 +1,20 @@
+{
+  "key": "catalog-227",
+  "englishName": "Cable Overhead Tricep Extension",
+  "family": "cable_overhead_tricep",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00049,
+  "pixel_interior_mean_mae": 0.00182,
+  "pixel_seam_ratio": 0.269,
+  "joint_boundary_step_m": 0.00051,
+  "joint_interior_mean_m": 0.00306,
+  "joint_seam_ratio": 0.168,
+  "accel_seam_ratio": 0.228,
+  "mp4_kb": 49.5,
+  "passed": true
+}

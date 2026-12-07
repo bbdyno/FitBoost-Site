@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15142",
+  "englishName": "Decline Chest Press",
+  "family": "lever_decline_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00061,
+  "pixel_interior_mean_mae": 0.00327,
+  "pixel_seam_ratio": 0.186,
+  "joint_boundary_step_m": 0.00072,
+  "joint_interior_mean_m": 0.00576,
+  "joint_seam_ratio": 0.125,
+  "accel_seam_ratio": 0.216,
+  "mp4_kb": 51.9,
+  "passed": true
+}

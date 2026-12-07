@@ -1,0 +1,25 @@
+{
+  "key": "fx-standing-45-degree-db-shoulder-press",
+  "englishName": "Standing 45 Degree Dumbbell Shoulder Press",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "traps",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.09,
+  "joint_seam_ratio": 0.066,
+  "accel_seam_ratio": 0.864,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 25.64,
+  "mp4_kb": 44.0,
+  "qa_strip": null,
+  "passed": true
+}

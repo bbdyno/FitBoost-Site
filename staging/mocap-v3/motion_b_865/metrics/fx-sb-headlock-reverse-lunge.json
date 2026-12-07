@@ -1,0 +1,25 @@
+{
+  "key": "fx-sb-headlock-reverse-lunge",
+  "englishName": "Slam Ball Headlock Reverse Lunge",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.559,
+  "joint_seam_ratio": 0.413,
+  "accel_seam_ratio": 4.448,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.59,
+  "render_sec": 17.51,
+  "mp4_kb": 58.6,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/lunge__\uc2ac\ub7a8\ubcfc__fx-sb-headlock-reverse-lunge.png",
+  "passed": true
+}

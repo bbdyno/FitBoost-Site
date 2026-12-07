@@ -1,0 +1,23 @@
+{
+  "key": "barbell-bench-press",
+  "englishName": "Barbell Flat Bench Press",
+  "family": "fw_bench_flat_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00067,
+  "pixel_interior_mean_mae": 0.00349,
+  "pixel_seam_ratio": 0.193,
+  "joint_boundary_step_m": 0.00052,
+  "joint_interior_mean_m": 0.00302,
+  "joint_seam_ratio": 0.174,
+  "accel_seam_ratio": 0.298,
+  "mp4_kb": 50.6,
+  "passed": true
+}

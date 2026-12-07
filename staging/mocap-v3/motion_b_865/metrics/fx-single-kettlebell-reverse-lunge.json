@@ -1,0 +1,25 @@
+{
+  "key": "fx-single-kettlebell-reverse-lunge",
+  "englishName": "Single Kettlebell Reverse Lunge",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.555,
+  "joint_seam_ratio": 0.413,
+  "accel_seam_ratio": 4.452,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 22.86,
+  "mp4_kb": 60.2,
+  "qa_strip": null,
+  "passed": true
+}

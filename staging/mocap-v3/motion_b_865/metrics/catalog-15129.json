@@ -1,0 +1,20 @@
+{
+  "key": "catalog-15129",
+  "englishName": "Cable Shrug",
+  "family": "cable_cable_shrug",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "traps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00018,
+  "pixel_interior_mean_mae": 0.00112,
+  "pixel_seam_ratio": 0.157,
+  "joint_boundary_step_m": 0.00013,
+  "joint_interior_mean_m": 0.00102,
+  "joint_seam_ratio": 0.131,
+  "accel_seam_ratio": 0.276,
+  "mp4_kb": 36.4,
+  "passed": true
+}

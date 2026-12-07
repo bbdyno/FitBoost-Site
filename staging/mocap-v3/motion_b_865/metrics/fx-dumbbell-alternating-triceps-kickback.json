@@ -1,0 +1,23 @@
+{
+  "key": "fx-dumbbell-alternating-triceps-kickback",
+  "englishName": "Dumbbell Alternating Triceps Kickback",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:one_side",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.321,
+  "joint_seam_ratio": 0.695,
+  "accel_seam_ratio": 2.701,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.84,
+  "render_sec": 44.0,
+  "mp4_kb": 30.4,
+  "qa_strip": null,
+  "passed": true
+}

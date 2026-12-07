@@ -1,0 +1,27 @@
+{
+  "key": "catalog-3037",
+  "englishName": "Smith Machine Deadlift",
+  "family": "smith_deadlift",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "lats",
+    "erectors",
+    "traps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00078,
+  "pixel_interior_mean_mae": 0.00536,
+  "pixel_seam_ratio": 0.146,
+  "joint_boundary_step_m": 0.00139,
+  "joint_interior_mean_m": 0.01217,
+  "joint_seam_ratio": 0.114,
+  "accel_seam_ratio": 0.7,
+  "mp4_kb": 63.1,
+  "passed": true
+}

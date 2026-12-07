@@ -1,0 +1,22 @@
+{
+  "key": "catalog-3024",
+  "englishName": "Smith Machine Biceps Curl",
+  "family": "smith_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00122,
+  "pixel_interior_mean_mae": 0.00405,
+  "pixel_seam_ratio": 0.302,
+  "joint_boundary_step_m": 9e-05,
+  "joint_interior_mean_m": 0.00432,
+  "joint_seam_ratio": 0.021,
+  "accel_seam_ratio": 0.017,
+  "mp4_kb": 49.1,
+  "passed": true
+}

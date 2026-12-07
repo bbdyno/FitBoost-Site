@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-kb-front-raise",
+  "englishName": "Single Kettlebell Front Raise",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.103,
+  "joint_seam_ratio": 0.079,
+  "accel_seam_ratio": 1.544,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 15.7,
+  "mp4_kb": 38.3,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/raise__\ucf00\ud2c0\ubca8__fx-single-kb-front-raise.png",
+  "passed": true
+}

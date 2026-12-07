@@ -1,0 +1,23 @@
+{
+  "key": "catalog-3082",
+  "englishName": "Cable Upright Row",
+  "family": "cable_cable_upright_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "traps"
+  ],
+  "secondary_muscles": [
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00105,
+  "pixel_interior_mean_mae": 0.00338,
+  "pixel_seam_ratio": 0.312,
+  "joint_boundary_step_m": 0.00016,
+  "joint_interior_mean_m": 0.00433,
+  "joint_seam_ratio": 0.036,
+  "accel_seam_ratio": 0.031,
+  "mp4_kb": 49.6,
+  "passed": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "fx-plank-hand-tap",
+  "englishName": "Plank Hand Tap",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:plank_move",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.364,
+  "joint_seam_ratio": 0.3,
+  "accel_seam_ratio": 1.913,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.445,
+  "render_sec": 15.8,
+  "mp4_kb": 36.4,
+  "qa_strip": null,
+  "passed": true
+}

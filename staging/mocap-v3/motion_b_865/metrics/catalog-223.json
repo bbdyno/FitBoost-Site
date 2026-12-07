@@ -1,0 +1,22 @@
+{
+  "key": "catalog-223",
+  "englishName": "Barbell Lying Triceps Extension(Skullcrusher)",
+  "family": "fw_bench_flat_skullcrusher",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00071,
+  "pixel_interior_mean_mae": 0.00325,
+  "pixel_seam_ratio": 0.22,
+  "joint_boundary_step_m": 0.00041,
+  "joint_interior_mean_m": 0.00273,
+  "joint_seam_ratio": 0.152,
+  "accel_seam_ratio": 0.239,
+  "mp4_kb": 47.9,
+  "passed": true
+}

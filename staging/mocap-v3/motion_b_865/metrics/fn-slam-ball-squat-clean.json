@@ -1,0 +1,26 @@
+{
+  "key": "fn-slam-ball-squat-clean",
+  "englishName": "Slam Ball Squat Clean",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:slam",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.163,
+  "joint_seam_ratio": 0.137,
+  "accel_seam_ratio": 0.429,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.5314,
+  "render_sec": 31.84,
+  "mp4_kb": 65.4,
+  "qa_strip": null,
+  "passed": true
+}

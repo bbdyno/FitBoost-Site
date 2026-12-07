@@ -1,0 +1,22 @@
+{
+  "key": "catalog-152",
+  "englishName": "Machine Lateral Raise",
+  "family": "lever_lateral_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00082,
+  "pixel_interior_mean_mae": 0.00319,
+  "pixel_seam_ratio": 0.259,
+  "joint_boundary_step_m": 0.00063,
+  "joint_interior_mean_m": 0.00435,
+  "joint_seam_ratio": 0.144,
+  "accel_seam_ratio": 0.265,
+  "mp4_kb": 50.4,
+  "passed": true
+}

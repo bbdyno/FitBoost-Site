@@ -1,0 +1,23 @@
+{
+  "key": "catalog-37",
+  "englishName": "Smith Machine Incline Bench Press",
+  "family": "smith_bench_incline",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00074,
+  "pixel_interior_mean_mae": 0.00388,
+  "pixel_seam_ratio": 0.192,
+  "joint_boundary_step_m": 0.00056,
+  "joint_interior_mean_m": 0.00417,
+  "joint_seam_ratio": 0.135,
+  "accel_seam_ratio": 0.251,
+  "mp4_kb": 49.0,
+  "passed": true
+}

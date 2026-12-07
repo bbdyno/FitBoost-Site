@@ -1,0 +1,27 @@
+{
+  "key": "fx-barbell-sumo-deadlift-high-pull",
+  "englishName": "Barbell Sumo Deadlift High Pull",
+  "family": "fw_high_pull",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "traps",
+    "delts",
+    "lats",
+    "erectors"
+  ],
+  "pixel_boundary_mae": 0.00191,
+  "pixel_interior_mean_mae": 0.00755,
+  "pixel_seam_ratio": 0.253,
+  "joint_boundary_step_m": 0.00177,
+  "joint_interior_mean_m": 0.01736,
+  "joint_seam_ratio": 0.102,
+  "accel_seam_ratio": 0.168,
+  "mp4_kb": 58.3,
+  "passed": true
+}

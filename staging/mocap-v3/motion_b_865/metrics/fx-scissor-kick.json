@@ -1,0 +1,23 @@
+{
+  "key": "fx-scissor-kick",
+  "englishName": "Scissor Kick",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:scissor",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 1.231,
+  "joint_seam_ratio": 1.492,
+  "accel_seam_ratio": 0.36,
+  "min_foot_z_m": 0.2542,
+  "min_pelvis_z_m": 0.13,
+  "render_sec": 14.82,
+  "mp4_kb": 32.4,
+  "qa_strip": null,
+  "passed": true
+}

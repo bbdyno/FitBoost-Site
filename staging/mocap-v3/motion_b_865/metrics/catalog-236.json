@@ -1,0 +1,20 @@
+{
+  "key": "catalog-236",
+  "englishName": "Cable High Pulley Overhead Tricep Extension",
+  "family": "cable_overhead_tricep",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00055,
+  "pixel_interior_mean_mae": 0.0025,
+  "pixel_seam_ratio": 0.219,
+  "joint_boundary_step_m": 0.0006,
+  "joint_interior_mean_m": 0.00384,
+  "joint_seam_ratio": 0.155,
+  "accel_seam_ratio": 0.244,
+  "mp4_kb": 42.8,
+  "passed": true
+}

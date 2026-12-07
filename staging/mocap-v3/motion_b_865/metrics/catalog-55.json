@@ -1,0 +1,20 @@
+{
+  "key": "catalog-55",
+  "englishName": "Smith Machine Calf Raise",
+  "family": "smith_standing_calf",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "calves"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00027,
+  "pixel_interior_mean_mae": 0.00165,
+  "pixel_seam_ratio": 0.165,
+  "joint_boundary_step_m": 0.0005,
+  "joint_interior_mean_m": 0.00392,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 0.255,
+  "mp4_kb": 39.8,
+  "passed": true
+}

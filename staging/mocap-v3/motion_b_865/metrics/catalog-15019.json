@@ -1,0 +1,25 @@
+{
+  "key": "catalog-15019",
+  "englishName": "Lever Bent Over Row",
+  "family": "lever_seated_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "delts",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.001,
+  "pixel_interior_mean_mae": 0.00273,
+  "pixel_seam_ratio": 0.366,
+  "joint_boundary_step_m": 0.00142,
+  "joint_interior_mean_m": 0.00566,
+  "joint_seam_ratio": 0.25,
+  "accel_seam_ratio": 0.214,
+  "mp4_kb": 53.5,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "fx-wingbo-bar-grip-pulldown",
+  "englishName": "Wingbo Bar Grip Straight-Arm Pulldown",
+  "family": "cable_straight_arm_pulldown",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00103,
+  "pixel_interior_mean_mae": 0.00282,
+  "pixel_seam_ratio": 0.365,
+  "joint_boundary_step_m": 0.00126,
+  "joint_interior_mean_m": 0.00752,
+  "joint_seam_ratio": 0.168,
+  "accel_seam_ratio": 0.137,
+  "mp4_kb": 49.5,
+  "passed": true
+}

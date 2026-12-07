@@ -1,0 +1,24 @@
+{
+  "key": "catalog-15017",
+  "englishName": "Barbell Underhand Bent Over Row",
+  "family": "fw_bent_row",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "chest",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00085,
+  "pixel_interior_mean_mae": 0.00281,
+  "pixel_seam_ratio": 0.302,
+  "joint_boundary_step_m": 0.00082,
+  "joint_interior_mean_m": 0.00324,
+  "joint_seam_ratio": 0.254,
+  "accel_seam_ratio": 0.194,
+  "mp4_kb": 52.2,
+  "passed": true
+}

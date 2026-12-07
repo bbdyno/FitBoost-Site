@@ -1,0 +1,24 @@
+{
+  "key": "fx-slam-ball-hold-reverse-lunge",
+  "englishName": "Slam Ball Hold Reverse Lunge",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 1.558,
+  "joint_seam_ratio": 1.583,
+  "accel_seam_ratio": 0.168,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.545,
+  "render_sec": 17.64,
+  "mp4_kb": 33.2,
+  "qa_strip": null,
+  "passed": true
+}

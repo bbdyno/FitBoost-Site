@@ -1,0 +1,24 @@
+{
+  "key": "fx-speed-squat",
+  "englishName": "Speed Squat",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.097,
+  "joint_seam_ratio": 0.067,
+  "accel_seam_ratio": 1.527,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.4858,
+  "render_sec": 28.66,
+  "mp4_kb": 43.5,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "fn-db-clean",
+  "englishName": "Dumbbell Clean",
+  "family": "fw_clean",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00089,
+  "pixel_interior_mean_mae": 0.00305,
+  "pixel_seam_ratio": 0.293,
+  "joint_boundary_step_m": 0.00182,
+  "joint_interior_mean_m": 0.013,
+  "joint_seam_ratio": 0.14,
+  "accel_seam_ratio": 0.062,
+  "mp4_kb": 61.2,
+  "passed": true
+}

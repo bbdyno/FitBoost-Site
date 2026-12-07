@@ -1,0 +1,23 @@
+{
+  "key": "catalog-28",
+  "englishName": "Barbell Decline Bench Press",
+  "family": "fw_bench_decline_press",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00066,
+  "pixel_interior_mean_mae": 0.00363,
+  "pixel_seam_ratio": 0.182,
+  "joint_boundary_step_m": 0.00063,
+  "joint_interior_mean_m": 0.00387,
+  "joint_seam_ratio": 0.162,
+  "accel_seam_ratio": 0.312,
+  "mp4_kb": 42.9,
+  "passed": true
+}

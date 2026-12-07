@@ -1,0 +1,25 @@
+{
+  "key": "fn-sprawl",
+  "englishName": "Sprawl",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:sprawl",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "abs",
+    "chest"
+  ],
+  "pixel_seam_ratio": 1.369,
+  "joint_seam_ratio": 1.137,
+  "accel_seam_ratio": 1.268,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.4169,
+  "render_sec": 37.64,
+  "mp4_kb": 71.3,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/sprawl__\ub9e8\ubab8__fn-sprawl.png",
+  "passed": true
+}

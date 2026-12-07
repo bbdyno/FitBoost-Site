@@ -1,0 +1,20 @@
+{
+  "key": "catalog-96",
+  "englishName": "Machine Fly (Pec-Deck Fly)",
+  "family": "lever_pec_deck",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00068,
+  "pixel_interior_mean_mae": 0.00275,
+  "pixel_seam_ratio": 0.248,
+  "joint_boundary_step_m": 0.00057,
+  "joint_interior_mean_m": 0.00598,
+  "joint_seam_ratio": 0.096,
+  "accel_seam_ratio": 0.159,
+  "mp4_kb": 48.4,
+  "passed": true
+}

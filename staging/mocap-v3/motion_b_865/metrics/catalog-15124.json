@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15124",
+  "englishName": "Cable Incline Bench Press",
+  "family": "cable_dual_bench_cable_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00087,
+  "pixel_interior_mean_mae": 0.0032,
+  "pixel_seam_ratio": 0.271,
+  "joint_boundary_step_m": 0.00064,
+  "joint_interior_mean_m": 0.00408,
+  "joint_seam_ratio": 0.158,
+  "accel_seam_ratio": 0.242,
+  "mp4_kb": 65.7,
+  "passed": true
+}

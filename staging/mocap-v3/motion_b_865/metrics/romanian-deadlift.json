@@ -1,0 +1,25 @@
+{
+  "key": "romanian-deadlift",
+  "englishName": "Barbell Romanian Deadlift",
+  "family": "fw_rdl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "calves"
+  ],
+  "pixel_boundary_mae": 0.00071,
+  "pixel_interior_mean_mae": 0.00484,
+  "pixel_seam_ratio": 0.146,
+  "joint_boundary_step_m": 0.00101,
+  "joint_interior_mean_m": 0.00797,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 0.645,
+  "mp4_kb": 60.5,
+  "passed": true
+}

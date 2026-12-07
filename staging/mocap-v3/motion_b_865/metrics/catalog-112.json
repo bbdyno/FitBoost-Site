@@ -1,0 +1,22 @@
+{
+  "key": "catalog-112",
+  "englishName": "Seated Leg Curl",
+  "family": "leg_machine_seated_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "calves"
+  ],
+  "pixel_boundary_mae": 0.00082,
+  "pixel_interior_mean_mae": 0.00288,
+  "pixel_seam_ratio": 0.286,
+  "joint_boundary_step_m": 0.00132,
+  "joint_interior_mean_m": 0.00677,
+  "joint_seam_ratio": 0.194,
+  "accel_seam_ratio": 0.19,
+  "mp4_kb": 51.6,
+  "passed": true
+}

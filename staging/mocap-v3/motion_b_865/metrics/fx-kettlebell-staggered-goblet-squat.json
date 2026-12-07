@@ -1,0 +1,24 @@
+{
+  "key": "fx-kettlebell-staggered-goblet-squat",
+  "englishName": "Kettlebell Staggered Goblet Squat",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.088,
+  "joint_seam_ratio": 0.061,
+  "accel_seam_ratio": 1.414,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.4858,
+  "render_sec": 24.19,
+  "mp4_kb": 45.9,
+  "qa_strip": null,
+  "passed": true
+}

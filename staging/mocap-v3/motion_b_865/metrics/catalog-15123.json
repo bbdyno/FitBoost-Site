@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15123",
+  "englishName": "Cable Cross over High Reverse Fly",
+  "family": "cable_dual_cable_rear_delt",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00081,
+  "pixel_interior_mean_mae": 0.00212,
+  "pixel_seam_ratio": 0.383,
+  "joint_boundary_step_m": 0.00106,
+  "joint_interior_mean_m": 0.00663,
+  "joint_seam_ratio": 0.16,
+  "accel_seam_ratio": 0.219,
+  "mp4_kb": 45.0,
+  "passed": true
+}

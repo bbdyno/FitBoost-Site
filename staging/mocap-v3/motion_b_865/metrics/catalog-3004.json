@@ -1,0 +1,25 @@
+{
+  "key": "catalog-3004",
+  "englishName": "Wheel Rollout(AB Slide)",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:rollout",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "delts"
+  ],
+  "pixel_seam_ratio": 0.112,
+  "joint_seam_ratio": 0.074,
+  "accel_seam_ratio": 1.257,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.235,
+  "render_sec": 33.66,
+  "mp4_kb": 50.0,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/rollout__\ub9e8\ubab8__catalog-3004.png",
+  "passed": true
+}

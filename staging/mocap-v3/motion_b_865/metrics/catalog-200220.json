@@ -1,0 +1,23 @@
+{
+  "key": "catalog-200220",
+  "englishName": "Landmine Chest Press",
+  "family": "landmine_press",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "chest"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00062,
+  "pixel_interior_mean_mae": 0.00273,
+  "pixel_seam_ratio": 0.226,
+  "joint_boundary_step_m": 0.00083,
+  "joint_interior_mean_m": 0.00497,
+  "joint_seam_ratio": 0.167,
+  "accel_seam_ratio": 0.144,
+  "mp4_kb": 48.7,
+  "passed": true
+}

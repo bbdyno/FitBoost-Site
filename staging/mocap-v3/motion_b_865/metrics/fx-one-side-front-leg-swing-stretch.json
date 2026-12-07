@@ -1,0 +1,24 @@
+{
+  "key": "fx-one-side-front-leg-swing-stretch",
+  "englishName": "One Side Front Leg Swing Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.525,
+  "joint_seam_ratio": 0.256,
+  "accel_seam_ratio": 1.941,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 17.65,
+  "mp4_kb": 34.5,
+  "qa_strip": null,
+  "passed": true
+}

@@ -1,0 +1,24 @@
+{
+  "key": "fx-kneeling-single-db-arnold-press",
+  "englishName": "Kneeling Single Dumbbell Arnold Press",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:posture",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.805,
+  "joint_seam_ratio": 0.89,
+  "accel_seam_ratio": 0.97,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.54,
+  "render_sec": 28.93,
+  "mp4_kb": 38.5,
+  "qa_strip": null,
+  "passed": true
+}

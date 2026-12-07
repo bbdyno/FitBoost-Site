@@ -1,0 +1,25 @@
+{
+  "key": "fx-downward-dog-to-plank",
+  "englishName": "Downward Dog to Plank",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "calves",
+    "abs"
+  ],
+  "pixel_seam_ratio": 0.107,
+  "joint_seam_ratio": 0.091,
+  "accel_seam_ratio": 0.922,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.455,
+  "render_sec": 32.86,
+  "mp4_kb": 45.9,
+  "qa_strip": null,
+  "passed": true
+}

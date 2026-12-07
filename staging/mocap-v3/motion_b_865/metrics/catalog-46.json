@@ -1,0 +1,20 @@
+{
+  "key": "catalog-46",
+  "englishName": "Cable Double Bicep Curl",
+  "family": "cable_dual_cable_double_curl",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00062,
+  "pixel_interior_mean_mae": 0.00311,
+  "pixel_seam_ratio": 0.2,
+  "joint_boundary_step_m": 0.00038,
+  "joint_interior_mean_m": 0.00169,
+  "joint_seam_ratio": 0.225,
+  "accel_seam_ratio": 0.171,
+  "mp4_kb": 61.5,
+  "passed": true
+}

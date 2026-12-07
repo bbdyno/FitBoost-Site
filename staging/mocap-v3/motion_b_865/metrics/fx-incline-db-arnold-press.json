@@ -1,0 +1,23 @@
+{
+  "key": "fx-incline-db-arnold-press",
+  "englishName": "Incline Dumbbell Arnold Press",
+  "family": "fw_seated_ohp",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "triceps",
+    "chest"
+  ],
+  "pixel_boundary_mae": 0.00047,
+  "pixel_interior_mean_mae": 0.0022,
+  "pixel_seam_ratio": 0.213,
+  "joint_boundary_step_m": 0.00076,
+  "joint_interior_mean_m": 0.00429,
+  "joint_seam_ratio": 0.178,
+  "accel_seam_ratio": 0.312,
+  "mp4_kb": 37.3,
+  "passed": true
+}

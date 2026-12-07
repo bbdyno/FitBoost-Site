@@ -1,0 +1,23 @@
+{
+  "key": "fx-db-y-raise",
+  "englishName": "Dumbbell Y Raise",
+  "family": "fw_y_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "lats"
+  ],
+  "pixel_boundary_mae": 0.00057,
+  "pixel_interior_mean_mae": 0.00294,
+  "pixel_seam_ratio": 0.193,
+  "joint_boundary_step_m": 0.00053,
+  "joint_interior_mean_m": 0.00703,
+  "joint_seam_ratio": 0.076,
+  "accel_seam_ratio": 0.116,
+  "mp4_kb": 41.5,
+  "passed": true
+}

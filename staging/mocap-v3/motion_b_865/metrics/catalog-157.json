@@ -1,0 +1,24 @@
+{
+  "key": "catalog-157",
+  "englishName": "Band Face Pull",
+  "family": "fw_band_face_pull",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "traps",
+    "biceps"
+  ],
+  "pixel_boundary_mae": 0.00013,
+  "pixel_interior_mean_mae": 0.00061,
+  "pixel_seam_ratio": 0.207,
+  "joint_boundary_step_m": 0.00056,
+  "joint_interior_mean_m": 0.00429,
+  "joint_seam_ratio": 0.129,
+  "accel_seam_ratio": 0.184,
+  "mp4_kb": 36.4,
+  "passed": true
+}

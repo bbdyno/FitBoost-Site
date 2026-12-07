@@ -1,0 +1,20 @@
+{
+  "key": "catalog-45",
+  "englishName": "Cable Bicep Curl",
+  "family": "cable_cable_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00094,
+  "pixel_interior_mean_mae": 0.00363,
+  "pixel_seam_ratio": 0.26,
+  "joint_boundary_step_m": 0.00076,
+  "joint_interior_mean_m": 0.00367,
+  "joint_seam_ratio": 0.208,
+  "accel_seam_ratio": 0.541,
+  "mp4_kb": 51.1,
+  "passed": true
+}

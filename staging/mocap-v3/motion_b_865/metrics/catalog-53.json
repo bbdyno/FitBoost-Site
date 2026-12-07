@@ -1,0 +1,20 @@
+{
+  "key": "catalog-53",
+  "englishName": "Standing Barbell Calf Raise",
+  "family": "fw_standing_calf",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "calves"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00026,
+  "pixel_interior_mean_mae": 0.00139,
+  "pixel_seam_ratio": 0.187,
+  "joint_boundary_step_m": 0.00043,
+  "joint_interior_mean_m": 0.00312,
+  "joint_seam_ratio": 0.137,
+  "accel_seam_ratio": 0.239,
+  "mp4_kb": 46.5,
+  "passed": true
+}

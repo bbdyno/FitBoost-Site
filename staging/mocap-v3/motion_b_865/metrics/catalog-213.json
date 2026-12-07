@@ -1,0 +1,22 @@
+{
+  "key": "catalog-213",
+  "englishName": "Barbell Hip Thrust",
+  "family": "fw_bench_flat_hip_thrust",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00057,
+  "pixel_interior_mean_mae": 0.00313,
+  "pixel_seam_ratio": 0.181,
+  "joint_boundary_step_m": 0.00097,
+  "joint_interior_mean_m": 0.00563,
+  "joint_seam_ratio": 0.172,
+  "accel_seam_ratio": 0.31,
+  "mp4_kb": 57.6,
+  "passed": true
+}

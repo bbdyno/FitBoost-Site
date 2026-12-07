@@ -1,0 +1,26 @@
+{
+  "key": "fn-slam-ball-slam",
+  "englishName": "Slam Ball Slam",
+  "equipment": "\uc2ac\ub7a8\ubcfc",
+  "template_hint": "template:slam",
+  "n_frames": 72,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors",
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.74,
+  "joint_seam_ratio": 0.586,
+  "accel_seam_ratio": 0.966,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.6549,
+  "render_sec": 40.1,
+  "mp4_kb": 69.8,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/slam__\uc2ac\ub7a8\ubcfc__fn-slam-ball-slam.png",
+  "passed": true
+}

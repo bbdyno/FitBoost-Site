@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15014",
+  "englishName": "Incline Treadmill",
+  "family": "treadmill_incline",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "pixel_boundary_mae": 0.00668,
+  "pixel_interior_mean_mae": 0.00679,
+  "pixel_seam_ratio": 0.984,
+  "joint_boundary_step_m": 0.02355,
+  "joint_interior_mean_m": 0.01948,
+  "joint_seam_ratio": 1.209,
+  "accel_seam_ratio": 1.116,
+  "mp4_kb": 69.5,
+  "passed": true
+}

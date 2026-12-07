@@ -1,0 +1,24 @@
+{
+  "key": "fx-speed-pulse-squat",
+  "englishName": "Speed Pulse Squat",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:squat_more",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "calves"
+  ],
+  "pixel_seam_ratio": 0.032,
+  "joint_seam_ratio": 0.018,
+  "accel_seam_ratio": 1.721,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.485,
+  "render_sec": 23.12,
+  "mp4_kb": 44.1,
+  "qa_strip": null,
+  "passed": true
+}

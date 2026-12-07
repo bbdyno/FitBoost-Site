@@ -1,0 +1,21 @@
+{
+  "key": "fx-barbell-hip-band-pulse-squat",
+  "englishName": "Barbell Hip Band Pulse Squat",
+  "family": "fw_barbell_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads",
+    "glutes"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00111,
+  "pixel_interior_mean_mae": 0.00755,
+  "pixel_seam_ratio": 0.147,
+  "joint_boundary_step_m": 0.00218,
+  "joint_interior_mean_m": 0.01936,
+  "joint_seam_ratio": 0.113,
+  "accel_seam_ratio": 0.365,
+  "mp4_kb": 61.9,
+  "passed": true
+}

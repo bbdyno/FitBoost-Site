@@ -1,0 +1,20 @@
+{
+  "key": "catalog-3077",
+  "englishName": "One Arm Cable Lateral Raise",
+  "family": "cable_cable_raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [],
+  "pixel_boundary_mae": 0.00035,
+  "pixel_interior_mean_mae": 0.00248,
+  "pixel_seam_ratio": 0.14,
+  "joint_boundary_step_m": 0.00036,
+  "joint_interior_mean_m": 0.00257,
+  "joint_seam_ratio": 0.142,
+  "accel_seam_ratio": 0.263,
+  "mp4_kb": 41.9,
+  "passed": true
+}

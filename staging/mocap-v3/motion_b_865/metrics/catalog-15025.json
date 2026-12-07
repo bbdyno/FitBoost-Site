@@ -1,0 +1,22 @@
+{
+  "key": "catalog-15025",
+  "englishName": "Barbell Standing Close Grip Curl",
+  "family": "fw_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "biceps"
+  ],
+  "secondary_muscles": [
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00176,
+  "pixel_interior_mean_mae": 0.00591,
+  "pixel_seam_ratio": 0.298,
+  "joint_boundary_step_m": 0.00066,
+  "joint_interior_mean_m": 0.00412,
+  "joint_seam_ratio": 0.161,
+  "accel_seam_ratio": 0.123,
+  "mp4_kb": 49.7,
+  "passed": true
+}

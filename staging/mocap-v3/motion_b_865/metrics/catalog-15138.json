@@ -1,0 +1,27 @@
+{
+  "key": "catalog-15138",
+  "englishName": "Air Bike",
+  "family": "bike_air",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "hamstrings",
+    "calves",
+    "delts",
+    "lats",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00765,
+  "pixel_interior_mean_mae": 0.00698,
+  "pixel_seam_ratio": 1.096,
+  "joint_boundary_step_m": 0.02463,
+  "joint_interior_mean_m": 0.02001,
+  "joint_seam_ratio": 1.231,
+  "accel_seam_ratio": 0.92,
+  "mp4_kb": 89.3,
+  "passed": true
+}

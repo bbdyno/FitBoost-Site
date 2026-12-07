@@ -1,0 +1,24 @@
+{
+  "key": "fx-single-kb-kneeling-woodchopper",
+  "englishName": "Single Kettlebell Kneeling Woodchopper",
+  "equipment": "\ucf00\ud2c0\ubca8",
+  "template_hint": "template:posture",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "abs"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "glutes"
+  ],
+  "pixel_seam_ratio": 1.328,
+  "joint_seam_ratio": 1.605,
+  "accel_seam_ratio": 0.861,
+  "min_foot_z_m": 0.1097,
+  "min_pelvis_z_m": 0.54,
+  "render_sec": 17.01,
+  "mp4_kb": 40.3,
+  "qa_strip": null,
+  "passed": true
+}

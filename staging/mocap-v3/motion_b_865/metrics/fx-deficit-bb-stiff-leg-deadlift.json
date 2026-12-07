@@ -1,0 +1,25 @@
+{
+  "key": "fx-deficit-bb-stiff-leg-deadlift",
+  "englishName": "Plate Deficit Barbell Stiff Leg Deadlift",
+  "family": "fw_rdl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00082,
+  "pixel_interior_mean_mae": 0.00585,
+  "pixel_seam_ratio": 0.14,
+  "joint_boundary_step_m": 0.00118,
+  "joint_interior_mean_m": 0.01,
+  "joint_seam_ratio": 0.118,
+  "accel_seam_ratio": 0.535,
+  "mp4_kb": 53.5,
+  "passed": true
+}

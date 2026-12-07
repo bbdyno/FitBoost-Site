@@ -1,0 +1,24 @@
+{
+  "key": "fn-kb-clean",
+  "englishName": "Kettlebell Clean",
+  "family": "fw_clean",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "traps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00117,
+  "pixel_interior_mean_mae": 0.00322,
+  "pixel_seam_ratio": 0.363,
+  "joint_boundary_step_m": 0.00218,
+  "joint_interior_mean_m": 0.01553,
+  "joint_seam_ratio": 0.141,
+  "accel_seam_ratio": 0.066,
+  "mp4_kb": 53.8,
+  "passed": true
+}

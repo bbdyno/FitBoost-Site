@@ -1,0 +1,24 @@
+{
+  "key": "catalog-95",
+  "englishName": "Dumbbell Reverse Fly(Dumbbell Back Fly)",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.143,
+  "joint_seam_ratio": 0.125,
+  "accel_seam_ratio": 1.909,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.84,
+  "render_sec": 14.49,
+  "mp4_kb": 37.3,
+  "qa_strip": null,
+  "passed": true
+}

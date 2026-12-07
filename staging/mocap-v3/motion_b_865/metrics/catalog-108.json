@@ -1,0 +1,22 @@
+{
+  "key": "catalog-108",
+  "englishName": "Cable Straight Arm Pulldown",
+  "family": "cable_straight_arm_pulldown",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats"
+  ],
+  "secondary_muscles": [
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00088,
+  "pixel_interior_mean_mae": 0.00253,
+  "pixel_seam_ratio": 0.349,
+  "joint_boundary_step_m": 0.00104,
+  "joint_interior_mean_m": 0.00605,
+  "joint_seam_ratio": 0.172,
+  "accel_seam_ratio": 0.115,
+  "mp4_kb": 57.3,
+  "passed": true
+}

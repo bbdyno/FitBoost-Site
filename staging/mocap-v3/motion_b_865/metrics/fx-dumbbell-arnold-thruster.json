@@ -1,0 +1,25 @@
+{
+  "key": "fx-dumbbell-arnold-thruster",
+  "englishName": "Dumbbell Arnold Thruster",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:thruster",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "glutes",
+    "triceps"
+  ],
+  "pixel_seam_ratio": 0.08,
+  "joint_seam_ratio": 0.071,
+  "accel_seam_ratio": 1.299,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.5,
+  "render_sec": 38.03,
+  "mp4_kb": 58.1,
+  "qa_strip": null,
+  "passed": true
+}

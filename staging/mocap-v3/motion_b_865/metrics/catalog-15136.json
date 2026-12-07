@@ -1,0 +1,23 @@
+{
+  "key": "catalog-15136",
+  "englishName": "Barbell Thruster",
+  "family": "fw_thruster",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "delts",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "triceps"
+  ],
+  "pixel_boundary_mae": 0.00185,
+  "pixel_interior_mean_mae": 0.00805,
+  "pixel_seam_ratio": 0.229,
+  "joint_boundary_step_m": 0.00183,
+  "joint_interior_mean_m": 0.01451,
+  "joint_seam_ratio": 0.126,
+  "accel_seam_ratio": 1.52,
+  "mp4_kb": 71.8,
+  "passed": true
+}

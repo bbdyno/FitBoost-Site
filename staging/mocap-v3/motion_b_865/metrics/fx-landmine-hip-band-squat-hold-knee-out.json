@@ -1,0 +1,22 @@
+{
+  "key": "fx-landmine-hip-band-squat-hold-knee-out",
+  "englishName": "Landmine Hip Band Squat Hold Knees Out",
+  "family": "landmine_squat",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_boundary_mae": 0.0008,
+  "pixel_interior_mean_mae": 0.00451,
+  "pixel_seam_ratio": 0.177,
+  "joint_boundary_step_m": 0.00186,
+  "joint_interior_mean_m": 0.01341,
+  "joint_seam_ratio": 0.138,
+  "accel_seam_ratio": 0.848,
+  "mp4_kb": 50.3,
+  "passed": true
+}

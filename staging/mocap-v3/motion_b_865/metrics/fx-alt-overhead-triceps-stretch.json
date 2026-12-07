@@ -1,0 +1,25 @@
+{
+  "key": "fx-alt-overhead-triceps-stretch",
+  "englishName": "Alternating Overhead Triceps Stretch",
+  "equipment": "\uc2a4\ud2b8\ub808\uce6d",
+  "template_hint": "template:stretch",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "triceps"
+  ],
+  "secondary_muscles": [
+    "delts",
+    "lats",
+    "erectors"
+  ],
+  "pixel_seam_ratio": 0.252,
+  "joint_seam_ratio": 0.098,
+  "accel_seam_ratio": 1.519,
+  "min_foot_z_m": 0.015,
+  "min_pelvis_z_m": 0.915,
+  "render_sec": 21.13,
+  "mp4_kb": 28.9,
+  "qa_strip": null,
+  "passed": true
+}

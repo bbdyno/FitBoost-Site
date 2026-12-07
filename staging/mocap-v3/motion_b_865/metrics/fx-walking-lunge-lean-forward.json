@@ -1,0 +1,24 @@
+{
+  "key": "fx-walking-lunge-lean-forward",
+  "englishName": "Walking Lunge (Lean Forward)",
+  "equipment": "\ub9e8\ubab8",
+  "template_hint": "template:lunge",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes",
+    "quads"
+  ],
+  "secondary_muscles": [
+    "hamstrings"
+  ],
+  "pixel_seam_ratio": 0.584,
+  "joint_seam_ratio": 0.762,
+  "accel_seam_ratio": 5.534,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.575,
+  "render_sec": 35.84,
+  "mp4_kb": 66.8,
+  "qa_strip": null,
+  "passed": true
+}

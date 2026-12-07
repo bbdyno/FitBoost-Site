@@ -1,0 +1,24 @@
+{
+  "key": "fx-kb-box-supported-underhand-one-arm-row-narrow-stance",
+  "englishName": "Kettlebell Box-Supported Underhand One Arm Row (Narrow Stance)",
+  "family": "fw_one_arm_row",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "biceps",
+    "delts"
+  ],
+  "pixel_boundary_mae": 0.00027,
+  "pixel_interior_mean_mae": 0.00109,
+  "pixel_seam_ratio": 0.244,
+  "joint_boundary_step_m": 0.00055,
+  "joint_interior_mean_m": 0.00267,
+  "joint_seam_ratio": 0.205,
+  "accel_seam_ratio": 0.196,
+  "mp4_kb": 35.1,
+  "passed": true
+}

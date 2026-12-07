@@ -1,0 +1,25 @@
+{
+  "key": "catalog-203",
+  "englishName": "Good Morning",
+  "family": "fw_good_morning",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.00046,
+  "pixel_interior_mean_mae": 0.00447,
+  "pixel_seam_ratio": 0.104,
+  "joint_boundary_step_m": 0.00071,
+  "joint_interior_mean_m": 0.00841,
+  "joint_seam_ratio": 0.085,
+  "accel_seam_ratio": 0.471,
+  "mp4_kb": 56.9,
+  "passed": true
+}

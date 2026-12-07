@@ -1,0 +1,22 @@
+{
+  "key": "catalog-200211",
+  "englishName": "Machine Hip Abductor",
+  "family": "leg_machine_abductor",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_boundary_mae": 0.00082,
+  "pixel_interior_mean_mae": 0.0025,
+  "pixel_seam_ratio": 0.33,
+  "joint_boundary_step_m": 0.00056,
+  "joint_interior_mean_m": 0.00297,
+  "joint_seam_ratio": 0.188,
+  "accel_seam_ratio": 0.204,
+  "mp4_kb": 52.0,
+  "passed": true
+}

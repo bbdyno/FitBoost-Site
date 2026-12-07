@@ -1,0 +1,23 @@
+{
+  "key": "catalog-169",
+  "englishName": "Renegade Row",
+  "family": "fw_renegade_row",
+  "n_frames": 60,
+  "fps": 30,
+  "primary_muscles": [
+    "lats",
+    "erectors"
+  ],
+  "secondary_muscles": [
+    "abs"
+  ],
+  "pixel_boundary_mae": 0.0004,
+  "pixel_interior_mean_mae": 0.00115,
+  "pixel_seam_ratio": 0.35,
+  "joint_boundary_step_m": 0.0013,
+  "joint_interior_mean_m": 0.00308,
+  "joint_seam_ratio": 0.422,
+  "accel_seam_ratio": 0.977,
+  "mp4_kb": 45.8,
+  "passed": true
+}

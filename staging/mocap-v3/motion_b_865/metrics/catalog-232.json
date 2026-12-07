@@ -1,0 +1,23 @@
+{
+  "key": "catalog-232",
+  "englishName": "Dumbbell Reverse Wrist Curl",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:wrist_curl",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "forearms"
+  ],
+  "secondary_muscles": [
+    "quads"
+  ],
+  "pixel_seam_ratio": 0.111,
+  "joint_seam_ratio": 0.109,
+  "accel_seam_ratio": 1.685,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 13.31,
+  "mp4_kb": 35.5,
+  "qa_strip": "/Users/denny.k/.gemini/antigravity-cli/brain/3df4e6c8-efc1-4928-afe8-80934b08b954/scratch/motion_b_865/qa_strips_athletic/wrist_curl__\ub364\ubca8__catalog-232.png",
+  "passed": true
+}

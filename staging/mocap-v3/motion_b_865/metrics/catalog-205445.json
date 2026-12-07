@@ -1,0 +1,25 @@
+{
+  "key": "catalog-205445",
+  "englishName": "Battle Rope(Duration)",
+  "family": "battle_rope",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "quads",
+    "abs",
+    "biceps",
+    "forearms"
+  ],
+  "pixel_boundary_mae": 0.00851,
+  "pixel_interior_mean_mae": 0.00746,
+  "pixel_seam_ratio": 1.141,
+  "joint_boundary_step_m": 0.01032,
+  "joint_interior_mean_m": 0.01199,
+  "joint_seam_ratio": 0.86,
+  "accel_seam_ratio": 1.038,
+  "mp4_kb": 85.3,
+  "passed": true
+}

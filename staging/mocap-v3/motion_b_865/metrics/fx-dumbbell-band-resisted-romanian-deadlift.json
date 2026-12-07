@@ -1,0 +1,26 @@
+{
+  "key": "fx-dumbbell-band-resisted-romanian-deadlift",
+  "englishName": "Dumbbell Band-Resisted Romanian Deadlift",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:hinge",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "hamstrings",
+    "glutes"
+  ],
+  "secondary_muscles": [
+    "lats",
+    "erectors",
+    "forearms"
+  ],
+  "pixel_seam_ratio": 0.113,
+  "joint_seam_ratio": 0.086,
+  "accel_seam_ratio": 1.932,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.775,
+  "render_sec": 32.97,
+  "mp4_kb": 52.0,
+  "qa_strip": null,
+  "passed": true
+}

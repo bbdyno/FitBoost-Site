@@ -1,0 +1,23 @@
+{
+  "key": "fx-db-neutral-grip-front-raise",
+  "englishName": "Dumbbell Neutral Grip Front Raise",
+  "equipment": "\ub364\ubca8",
+  "template_hint": "template:raise",
+  "n_frames": 48,
+  "fps": 30,
+  "primary_muscles": [
+    "delts"
+  ],
+  "secondary_muscles": [
+    "traps"
+  ],
+  "pixel_seam_ratio": 0.106,
+  "joint_seam_ratio": 0.08,
+  "accel_seam_ratio": 1.542,
+  "min_foot_z_m": 0.0,
+  "min_pelvis_z_m": 0.9,
+  "render_sec": 48.83,
+  "mp4_kb": 39.8,
+  "qa_strip": null,
+  "passed": true
+}
