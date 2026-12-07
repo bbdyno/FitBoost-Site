@@ -1,0 +1,5945 @@
+{
+ "version": 1,
+ "items": {
+  "catalog-231": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42209,
+   "sha256": "d2d2a9533e0aa93ebf28b079866cc05b4e96267c276541fed7520b4eb0fd18ef",
+   "darkNative": true
+  },
+  "catalog-232": {
+   "source": "template:wrist_curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 27527,
+   "sha256": "2ddace54cb7f2cbabe27f9d2a5edddd0a7b02d95841577d2878eff937072b646",
+   "darkNative": true
+  },
+  "catalog-233": {
+   "source": "template:wrist_curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 27427,
+   "sha256": "7408bc0ba505fa5f7d1644b788e6e398ff40912a8db74201c36c03d589d1e625",
+   "darkNative": true
+  },
+  "catalog-236": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 38670,
+   "sha256": "5fce74602a9c7af83be9cfdb59c461805ccff0f57f80094717eef658949bb5b0",
+   "darkNative": true
+  },
+  "catalog-3001": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 45178,
+   "sha256": "fc887070cc2b03f9d1cdb988f65d9c62ed93d6234a46df71a8356e88f2d2371e",
+   "darkNative": true
+  },
+  "catalog-3004": {
+   "source": "template:rollout",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 31039,
+   "sha256": "466e7ec0643f010670abbcb65eae46418db834ac472308a80598723884dcfc9d",
+   "darkNative": true
+  },
+  "catalog-3007": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 38207,
+   "sha256": "97903ff3ea1a3343b7942800b865d6397435fb068f0005920e4df06c2faac5bb",
+   "darkNative": true
+  },
+  "catalog-3020": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 48878,
+   "sha256": "50bf629fd03ef4422ffda109e0ebe7e136bb0e463c5feee7cb697e19b166748c",
+   "darkNative": true
+  },
+  "catalog-3021": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 38179,
+   "sha256": "cc7cb2e7989e062f1d76902baeffbe80b49188e99eaae2c2eeb2e4f1ad25e7b1",
+   "darkNative": true
+  },
+  "catalog-3022": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 35880,
+   "sha256": "652e292649762eea4515110b02e10ab5cae715ad1f3bc775e164b088ac9816db",
+   "darkNative": true
+  },
+  "catalog-3023": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 33873,
+   "sha256": "4d01a02e4db9a44af71f6ed0dbab777bb7141d9d103fb854dac7211240a7bfb8",
+   "darkNative": true
+  },
+  "catalog-3024": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 51436,
+   "sha256": "537d0021ef37dca90c42ede51d0c6b03e7f84025949874e3c01d4aa8a11dc94d",
+   "darkNative": true
+  },
+  "catalog-3026": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 67145,
+   "sha256": "035a10fd243c912f1db20c5bfa6a4c427e2c65bd178b7ecf54ba577a0a70e81e",
+   "darkNative": true
+  },
+  "catalog-3027": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55220,
+   "sha256": "9880cbee9e3c557e4ab7cdcc942b46104cdd2e6c9227f91d534657b05eab3353",
+   "darkNative": true
+  },
+  "catalog-3028": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 33873,
+   "sha256": "4d01a02e4db9a44af71f6ed0dbab777bb7141d9d103fb854dac7211240a7bfb8",
+   "darkNative": true
+  },
+  "catalog-3029": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 56388,
+   "sha256": "d1e234e8d7434bc3d3857d31be5c9e56f2a443d7f87f6e088566060a0fffab01",
+   "darkNative": true
+  },
+  "catalog-3033": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 38997,
+   "sha256": "ff219881e3d1b51f9091c592ece109b2954a55b55c9c04e7a7ce092ae63db3d9",
+   "darkNative": true
+  },
+  "catalog-3036": {
+   "source": "template:hinge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 66687,
+   "sha256": "cd0e08f73143a553fabb1e0bcb38d467c0cbe7520d7aad26a3ea263ef7b2f228",
+   "darkNative": true
+  },
+  "catalog-3037": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45003,
+   "sha256": "14592f175e2b071af591490e348a3ef30e89a6b8c172a4d8b64e58027def4323",
+   "darkNative": true
+  },
+  "catalog-3039": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 62595,
+   "sha256": "6685b97ca045a48dece9bebd142061b5739ed0eebc83506f7a68397be5074939",
+   "darkNative": true
+  },
+  "catalog-3040": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 62595,
+   "sha256": "b4bdea69bca7f92d622ca0032ac0826d99ab3777f651da99f4492e15d002574f",
+   "darkNative": true
+  },
+  "catalog-3042": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 51368,
+   "sha256": "8a23938d654a8d00e31cb0d079fb2de87b159cd0573b376d39638b44573a9600",
+   "darkNative": true
+  },
+  "catalog-3047": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40485,
+   "sha256": "aadff306fa3ae24109d8c078cfa34b3032a600d2acb370246862c8110477f5e7",
+   "darkNative": true
+  },
+  "catalog-3049": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40709,
+   "sha256": "d1e048c399eea215f753c361003b1ab3dab79eb4496e681c645d561864daca61",
+   "darkNative": true
+  },
+  "catalog-3051": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 45729,
+   "sha256": "f5458721e0e33ce115e6a860910c47b5813b5833dcdb48aca15fed2643d3702d",
+   "darkNative": true
+  },
+  "catalog-3052": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35145,
+   "sha256": "46c3a7c2ae419ea9dc0006baf43f870bc003046f248dd4707f56e0f2d3a7c043",
+   "darkNative": true
+  },
+  "catalog-3053": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 36262,
+   "sha256": "b3bceb563ea9390e065d85d843e8ec2fb21df7dd9e2ae6b52c80772dc30d9f17",
+   "darkNative": true
+  },
+  "catalog-3054": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 42574,
+   "sha256": "8f9866ecc3bd21301798eacf24956dec536524523c1803596186ad617c9761c5",
+   "darkNative": true
+  },
+  "catalog-3055": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 38997,
+   "sha256": "ff219881e3d1b51f9091c592ece109b2954a55b55c9c04e7a7ce092ae63db3d9",
+   "darkNative": true
+  },
+  "catalog-3059": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 34853,
+   "sha256": "bc14a09309e57f13855812556fd06b6c2c7d4cb9e020f110678a24610efc11b4",
+   "darkNative": true
+  },
+  "catalog-3060": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 36089,
+   "sha256": "22fa1ba1b07eeb784ca01431c6840c8b12050a9c61f1c2ab5f2546f1eeb39ccb",
+   "darkNative": true
+  },
+  "catalog-3069": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 36473,
+   "sha256": "b44fa0c8df214ffa57942f25d3fc27d53d3e14dbe1ef0ffe8888de1be852961f",
+   "darkNative": true
+  },
+  "catalog-3071": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 37531,
+   "sha256": "e7df90c8619330005169e3ebf4f87b400d18d1e256e3295083426dfd9cde4f25",
+   "darkNative": true
+  },
+  "catalog-3077": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 41291,
+   "sha256": "88d9805e22747fa61c6c88123233cef74c798357e60938482b42e3db1e736aaa",
+   "darkNative": true
+  },
+  "catalog-3078": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 43023,
+   "sha256": "df5a4f9d92a6db967f4f4e94c0d600c98ee6ec51fc230e6d7d77a8047f579720",
+   "darkNative": true
+  },
+  "catalog-3081": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 50037,
+   "sha256": "b1efe28a5550c14474d03b459d34650c8033a76666692a6435376dc8260c743a",
+   "darkNative": true
+  },
+  "catalog-3082": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 41254,
+   "sha256": "9ddbdc5b50f0b25887a7caea45702cefec6a069ef1c8fd06a139b85e9c740934",
+   "darkNative": true
+  },
+  "catalog-3083": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42297,
+   "sha256": "3dafb6e8309f5058d3932afccf51c9b0ee4cf4834d22fc4fd048c01b040bb376",
+   "darkNative": true
+  },
+  "catalog-3085": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 28974,
+   "sha256": "b28c287cf373224f152c55c186074ced73238893ab40c344b11b8b9824c39641",
+   "darkNative": true
+  },
+  "catalog-3087": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 28974,
+   "sha256": "b28c287cf373224f152c55c186074ced73238893ab40c344b11b8b9824c39641",
+   "darkNative": true
+  },
+  "catalog-3089": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 34976,
+   "sha256": "0fb4ceb79f5b63f3fb8d38197d43f7d181e9366553e8cd4c752310a2b642236e",
+   "darkNative": true
+  },
+  "catalog-3093": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 39548,
+   "sha256": "85c738dbbdd1e056093a7eabb99971440a3ea20abd344886665499708a3293d1",
+   "darkNative": true
+  },
+  "catalog-3097": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 66584,
+   "sha256": "423e754729bb80c4a4a35979684adad309da75007d34ff15fdc232d8dfd1dd04",
+   "darkNative": true
+  },
+  "catalog-3098": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 62938,
+   "sha256": "91a873c50cb9fe9e82a2da91dc3fff290213f46d4e0650cac171c99df98fd79b",
+   "darkNative": true
+  },
+  "catalog-3099": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42989,
+   "sha256": "78503b83c8877cf791171ecefcf697e3875ee4d6423b1854ff7a8f1f2201bdcf",
+   "darkNative": true
+  },
+  "catalog-3100": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 59120,
+   "sha256": "4198cca1179642c5ff31e91082f8780e549162eeef1c524a000f49a9e4bf675c",
+   "darkNative": true
+  },
+  "catalog-3102": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 60467,
+   "sha256": "7d913bf8242de8e9cb6fde6c6805d42da5a7354ca11a75e02c338bec83129eec",
+   "darkNative": true
+  },
+  "catalog-3104": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 29499,
+   "sha256": "8d43d5c000bb9ed7cfc3ee0cd70d4a2e479d9496a43aed81ca9946d6d5cd33f4",
+   "darkNative": true
+  },
+  "catalog-3105": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 49926,
+   "sha256": "d16aa38bc13d7bdd653f3a147959481db29dc691dc2ecd6e3eb4391dc5bea9a8",
+   "darkNative": true
+  },
+  "catalog-3106": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 49521,
+   "sha256": "b54bb164f1de876ec20c42fb7f46b9810c3f6c19c9e8b7b81df42b1f3ec5a479",
+   "darkNative": true
+  },
+  "catalog-3107": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 49044,
+   "sha256": "6bbd1446ddaab417e99c45ba9a1eddb6295a196492e268b8276ee99cd20ec6c4",
+   "darkNative": true
+  },
+  "catalog-3108": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 32858,
+   "sha256": "f02546efb1677b16c2c01cde2139bd6fbbc2162fadae11d93d437ed832413182",
+   "darkNative": true
+  },
+  "catalog-3109": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 29406,
+   "sha256": "bb6361243b1d885c7d88ad4c55e80f0663c0c7aace87c7ee18f3637652dae780",
+   "darkNative": true
+  },
+  "catalog-3110": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 49373,
+   "sha256": "6d91f783ef140c4cb8751908a2fa610e215c41131bad801d3a0efc906139b9ed",
+   "darkNative": true
+  },
+  "catalog-15001": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 57127,
+   "sha256": "a64ce229766206e2e8f1340a4e13c61348f361979e87774681ae0a797d39c847",
+   "darkNative": true
+  },
+  "catalog-15004": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37594,
+   "sha256": "c64296f201f3ad347873f7569258dad110d26ae9f0d98f3671d0ade00b332a16",
+   "darkNative": true
+  },
+  "catalog-15009": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 49456,
+   "sha256": "4eb6e753b0bfcd3d5443f871386449d3c8564b6cc3fd21346d9da84bdaaa9205",
+   "darkNative": true
+  },
+  "catalog-15011": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 36580,
+   "sha256": "ad978d15a6fbc48ace8ccd95e543b2429837a5e871083304082ae6c76aa7180f",
+   "darkNative": true
+  },
+  "catalog-15015": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 48230,
+   "sha256": "bed4f605cf2790ce47057b15cf8ba6ee738d2ba63c738b121bd02b4051a2f3dc",
+   "darkNative": true
+  },
+  "catalog-15016": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 49771,
+   "sha256": "f02dc28f151a2ef502d9b180fbb6d3f407ad513faf3eb6f98d40ecb9b9a7ee46",
+   "darkNative": true
+  },
+  "catalog-15018": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37184,
+   "sha256": "42cc4601fe54a61ed6b83d8c1fedc95ee343f0536f6a5beb6097b86270019756",
+   "darkNative": true
+  },
+  "catalog-15019": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 57869,
+   "sha256": "f46b779892a07ddf269bc99dce6578f5009e8c72c5d9ae7a44151dc3f2a4c518",
+   "darkNative": true
+  },
+  "catalog-15023": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 38804,
+   "sha256": "d3dbeaa5f564f02bd587e05cf6097122765ad9b4e44c339ceb4a84f610c6c53a",
+   "darkNative": true
+  },
+  "catalog-15024": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 54930,
+   "sha256": "3a5e77e87b6b0394144038e980a89c439eaafb5d28fa6a4c29b9dd59024c3cdc",
+   "darkNative": true
+  },
+  "catalog-15025": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 68229,
+   "sha256": "d4328e31d792634703c4062e0a5c4ee8a70be6feeaffa3bfe9f0a65bc5d6a79b",
+   "darkNative": true
+  },
+  "catalog-15027": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 42826,
+   "sha256": "a99e7b380d567f2762b2427ae0ef5263c18cc3c51b353ae58f04401c6d2e0eb8",
+   "darkNative": true
+  },
+  "catalog-15035": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 49001,
+   "sha256": "99d10c23af0c41ca629f6d515ad3185fce40d815adc381ced1ac776b8e36c803",
+   "darkNative": true
+  },
+  "catalog-15036": {
+   "source": "template:bird_dog",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40142,
+   "sha256": "c4e2a54dda38fd7ab8b3feff9c16a2d482b816f6ee7cd3984aaa07075bcea1ae",
+   "darkNative": true
+  },
+  "catalog-15037": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 36224,
+   "sha256": "56255a6dfd4d7b11d53571b6028e9ffc605539404270cef443c1f48a14d6c96c",
+   "darkNative": true
+  },
+  "catalog-15042": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 64551,
+   "sha256": "1c32f64852f9a78a3a49ffa3b817999df123f05058dfce20aee69ec5adb72790",
+   "darkNative": true
+  },
+  "catalog-15044": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42527,
+   "sha256": "a6d2bfef222907b320fea581c2f534f333d79e3a131d218f6cab5c5e5b0d82d6",
+   "darkNative": true
+  },
+  "catalog-15045": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 68238,
+   "sha256": "ef031a6738b1dd143e2aa27541ce866cec5acdc24b4f6af06a755e9c38dda62e",
+   "darkNative": true
+  },
+  "catalog-15048": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 49393,
+   "sha256": "e283b1cbec72e014be544feea9b7b914528a9afe18748de3fb08c6faefe917d0",
+   "darkNative": true
+  },
+  "catalog-15049": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 51759,
+   "sha256": "445765118a2128f04f59c4cce381a451ed5e9a637ac06c4a982a3d4a448cd6b1",
+   "darkNative": true
+  },
+  "catalog-15050": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40709,
+   "sha256": "d1e048c399eea215f753c361003b1ab3dab79eb4496e681c645d561864daca61",
+   "darkNative": true
+  },
+  "catalog-15051": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 35073,
+   "sha256": "38df4814ed1005c34fc297e74d3e8bdafdf4e1f37cd709816aab8d234657aa1f",
+   "darkNative": true
+  },
+  "catalog-15052": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 32365,
+   "sha256": "2836b1490f7fc63a93e3d01ffd60a670c556753533bd300d7d5b3620e9098179",
+   "darkNative": true
+  },
+  "catalog-15053": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 38804,
+   "sha256": "d3dbeaa5f564f02bd587e05cf6097122765ad9b4e44c339ceb4a84f610c6c53a",
+   "darkNative": true
+  },
+  "catalog-15062": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 53904,
+   "sha256": "c0f0961ee32859e02ee07fff7c1c24dbe9f2b27fc76f74c23a70bf15a3291fee",
+   "darkNative": true
+  },
+  "catalog-15063": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45528,
+   "sha256": "5a8af4cace30704e729ab8a9f0da89bc4651a4d45b89c52c6d0934262ed5040c",
+   "darkNative": true
+  },
+  "catalog-15066": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 53430,
+   "sha256": "114f6c46530214980d1a11b9fb3195b38cb5cc90c428e245b8eb19ec9542d45a",
+   "darkNative": true
+  },
+  "catalog-15069": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 31672,
+   "sha256": "85388cdb2450ba8f74c0aebe593f8a3566e24bf9e84507bad19c64d328fd2e6f",
+   "darkNative": true
+  },
+  "catalog-15103": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "catalog-15104": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 41003,
+   "sha256": "dbdbce5aa23987ab24e654ce73b758a31649570069155091b44f1cce2003414e",
+   "darkNative": true
+  },
+  "catalog-15105": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 49770,
+   "sha256": "c5a5f14f831ace4f9cec44ce581b8a7f3f1c66ae1c39c30cd9af24cf416c9379",
+   "darkNative": true
+  },
+  "catalog-15106": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56468,
+   "sha256": "d3938ff736df736e4ffd5198ad59117e56eb2d19b72b7d87b29e26e036200ce6",
+   "darkNative": true
+  },
+  "catalog-15107": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 42773,
+   "sha256": "8100d7b9001e62db84bed03ddc4fe9b58a9a24857b2427d0f8b71ff736c63cfb",
+   "darkNative": true
+  },
+  "catalog-15108": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40709,
+   "sha256": "d1e048c399eea215f753c361003b1ab3dab79eb4496e681c645d561864daca61",
+   "darkNative": true
+  },
+  "catalog-15109": {
+   "source": "template:russian_twist",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 51966,
+   "sha256": "2515767939a3bf1a435f46769ec40e2efb859ef5ca798a3ea6c28c459486bceb",
+   "darkNative": true
+  },
+  "catalog-15112": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 63597,
+   "sha256": "06a87d00b58357b1f41e1dc2bdd638d3f951f2fef1066260b174a1fbfc74c1f9",
+   "darkNative": true
+  },
+  "catalog-15113": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45997,
+   "sha256": "7446bcc501e2c97f6494244ac8dd7938ff292d14ea910ae9525a1a07bfc8b4c8",
+   "darkNative": true
+  },
+  "catalog-15114": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35890,
+   "sha256": "bc328706ee213c6b9fcacd73b55a4f05197246a64e6032cc1d392493d59663a9",
+   "darkNative": true
+  },
+  "catalog-15119": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 37795,
+   "sha256": "55af5e7fc67abc13fb173497c1547b511b19e0f66d9d2abb544fcfc54b668556",
+   "darkNative": true
+  },
+  "catalog-15120": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52874,
+   "sha256": "070d40757b459d47ecefa21b32d1e867e4bac4cbaa93232ff2acb1e7c6201461",
+   "darkNative": true
+  },
+  "catalog-15121": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 66188,
+   "sha256": "8265407e8244b7dd069e0bf7df2912f46cad4396913997c8cea1f172a86afe7e",
+   "darkNative": true
+  },
+  "catalog-15123": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 33152,
+   "sha256": "a500d8755883e747f35a3a97e3059c10def1da763f47f0b8ff45faa62380f4ea",
+   "darkNative": true
+  },
+  "catalog-15124": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 33998,
+   "sha256": "c7d6505ce52aeef5e7a87e60b6e06343a98a4cf41f74c1707fc857090a1c4016",
+   "darkNative": true
+  },
+  "catalog-15125": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 37183,
+   "sha256": "5b3b90a6a64c5fc867eeab0ddf3a4640701abd71a6b1b8d35a57dd8d0b05445c",
+   "darkNative": true
+  },
+  "catalog-15126": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 54777,
+   "sha256": "4e35438564f59eeee9a6a240982188eaf9dc9bcdb895462035c52340e72ebaea",
+   "darkNative": true
+  },
+  "catalog-15128": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52807,
+   "sha256": "1637b58e620c52cc8d94ad787c2196f810679edbd22efb31f2465240ae529889",
+   "darkNative": true
+  },
+  "catalog-15129": {
+   "source": "template:shrug",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 21834,
+   "sha256": "b0fddcfddf46a7bc4dcdc82904b9832ef72083e120e5641e59a8c35e17a8272e",
+   "darkNative": true
+  },
+  "catalog-15132": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 56072,
+   "sha256": "241375664d320093c3dcfd81a14b73fb44c7fe1dd1f80f31e864f955c89f848a",
+   "darkNative": true
+  },
+  "catalog-15134": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 50809,
+   "sha256": "186e762bdc606a4797141782c31bee800d5993410c5588e16f42eedb522ba1a2",
+   "darkNative": true
+  },
+  "catalog-15137": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 52785,
+   "sha256": "dda12dcf679fb771a11e85fd79494fd98564c4390b5992575f463de55e428773",
+   "darkNative": true
+  },
+  "catalog-15142": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 36344,
+   "sha256": "29814e826cb6fb48749341df50fae258b2affaefe63eedca20f2180e3b589a58",
+   "darkNative": true
+  },
+  "catalog-15143": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 38616,
+   "sha256": "81eabc627ec83e596d40f1d1b8e277e6007eab065f5bb0b67d2e2d3166c17ebb",
+   "darkNative": true
+  },
+  "catalog-15145": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 44994,
+   "sha256": "525e760c95f3b954eb16cd8fe75b7108d2ebc66591e4d1cad959463ff29fc3ed",
+   "darkNative": true
+  },
+  "catalog-15149": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57003,
+   "sha256": "5333b6d9cfc8696c24533e46e342b4b446bad445f20470bd4d74015abb972231",
+   "darkNative": true
+  },
+  "catalog-15150": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 49939,
+   "sha256": "6903cabfa936f3472669e81b7394b1c8fc79723e2f42cde66950190ee3ba778d",
+   "darkNative": true
+  },
+  "catalog-15152": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 32270,
+   "sha256": "5e32d164d5a422b3e8cf33ab033b356ee2df9ff11ec8bad9a4d9fa18e81ad0ed",
+   "darkNative": true
+  },
+  "catalog-15153": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60107,
+   "sha256": "d0b7d2f99066cea87d206cf5c5cedb0137af37b6f5e3ffb921cc81679bc9c028",
+   "darkNative": true
+  },
+  "catalog-15154": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 35073,
+   "sha256": "38df4814ed1005c34fc297e74d3e8bdafdf4e1f37cd709816aab8d234657aa1f",
+   "darkNative": true
+  },
+  "catalog-15155": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 35073,
+   "sha256": "38df4814ed1005c34fc297e74d3e8bdafdf4e1f37cd709816aab8d234657aa1f",
+   "darkNative": true
+  },
+  "catalog-15156": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 35073,
+   "sha256": "38df4814ed1005c34fc297e74d3e8bdafdf4e1f37cd709816aab8d234657aa1f",
+   "darkNative": true
+  },
+  "catalog-15161": {
+   "source": "template:pullover",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 43438,
+   "sha256": "fba36c52084de38c706cceefa89fdcfea688d369cd7a6a50b0e784d941347841",
+   "darkNative": true
+  },
+  "catalog-15164": {
+   "source": "template:ball_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 34876,
+   "sha256": "b58fa505ee5f954a1b1fe57ed3118dc94fa46a75b74a9bdceac4e3515fbc2c83",
+   "darkNative": true
+  },
+  "catalog-15165": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 29305,
+   "sha256": "c8e62bb09934b60c6231b8c58223884b502d6b0cc7cc0b0cdccf4a60f59ba340",
+   "darkNative": true
+  },
+  "catalog-15166": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42803,
+   "sha256": "7799f316ef69c1d1a40fcd85b02eee0119ed18950ebfc5bb9393fc9a1ed1334e",
+   "darkNative": true
+  },
+  "catalog-15167": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42803,
+   "sha256": "7799f316ef69c1d1a40fcd85b02eee0119ed18950ebfc5bb9393fc9a1ed1334e",
+   "darkNative": true
+  },
+  "catalog-15168": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40709,
+   "sha256": "d1e048c399eea215f753c361003b1ab3dab79eb4496e681c645d561864daca61",
+   "darkNative": true
+  },
+  "catalog-15170": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43447,
+   "sha256": "36c12fca454c39da3243e46fdddd9c7b1165c60077c84db74d04cd9c266e5a15",
+   "darkNative": true
+  },
+  "catalog-15171": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43447,
+   "sha256": "36c12fca454c39da3243e46fdddd9c7b1165c60077c84db74d04cd9c266e5a15",
+   "darkNative": true
+  },
+  "catalog-15172": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52893,
+   "sha256": "320763527dd1a617e4b0e9699349ef7b930d6c08d9ff1d246b5cca00a61a7e58",
+   "darkNative": true
+  },
+  "catalog-15173": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43230,
+   "sha256": "5da87e12c4f4e3f2e0ec407b207a38afadb5088feb9c3d191640a57d6da06c0e",
+   "darkNative": true
+  },
+  "catalog-15175": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 44555,
+   "sha256": "8daa028cc036d5208747e32f6b2f39e502514b1abb48be234d9acc6d6d62e3d7",
+   "darkNative": true
+  },
+  "catalog-15180": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 68567,
+   "sha256": "389b4af36049d969ba9a9f5ddc6b7fda87cda0c799a548613a008d2662a4c07b",
+   "darkNative": true
+  },
+  "catalog-15181": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 54899,
+   "sha256": "25fe15f5879b4171ae6e04d05890de7796428cc21c4472b518f957a040523609",
+   "darkNative": true
+  },
+  "catalog-200201": {
+   "source": "template:lat_pulldown",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 37783,
+   "sha256": "b0bffc25c0c80f5e15c53cea30c8258c23240c46d77d8253f4196fa7c29eb542",
+   "darkNative": true
+  },
+  "catalog-200202": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43230,
+   "sha256": "5da87e12c4f4e3f2e0ec407b207a38afadb5088feb9c3d191640a57d6da06c0e",
+   "darkNative": true
+  },
+  "catalog-200204": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 24906,
+   "sha256": "af981a5d132512e8f87a58fbe3d7faae3078286d5d3ce2ef4d6467227e2c383d",
+   "darkNative": true
+  },
+  "catalog-200207": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 32303,
+   "sha256": "addcadc995e4b2abdd41a175557fef2991d242fc1677cdd0708e6dc33d4a945b",
+   "darkNative": true
+  },
+  "catalog-200208": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 80874,
+   "sha256": "c61c97fa7fca932163bb11c403093343d88192ac57be1c55256c43cfd3a75cba",
+   "darkNative": true
+  },
+  "catalog-200210": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 29776,
+   "sha256": "489cb4063177d4ff01ef5a8873a0f549a6cfe8abd6716debf79e60f8ca2b807a",
+   "darkNative": true
+  },
+  "catalog-200212": {
+   "source": "template:leg_kick",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 43445,
+   "sha256": "722e9bf672fd9e8bc6e35bed3c78680f2de0453dbadd06a516adf9b2a4527a2f",
+   "darkNative": true
+  },
+  "catalog-200213": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 55273,
+   "sha256": "b9b487a6f4756e1457f2b2814d7e1a78fae259cb5a6df16f05e6a1bd623cf572",
+   "darkNative": true
+  },
+  "catalog-200215": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 63273,
+   "sha256": "f7c28e2401ba1cfdedd51a36d8f22856a2aecef8125e2ce238577294157221c5",
+   "darkNative": true
+  },
+  "catalog-200217": {
+   "source": "template:high_knees",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 79484,
+   "sha256": "5723f7a72fa1ee94c1227f684261f68a6d46f1c7b509ed89017fb98bc038846b",
+   "darkNative": true
+  },
+  "catalog-200220": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 56041,
+   "sha256": "7f05655cb36821d6fcf854acb33e7172a7bdb74c12842a62a65057571ec1ddb3",
+   "darkNative": true
+  },
+  "catalog-200221": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 52343,
+   "sha256": "5842b1b4ddc5235529966ec89271e34d425e74380bb34cbc86eb2665520ea599",
+   "darkNative": true
+  },
+  "catalog-200225": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 50474,
+   "sha256": "ed7ad2b25691e314d730e476e72fb9d3159d8ffaf348e03a2a7c351cb4174284",
+   "darkNative": true
+  },
+  "catalog-200231": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 61575,
+   "sha256": "b8e1b46751887644b0a301c1a3fd69e57b30c55cb4a6888d124c933a64b746a7",
+   "darkNative": true
+  },
+  "catalog-200234": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 29776,
+   "sha256": "489cb4063177d4ff01ef5a8873a0f549a6cfe8abd6716debf79e60f8ca2b807a",
+   "darkNative": true
+  },
+  "catalog-200235": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 26993,
+   "sha256": "22d4fef28e7c1631811067e799606608a4430686ecca793421c134065ed23d92",
+   "darkNative": true
+  },
+  "catalog-200236": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51437,
+   "sha256": "8b1bc5ff31f344f916122b2075a2953e2e0b5336de1bc5ccd54ea572491ad17d",
+   "darkNative": true
+  },
+  "catalog-200238": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55594,
+   "sha256": "607d28362be56ce2182058ef8afc68a409bff60f6240578d795469facb48fa47",
+   "darkNative": true
+  },
+  "fn-row-intervals": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 58357,
+   "sha256": "f554caa569a3a875dd8587e66363e59116e0dc93d7be0e3016cc8498182f1da2",
+   "darkNative": true
+  },
+  "fn-ski-intervals": {
+   "source": "template:cardio_machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45964,
+   "sha256": "bc0a8f27b00bd9a017feff80e65aecfb30359d7efd9345ada8d2b321ac507280",
+   "darkNative": true
+  },
+  "fn-sprint-intervals": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.03,
+   "frames": 61,
+   "bytes": 78211,
+   "sha256": "bcc6c7d1918fb1eb4c9e2a3d93c1d58e83a54a99528f3326904f6b4444c4f7ec",
+   "darkNative": true
+  },
+  "fn-db-hang-clean": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59276,
+   "sha256": "66df51d0c10b6389c143f753c88f1eb602b7fdda415870a324e277237d68621a",
+   "darkNative": true
+  },
+  "fn-slam-ball-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56496,
+   "sha256": "9d54e873e01556a4ad707498a04832b9a67c36f1248ff2e14942ed7bf4fa0a0a",
+   "darkNative": true
+  },
+  "fn-plate-ground-to-overhead": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 44405,
+   "sha256": "2bf20933e8ec53302c22baa09c842cb82932758fbbdc7853251e6fb294361ca2",
+   "darkNative": true
+  },
+  "fn-burpee-over-bar": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 56833,
+   "sha256": "c4e87edf138a4b147d21be97d7b7dbe42ad07d4f002794ea255d94fdc9d51b4e",
+   "darkNative": true
+  },
+  "fn-burpee-over-dumbbell": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 56833,
+   "sha256": "c4e87edf138a4b147d21be97d7b7dbe42ad07d4f002794ea255d94fdc9d51b4e",
+   "darkNative": true
+  },
+  "fn-groiner": {
+   "source": "template:groiner",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 75823,
+   "sha256": "8b33738a91b999c791b0c06064fe902e711762ecdb44a4b9d751509b7cfe590c",
+   "darkNative": true
+  },
+  "fn-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 95538,
+   "sha256": "79cda376956841070b784d4dffc52f78f769ca7abddced6588eb07046007c00d",
+   "darkNative": true
+  },
+  "fn-sprawl": {
+   "source": "template:sprawl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 93355,
+   "sha256": "2a31ee2bb5f20e3a0364fdee32576df221d251a6409fcd1f54250af4b25d2c7e",
+   "darkNative": true
+  },
+  "fn-plank-jack": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 43687,
+   "sha256": "d2efdeb53d2a4021578dd943372478c5bac96976f0772b041508965853012070",
+   "darkNative": true
+  },
+  "fn-kb-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56022,
+   "sha256": "0bf14947cf9b1412c8666d7f604f5ac1a42fc3bd2aaeac675af1cd5b69ba9169",
+   "darkNative": true
+  },
+  "fn-kb-rdl": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45364,
+   "sha256": "2992993e6401f0ae7598186cb3af1b225cee6ab94779281958bbf72c4eabf847",
+   "darkNative": true
+  },
+  "fn-kb-american-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 70246,
+   "sha256": "8c448eafb7917745d3158be79bddf8385d70f9ae07a05f4912d39cb0fc7d0a87",
+   "darkNative": true
+  },
+  "fn-slam-ball-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 38692,
+   "sha256": "f8c96c27241c7a62eb0657674f153ecb1f365fd7fdda15e804e0b62fe59a2441",
+   "darkNative": true
+  },
+  "fn-slam-ball-burpee-over": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 56833,
+   "sha256": "c4e87edf138a4b147d21be97d7b7dbe42ad07d4f002794ea255d94fdc9d51b4e",
+   "darkNative": true
+  },
+  "fn-half-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 53715,
+   "sha256": "355741f14f73dd3309aa36fdafcab039443d973823e21e9f00c9655ae1fac713",
+   "darkNative": true
+  },
+  "fn-kb-high-pull": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52004,
+   "sha256": "2f3a8fbacbec8c66e7be4120bea0b211d7c3ac2f78f3651e2971030d9dfea182",
+   "darkNative": true
+  },
+  "fn-db-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 107399,
+   "sha256": "412b2e5d405236ae3ffd93a861479835ece9fb4d035ec53efcad4627c477e210",
+   "darkNative": true
+  },
+  "fn-db-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 55427,
+   "sha256": "e1b783b967708952b8ee240f527c7d6816132a889129771dda82b7d6fbad0887",
+   "darkNative": true
+  },
+  "fn-kb-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 50313,
+   "sha256": "ebbfc0ec1b0a4cfbd0393956b644a07a2d24b542c52ec0fc655d2c9e72b3d145",
+   "darkNative": true
+  },
+  "fn-kb-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61538,
+   "sha256": "10cf40f7eb8313e16010eae1523b89f6c76a7798c7afec76d6f951bfa06adb6e",
+   "darkNative": true
+  },
+  "fn-plank-shoulder-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51846,
+   "sha256": "ecd0afb8f7bd6cddd9b99dd955ad13b297271d2b19ed6f06eb88e42de9897e34",
+   "darkNative": true
+  },
+  "fn-plate-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 51134,
+   "sha256": "55711fd013f89ea352cd61fc26656b133c4470683622439bdd2f7ec93dc8bf3e",
+   "darkNative": true
+  },
+  "fn-jumping-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.07,
+   "frames": 62,
+   "bytes": 48550,
+   "sha256": "de8881c446a0811f8d3aa6450d1f2cc68ed82c92ab1fb0af3981c680017a74bf",
+   "darkNative": true
+  },
+  "fn-db-farmers-carry": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 43450,
+   "sha256": "3793a89db3b24b46a8f3758b928a06b8cc303a51e39c43dd5266c2bf6d540232",
+   "darkNative": true
+  },
+  "fn-box-power-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 35219,
+   "sha256": "98d7b2303bda3b82cf0029244a5a4571c60aa3ada96018f0814e6a877130a2b2",
+   "darkNative": true
+  },
+  "fn-db-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 64873,
+   "sha256": "67da07fa212dc0bd1ce751582a7f198789c8c181542f3d4aa05db68dbbd79c06",
+   "darkNative": true
+  },
+  "fn-slam-ball-jack-press": {
+   "source": "template:ball_jack",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.17,
+   "frames": 65,
+   "bytes": 30367,
+   "sha256": "863537336ab1a6b1175550347a570155a4d086d43d592593de579bbb3c3e5377",
+   "darkNative": true
+  },
+  "fn-slam-ball-squat-clean": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 47308,
+   "sha256": "2da98c9cce34b7634d0e59ecd9e1bc91d2f6278e1dbe214b4d85b5a36094e0c6",
+   "darkNative": true
+  },
+  "fn-slam-ball-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 42416,
+   "sha256": "d8f9f50c184eeefda70e11be8441448f8aa4f5f829056c03c9e2cfc7b3d47aa6",
+   "darkNative": true
+  },
+  "fn-slam-ball-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 50335,
+   "sha256": "0dfc54ddbba3051ca11b7c5d5cd2a72e26e226c057cd7c4e4fc7a3c7d57d1c92",
+   "darkNative": true
+  },
+  "fn-kb-clean": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 63019,
+   "sha256": "333fa543133c6c4fcce4da38fa90f5cf19437bc328efd4a654f5728ff7d95573",
+   "darkNative": true
+  },
+  "fn-plate-halo": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 54751,
+   "sha256": "b7908cdb927afa6cd48712504ff732ed196b2f1e33cacd22fae10b5b418ab07e",
+   "darkNative": true
+  },
+  "fx-db-two-arm-standing-overhead-tricep-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47740,
+   "sha256": "4cb42884b4593059518d82503d79b27003c14e9c9d9bb74fb0dd5edac9ddd8b6",
+   "darkNative": true
+  },
+  "fx-sb-zercher-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 44946,
+   "sha256": "edfb110e8239500f1f7118f1467c0ddd32fdd3957abe9a3373fa95946666f513",
+   "darkNative": true
+  },
+  "fx-double-kb-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 42766,
+   "sha256": "be8b28da303cabd34da7f1f17a9fd9d33d6e91a33e35f84704b772038d5118a1",
+   "darkNative": true
+  },
+  "fx-pl-extended-range-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 63937,
+   "sha256": "1b19f6baa01865e4662dfea2a885aee0ec1586ad0dc644752eb9680a61d8bfe4",
+   "darkNative": true
+  },
+  "fx-sb-hold-jump-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 96594,
+   "sha256": "41f07f287c809c9cf3b11a08ac1cee1cfc0690d82d3d01c00c5ab9ce0eba8e6e",
+   "darkNative": true
+  },
+  "fx-seated-db-alt-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 50938,
+   "sha256": "d6412f3cea4ba8badf3f68a9da682e20872e72905826c517f0366f40e5c9b276",
+   "darkNative": true
+  },
+  "fx-bb-quarter-squat-speed-up": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 55915,
+   "sha256": "1ab9d4d317983b17bf6d935f69a3978dac74c449e423e594cade70b529af22e5",
+   "darkNative": true
+  },
+  "fx-pl-overhead-tricep-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 32432,
+   "sha256": "9473eb2e350743a018e79febb0ecd907ad6e99faa5059d66e3fcd6116ccfbce3",
+   "darkNative": true
+  },
+  "fx-plate-superman": {
+   "source": "template:back_extension",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 39202,
+   "sha256": "0ff3b2ca75644eaf0060942fea553caec4bc3b798405d28182c0d825f6972ce7",
+   "darkNative": true
+  },
+  "fx-single-db-split-squat-same-side": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41851,
+   "sha256": "63d617e64aa9819512ee6c861b2bb7e3928ddf3c1d7d753f2152f70a6797846e",
+   "darkNative": true
+  },
+  "fx-single-front-rack-kb-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 64275,
+   "sha256": "fbf906c0a5fcd3fdacb678850fc4ffea2cd7756b37c624b30806cf72a336cd2e",
+   "darkNative": true
+  },
+  "fx-db-single-arm-arnold-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 39316,
+   "sha256": "a694c3fedfa2192039d4c5264ff639f178bae9b8d04ba0435f59e3296d539dac",
+   "darkNative": true
+  },
+  "fx-double-db-bench-arnold-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 46146,
+   "sha256": "c3d134c9cadc93f5ffbb31735778ab11e3ce366298d15aa5d1404ac6e2d02de9",
+   "darkNative": true
+  },
+  "fx-seated-db-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 53044,
+   "sha256": "5b0ac9e970b5a0584acff9977ff2a93c01d6f87cdf407a7ed0bddb685130f07b",
+   "darkNative": true
+  },
+  "fx-one-arm-lm-standing-shoulder-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 46836,
+   "sha256": "778959b37c7b917acd75c363db7a64f5ea44922c55805159317a67a383328fed",
+   "darkNative": true
+  },
+  "fx-double-db-uppercut-press": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.03,
+   "frames": 61,
+   "bytes": 36286,
+   "sha256": "2e55064ea2f262932fec079a84a32cfcb6c989e8191062792fcfaf1b1a5850d2",
+   "darkNative": true
+  },
+  "fx-squat-pulse-and-pulse": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 48597,
+   "sha256": "a7718a31641d11b2e698d641a1e942b478e903adee6ed621d5db1f39be78c20c",
+   "darkNative": true
+  },
+  "fx-box-sb-hip-thrust": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52508,
+   "sha256": "cdb63af92d267f0d78c742ce1024a48a4af74cee90f744035f4188593c4c2657",
+   "darkNative": true
+  },
+  "fx-single-front-rack-kb-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61923,
+   "sha256": "ce973876ebf6f85c953dfae26053188ed2c1c81f76a291dd2060a7d0d9da1dd7",
+   "darkNative": true
+  },
+  "fx-pl-standing-twist": {
+   "source": "template:standing_twist",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 45923,
+   "sha256": "12f6fdf0e61f09cb2c5a272ce5d8b2b3828a51158d41fbe39d79fc480f2dfbef",
+   "darkNative": true
+  },
+  "fx-db-back-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 50944,
+   "sha256": "bd5d7e90a77642a358559ea9e6c8a2ed4efc438dcaece56ccc87a3a31131eab7",
+   "darkNative": true
+  },
+  "fx-db-scaption": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 45256,
+   "sha256": "3dbdf0fd3b7024aa8533beb3633d2d41fa9aab34e66e48f95118087486c4e85d",
+   "darkNative": true
+  },
+  "fx-db-front-raise-hold": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 56018,
+   "sha256": "e749129edbe9ded334bbeea026185a408bf6b11643eb580b80e841fc1313bc6a",
+   "darkNative": true
+  },
+  "fx-sb-diagonal-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 51218,
+   "sha256": "44b19f915ee51fbc4cfca3ad44f8c417ac2a1f5190c63d5a24b4ccdc26a635e7",
+   "darkNative": true
+  },
+  "fx-seated-db-alt-lateral-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 37661,
+   "sha256": "a12628390cad3c7d8b880342d50a53860da2d4b239a5fefd260b390817f3f7a4",
+   "darkNative": true
+  },
+  "fx-single-kb-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 40151,
+   "sha256": "2fabd201e7aa998d477c6a729a8092eda01179b3646c326369af3446e0353dbc",
+   "darkNative": true
+  },
+  "fx-double-db-tricep-kickback": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 49425,
+   "sha256": "eb88e2fd4262f57ecf6c6c29bbefb13db35ce8759e4f6c49684de3253bdf821e",
+   "darkNative": true
+  },
+  "fx-single-db-split-squat-opposite-side": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41851,
+   "sha256": "63d617e64aa9819512ee6c861b2bb7e3928ddf3c1d7d753f2152f70a6797846e",
+   "darkNative": true
+  },
+  "fx-lunge-to-reach-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 86538,
+   "sha256": "f9466da098b75da2df3cce8be826b62990634a3899472e89b322de0c7d9621dc",
+   "darkNative": true
+  },
+  "fx-seated-band-alt-row": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 75204,
+   "sha256": "6c242b5ad1c9f460f3cfb6f10961643018956015196f482074df7d29705a0cf2",
+   "darkNative": true
+  },
+  "fx-seated-twist-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 58505,
+   "sha256": "b8d5d255b09c414d1be20f8091f404b8fc10c382602b9fba6415e76b18bcefcc",
+   "darkNative": true
+  },
+  "fx-ab-3-way-wheel-rollout": {
+   "source": "template:rollout",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 31039,
+   "sha256": "466e7ec0643f010670abbcb65eae46418db834ac472308a80598723884dcfc9d",
+   "darkNative": true
+  },
+  "fx-sb-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 53087,
+   "sha256": "744f2935907fe26763ec7c55803392a3a3752f2ae9ef740cef5ca221d50934b5",
+   "darkNative": true
+  },
+  "fx-barbell-underhand-grip-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 62076,
+   "sha256": "8254d6cba43cbc7069079348da264804ea32eaa687c013de8ba496d476cca48d",
+   "darkNative": true
+  },
+  "fx-good-morning-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42015,
+   "sha256": "5777e4705cc2f97d54d07e23d203cdbdd4798bf2bf886b4bbdf74e503bba0146",
+   "darkNative": true
+  },
+  "fx-kettlebell-goblet-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45266,
+   "sha256": "ff47851b58ab22dded79e142a9f3462af33431edf25d0b523d2a946d885db32c",
+   "darkNative": true
+  },
+  "fx-dumbbell-incline-twist-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45528,
+   "sha256": "5a8af4cace30704e729ab8a9f0da89bc4651a4d45b89c52c6d0934262ed5040c",
+   "darkNative": true
+  },
+  "fx-dumbbell-standing-press-and-neutral-grip-front-negative": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55448,
+   "sha256": "97677b825de43afd2db0581dc33a32394fc6c8d63c1d3cdbd6e2bc2963c5a528",
+   "darkNative": true
+  },
+  "fx-barbell-sumo-deadlift-high-pull": {
+   "source": "template:olympic",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 67201,
+   "sha256": "d858c85db44954c1abbfd843729908d2b56026cea6bc00f5d0d2e6f5768e220a",
+   "darkNative": true
+  },
+  "fx-seated-dumbbell-alternating-neutral-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 45106,
+   "sha256": "20b2e6974b74cacefce355903d6de277c608f9ceef6471f06c6f9970aa25a4c5",
+   "darkNative": true
+  },
+  "fx-double-plate-reverse-fly": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 44296,
+   "sha256": "96bb48a7367d181956583d008263d1247caf0c4caa6c64ad7cf3508c12663b96",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-uppercut-squat": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 67899,
+   "sha256": "1f419736bb076ef842f06d5d85bf83bc1ea0102c4e4e7f0c12e13c5309ca95d8",
+   "darkNative": true
+  },
+  "fx-slam-ball-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 44951,
+   "sha256": "7cc688a8022f14083a74116f19fcff964bb89fefe697a1ab5891b036bdfcfde3",
+   "darkNative": true
+  },
+  "fx-dumbbell-alternating-underhand-front-raise": {
+   "source": "template:raise_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46337,
+   "sha256": "e8840c5bbc8623ec6b15cae322bc1a47ff453d99ac9d6ce58f12ec14c706a503",
+   "darkNative": true
+  },
+  "fx-dumbbell-arnold-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 42295,
+   "sha256": "6dcc61c3d4aa714eb077c3d6016725377a6da4193c7cb69929709d5dfa2638a5",
+   "darkNative": true
+  },
+  "fx-hip-band-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 50223,
+   "sha256": "e0b1a28fd9ac1a4d24add69732b517d30bbc0eb6a3f016c8a2acbe3c1eecf50e",
+   "darkNative": true
+  },
+  "fx-plyo-box-step-down": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 35391,
+   "sha256": "25b95943ea871195e3ac2df1602450100ae5016c1c0f4428ac2a0454fa3181fb",
+   "darkNative": true
+  },
+  "fx-band-biceps-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 48479,
+   "sha256": "4d8f29e4d60bdb236bc6e9f171bbfc7efe03d062670bc4bff2f170f8e2f48599",
+   "darkNative": true
+  },
+  "fx-plate-back-loaded-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45095,
+   "sha256": "5ee06c6855993a0039582d7937c7db200bd082dff8036949339387f5730953f1",
+   "darkNative": true
+  },
+  "fx-plate-extended-range-push-up": {
+   "source": "template:pushup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 48363,
+   "sha256": "5619518701f2b58c3a5818e158a42e7ebb355898e844671703f3c93929e4b4db",
+   "darkNative": true
+  },
+  "fx-hip-band-shuffle-squat": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 49430,
+   "sha256": "519791ef6ce164b6b16f210fa6bd25f3ac2e5963a12334acec9d9518416fda0d",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 46894,
+   "sha256": "071a1a3a8804a325ee10a14c52c6cb60a6e9aebf900e9dd7cce753b3b1a56762",
+   "darkNative": true
+  },
+  "fx-low-back-stretch-and-toe-touch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41768,
+   "sha256": "f9d2d28ae921d966570c38a319baa73978109d30474aa181bc76dfb0e08f275e",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-alternating-uppercut-press": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.03,
+   "frames": 61,
+   "bytes": 36269,
+   "sha256": "7771419c6fc27c448e6a2edb99e6015038bde5d517eda8a963bd1273d84f163e",
+   "darkNative": true
+  },
+  "fx-seated-dumbbell-single-arm-arnold-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35878,
+   "sha256": "34e89fea24652873203c92de66b461824b9d8f6c27f597567fe9b69adc95efb0",
+   "darkNative": true
+  },
+  "fx-dumbbell-alternating-triceps-kickback": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 55933,
+   "sha256": "de9bc949f2ef13aca5620ef07b2537df8b3f14bd42be985292bf723fdace9c25",
+   "darkNative": true
+  },
+  "fx-double-kettlebell-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 49361,
+   "sha256": "a660113bec151349c66436c29ef8a16f72a9ae6b10054a513e00f9a336cad2a0",
+   "darkNative": true
+  },
+  "fx-dumbbell-seated-press-and-neutral-grip-front-negative": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 51820,
+   "sha256": "482b119107f13f6167fcb21692fd754def2ea989eb69ac539c3606f2a17d9ae5",
+   "darkNative": true
+  },
+  "fx-dumbbell-bear-crawl": {
+   "source": "template:bear_crawl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 51090,
+   "sha256": "a907616ad78038d922d05726a99e2503e857d36d61a768d4e012720564e858cf",
+   "darkNative": true
+  },
+  "fx-prisoner-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57182,
+   "sha256": "962fe2ba219dc4478552fbf59bf6320904266d60361cad3b5efaa5047c34b7ab",
+   "darkNative": true
+  },
+  "fx-incline-bench-kettlebell-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 39510,
+   "sha256": "f243caad6a26f2445b546b5a54d04b153cd7190f4d567d84069c678e939ea194",
+   "darkNative": true
+  },
+  "fx-double-kettlebell-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45481,
+   "sha256": "5b7a315cb25099c95013085365b415a6cdf514f03ced0924e787e7c8dd7a4f28",
+   "darkNative": true
+  },
+  "fx-seated-db-45-degree-side-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 42715,
+   "sha256": "7f2abc7a6f4c67b5d8b36493f89af6a6c207acc972fd2a19c97fdb1d64b97eed",
+   "darkNative": true
+  },
+  "fx-double-kb-suitcase-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57562,
+   "sha256": "7a8bfb83cee77b96dcd1d343ae64c5c4c249880c8e10af7dcc90b760f519ca41",
+   "darkNative": true
+  },
+  "fx-double-db-lying-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 51760,
+   "sha256": "3663eafd845da642f58b6a2397ba5d1d94a1ce7fb99a7f03af99ea933e348f9a",
+   "darkNative": true
+  },
+  "fx-db-underhand-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 55435,
+   "sha256": "365c3276b1d21bd1ee1b232587e86c0d6a1220060934984e822158484d7e83de",
+   "darkNative": true
+  },
+  "fx-band-assisted-dips": {
+   "source": "template:dips",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 44868,
+   "sha256": "c15b5731c55acd739a2ad782d4a5e5e8db17370345046774e1056740e08d4122",
+   "darkNative": true
+  },
+  "fx-plate-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 38269,
+   "sha256": "33f485c8c5b5d87d4d8fe1a3e0e2642ad8e381ae2dac25eb6cbf7b95b7971a39",
+   "darkNative": true
+  },
+  "fx-alt-overhead-triceps-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 47362,
+   "sha256": "68182f3a0d0c48393198c4e0a6edec911625798cf1ba53526e714b539ac74de9",
+   "darkNative": true
+  },
+  "fx-hip-band-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.8,
+   "frames": 84,
+   "bytes": 78403,
+   "sha256": "6ff915bd1c31b67b128fb2b663d1c5c9b8a311b83daf3df5a688cca6d226886a",
+   "darkNative": true
+  },
+  "fx-single-db-front-rack-bench-curtsy-step-down": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 51827,
+   "sha256": "09f18d986a2ba0c1521ab3618888952c637250b1976a535e5a66a80b3f42823b",
+   "darkNative": true
+  },
+  "fx-vinyasa-flow-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 51713,
+   "sha256": "2f5ec3eb6a4e8bd582495e698177855efc0a807ee8d73549a5b14e5fb0de724a",
+   "darkNative": true
+  },
+  "fx-power-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.17,
+   "frames": 65,
+   "bytes": 64208,
+   "sha256": "71508fe174c4e62124623cc017c0a61cdfa325d5847bc29a99d7b338a2596419",
+   "darkNative": true
+  },
+  "fx-double-kb-alt-lateral-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 63941,
+   "sha256": "90ea9125637069bce3f5d78df19c2fe5d891fe9535540fdf9b9d872f2c17d2a9",
+   "darkNative": true
+  },
+  "fx-single-db-t-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43977,
+   "sha256": "ac0bf5018a512b7c60e5cbf13545d419e8be3a7f7764f47ddd286f69bd9c09b8",
+   "darkNative": true
+  },
+  "fx-single-kb-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 44059,
+   "sha256": "2227ad50b0980cea4d61341af20dbecd2cd6a25ec210bc7e7a3800dd0b0b6c97",
+   "darkNative": true
+  },
+  "fx-kb-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 59573,
+   "sha256": "6203956616c0af2bd91b94abd511456475576a0abde4d9ed5be3398cf4b1758d",
+   "darkNative": true
+  },
+  "fx-db-flutter-kick": {
+   "source": "template:flutter",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.67,
+   "frames": 80,
+   "bytes": 47242,
+   "sha256": "331752df042b67e92f5da20fbd636213c5148c7e2ac7a04d2ff4776fe667f5ed",
+   "darkNative": true
+  },
+  "fx-landmine-t-bar-wide-grip-row": {
+   "source": "template:machine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 57636,
+   "sha256": "b6abbbdf4be51953d7712bcafeef6915188cd4ecaa5fc0dc4ef075dfd1dc9f94",
+   "darkNative": true
+  },
+  "fx-bb-box-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 67422,
+   "sha256": "b66f0c30fbdd1ce3e3bb452819244281fbf117893854d27c59118745dcce036d",
+   "darkNative": true
+  },
+  "fx-kb-shrug": {
+   "source": "template:shrug",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 22942,
+   "sha256": "3e775b14018a604293f58f3576c2d83600af3fe18b58b0cf053a31b2b8b7598f",
+   "darkNative": true
+  },
+  "fx-speed-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 52572,
+   "sha256": "4e14711d21bb329103a712088f776b941282396cd8847e044b12d803ae2aa064",
+   "darkNative": true
+  },
+  "fx-reverse-bear-crawl": {
+   "source": "template:bear_crawl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 40745,
+   "sha256": "c8b7639525a311cfdb083ec9a27f962b6cb518b5377e201a3802aee27a6ef57a",
+   "darkNative": true
+  },
+  "fx-single-db-overhead-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 42246,
+   "sha256": "78dddb7e0eedd671486a37f38b808f31fc2a9d6cb3d8ffbe150ef740042d7d1f",
+   "darkNative": true
+  },
+  "fx-plate-glute-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 48630,
+   "sha256": "7499c1b7fa6a99c0efcf99f3a158257a6455dd3e94eda4a7cb9626bb8361aab9",
+   "darkNative": true
+  },
+  "fx-plate-bent-over-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 44138,
+   "sha256": "12de032f43012dcd1aa7fed057f626d2beea20268e09b42fa6de9ee1d049c86b",
+   "darkNative": true
+  },
+  "fx-sb-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 48731,
+   "sha256": "aaf3fbe840b24e23c6af20d8578b465a08a736751864b2a982c8b87196d99839",
+   "darkNative": true
+  },
+  "fx-single-kb-kneeling-woodchopper": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 54559,
+   "sha256": "ffc7c466702d5e769d832a2e8880248259837691dac1f462e40449c7e557319e",
+   "darkNative": true
+  },
+  "fx-single-db-under-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-db-goblet-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40600,
+   "sha256": "3b7f9da9122ecc8b01e1d0ead0a7baa0ada50e054d582d4774bb97fd6be1b587",
+   "darkNative": true
+  },
+  "fx-pl-overhead-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 38626,
+   "sha256": "dc93a4b7f704f18847f3be4b9edeaf4b9b4f3d54cf7f44e6e8f72ea711b2af66",
+   "darkNative": true
+  },
+  "fx-single-db-suitcase-bench-curtsy-step-down": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 50398,
+   "sha256": "8aa751b3d8291841c5b5140a5d437f4f2bb4ba8cf1a0d4ec15d45bbf43cb9c8c",
+   "darkNative": true
+  },
+  "fx-single-sb-single-leg-rack-anchored-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40146,
+   "sha256": "7708acc489428c81e96c7e034481f55d271c3bb6877f4316723c7d764741d3ba",
+   "darkNative": true
+  },
+  "fx-db-floor-pullover": {
+   "source": "template:pullover",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 43652,
+   "sha256": "8d18596855c22c73ee5014f2292cc48f27459c8196c516d16b35c5fa8ca987eb",
+   "darkNative": true
+  },
+  "fx-double-kb-banded-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 48399,
+   "sha256": "a0b66fc9f3b573867fca07dd5ac39770a5c00131d3bf4dd20944dc7386c7dd0e",
+   "darkNative": true
+  },
+  "fx-bb-staggered-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 62904,
+   "sha256": "c5cd351bf4fbfd942bf403e5576804360768a74d7bceea6c895a30848dbab475",
+   "darkNative": true
+  },
+  "fx-db-alt-neutral-grip-front-raise": {
+   "source": "template:raise_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46415,
+   "sha256": "37f40f3adc992e3194d864efd8d09e7f5c39ed53fb7f5962ad1e4bdc2affd33b",
+   "darkNative": true
+  },
+  "fx-bb-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 80061,
+   "sha256": "9b979e8240b7103934bd7e8dec2293a66f1e53fd88c592a9d4bce655a4b3b972",
+   "darkNative": true
+  },
+  "fx-band-squat-side-shuffle": {
+   "source": "template:shuffle",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 51464,
+   "sha256": "f72e231f7e52a55f56d9fddd06676857c43ea87ce3bf4983d83fa020afa9201d",
+   "darkNative": true
+  },
+  "fx-seated-torso-rotation-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 58345,
+   "sha256": "5b1659ff61b82b6329c05768a28d617aca906cab3abf131a4ecfb8e5fdbe60e8",
+   "darkNative": true
+  },
+  "fx-kb-goblet-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 48985,
+   "sha256": "ef22ffbfd97c115ae67319d617e7e11b38e940a613adf2f323947710f4cb1abb",
+   "darkNative": true
+  },
+  "fx-decline-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 33471,
+   "sha256": "db6a0b4d6352492f7a6cef29f2d4bb19c2d9c12fc2e45aeaa0f8c2931c683be6",
+   "darkNative": true
+  },
+  "fx-seated-db-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 53420,
+   "sha256": "ac57813c571ae758d40ecd71b96d8342880cf831a9d1a2a717d9656b25d63ad0",
+   "darkNative": true
+  },
+  "fx-sb-swing": {
+   "source": "template:swing",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 67253,
+   "sha256": "4196e167ce773eeedeb82e042e67b11e1331ae08954a9328a058f726f2d4fa7e",
+   "darkNative": true
+  },
+  "fx-db-hip-thrust": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56953,
+   "sha256": "f335d5ea43ec66a2b7ca08a972d5241279bb4e062443f021903948731e3d3d33",
+   "darkNative": true
+  },
+  "fx-alt-db-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 44254,
+   "sha256": "b0ea7d842aeb3b965959d41c2795050e77e0d4704117b65de4c785ac9f370b82",
+   "darkNative": true
+  },
+  "fx-single-pl-front-rack-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61718,
+   "sha256": "274b06da1d44ecb497d0654d357531c47015ea5eeb3a131d3f85d8fc9eda44e6",
+   "darkNative": true
+  },
+  "fx-db-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56085,
+   "sha256": "eeff96ffbaa173cde02adc1f7bd9b8803c02ef39d94d0708fcbd1661b3f838e7",
+   "darkNative": true
+  },
+  "fx-standing-kb-balance-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35028,
+   "sha256": "0def80727238615cacb7d92f8bd565b7413b24d0489531a6def34b441f5a3ba7",
+   "darkNative": true
+  },
+  "fx-kb-alt-pendlay-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51569,
+   "sha256": "14505953a87bd1f02624a9deca50212330526188897eeed7472aad67b63253e0",
+   "darkNative": true
+  },
+  "fx-pl-halo-squat": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.9,
+   "frames": 87,
+   "bytes": 55003,
+   "sha256": "4c5b1d9a426a759c9897cea2ddab7e1b30d0c1b360f8af63bbd710aaeeac3847",
+   "darkNative": true
+  },
+  "fx-db-box-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 42295,
+   "sha256": "6dcc61c3d4aa714eb077c3d6016725377a6da4193c7cb69929709d5dfa2638a5",
+   "darkNative": true
+  },
+  "fx-one-side-kneeling-arm-cross-stretch": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 32034,
+   "sha256": "709434070bf0b90c16f84c0002ebaa25fb6758874158ec65b809307992c3c3b5",
+   "darkNative": true
+  },
+  "fx-incline-bench-undergrip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 46623,
+   "sha256": "fcb7421bacda6fce5509357f1b3cacc313a42d253ca0c2bdca0cfa199c7b6aa7",
+   "darkNative": true
+  },
+  "fx-double-db-neutral-grip-alternating-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 55596,
+   "sha256": "2b4aa601120b3796adc38a091fb941dd6aec90405a091a4e05ae361be48141a8",
+   "darkNative": true
+  },
+  "fx-lm-3-point-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 58277,
+   "sha256": "a5f98945a60160b86b2545b54a7cb27ecb5f41c83b34d45a8ad2fa81bebfa7aa",
+   "darkNative": true
+  },
+  "fx-lm-push-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 51048,
+   "sha256": "b3746ef6f952327681be7b8b48c98b9bb1a018e7316073e596198986cfd229e4",
+   "darkNative": true
+  },
+  "fx-cross-leg-glute-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 50840,
+   "sha256": "9157fec000cdaa356ff0770cac9acb14c960c8d466131c78c412f20b3a625418",
+   "darkNative": true
+  },
+  "fx-db-seated-neutral-grip-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 53420,
+   "sha256": "ac57813c571ae758d40ecd71b96d8342880cf831a9d1a2a717d9656b25d63ad0",
+   "darkNative": true
+  },
+  "fx-double-kb-offset-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57431,
+   "sha256": "8807e6b1656f287d4f7dd8fef676110ad97378ea7366f121c7a8068540c8c624",
+   "darkNative": true
+  },
+  "fx-db-crucifix-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55220,
+   "sha256": "9880cbee9e3c557e4ab7cdcc942b46104cdd2e6c9227f91d534657b05eab3353",
+   "darkNative": true
+  },
+  "fx-db-alternating-strict-shoulder-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 55596,
+   "sha256": "2b4aa601120b3796adc38a091fb941dd6aec90405a091a4e05ae361be48141a8",
+   "darkNative": true
+  },
+  "fx-db-alternating-half-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 44254,
+   "sha256": "b0ea7d842aeb3b965959d41c2795050e77e0d4704117b65de4c785ac9f370b82",
+   "darkNative": true
+  },
+  "fx-slam-ball-goblet-banded-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 42755,
+   "sha256": "b9d2d6a21ee81ff02ae9817fc3d459e946814248d2e151ee260ef97902c9a548",
+   "darkNative": true
+  },
+  "fx-db-close-grip-incline-bench-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45528,
+   "sha256": "5a8af4cace30704e729ab8a9f0da89bc4651a4d45b89c52c6d0934262ed5040c",
+   "darkNative": true
+  },
+  "fx-plate-overhead-carry": {
+   "source": "template:walk",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 33659,
+   "sha256": "ceed171aca2b1ad3571fabc9d7fee5d348520b4f1309939abccacae98ae4af21",
+   "darkNative": true
+  },
+  "fx-slam-ball-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46517,
+   "sha256": "967ae658bc07dd92f5bbe385d53f1bfef1bb7c316a0b62cad38482b2de3ce689",
+   "darkNative": true
+  },
+  "fx-single-plate-front-hold-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45095,
+   "sha256": "5ee06c6855993a0039582d7937c7db200bd082dff8036949339387f5730953f1",
+   "darkNative": true
+  },
+  "fx-barbell-hip-band-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 55812,
+   "sha256": "3cf8fa99907fc879876f01ecdff4d14359b3e00cdac89636cfce627c2b7d47cb",
+   "darkNative": true
+  },
+  "fx-alternating-running-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59032,
+   "sha256": "1031377fbd38ec96791249fcd033db250d1e89623bb2be875c1472d5ed3fd501",
+   "darkNative": true
+  },
+  "fx-plate-hammer-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43000,
+   "sha256": "8c9d07ed5ab11ad8071589da4abe265bcf4c54a68dbd8da1fee76930a9c21670",
+   "darkNative": true
+  },
+  "fx-plate-push-press": {
+   "source": "template:press_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 47900,
+   "sha256": "d1b4aa093d32b99c2fff90fe692e0078688ba2a3f5f56fa6c8f60f316f9368eb",
+   "darkNative": true
+  },
+  "fx-hip-band-bicycle-crunch": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 44062,
+   "sha256": "60498c6a5e907e0a97370a2fc1b49ec5b4571b0563c9e989c34bc7cfca5f9bf4",
+   "darkNative": true
+  },
+  "fx-push-up-hand-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 52449,
+   "sha256": "a37e7962ce4c89261817dfac2c86b4ec9ab86cd17affe19982b8e558b03b4cbf",
+   "darkNative": true
+  },
+  "fx-plyo-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.17,
+   "frames": 65,
+   "bytes": 60865,
+   "sha256": "33228c4d1b6414310a1f1ed635aeb9d3b2c3ab9dd14cb89667eeb15c8ebf6d85",
+   "darkNative": true
+  },
+  "fx-slam-ball-staggered-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46517,
+   "sha256": "967ae658bc07dd92f5bbe385d53f1bfef1bb7c316a0b62cad38482b2de3ce689",
+   "darkNative": true
+  },
+  "fx-barbell-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 52499,
+   "sha256": "20e3cfa34a990bed14a21cdea62193d33867c64e87d9398d95d85ac721a1b3ef",
+   "darkNative": true
+  },
+  "fx-plate-side-bend": {
+   "source": "template:side_bend",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51358,
+   "sha256": "3e25de9fc19e78518d65e294838858d9d98283083568750030fa14127492bedd",
+   "darkNative": true
+  },
+  "fx-double-db-standing-close-grip-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55448,
+   "sha256": "97677b825de43afd2db0581dc33a32394fc6c8d63c1d3cdbd6e2bc2963c5a528",
+   "darkNative": true
+  },
+  "fx-db-neutral-grip-bench-press": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 49770,
+   "sha256": "c5a5f14f831ace4f9cec44ce581b8a7f3f1c66ae1c39c30cd9af24cf416c9379",
+   "darkNative": true
+  },
+  "fx-db-close-grip-bench-press": {
+   "source": "template:bench_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 49770,
+   "sha256": "c5a5f14f831ace4f9cec44ce581b8a7f3f1c66ae1c39c30cd9af24cf416c9379",
+   "darkNative": true
+  },
+  "fx-hanging-knee-raise": {
+   "source": "template:hanging_raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 31475,
+   "sha256": "c9de499645ee34b4c68c2d14666e178d871f45cf6d65b0d13d8d99d66cd2759f",
+   "darkNative": true
+  },
+  "fx-double-db-attached-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-double-kb-offset-forward-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59163,
+   "sha256": "b3c428ba0f0e3341e52bc734b146dab2a08b97e606f59e528456f333a2874546",
+   "darkNative": true
+  },
+  "fx-slam-ball-close-grip-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 40128,
+   "sha256": "fd2ecd0aba2529c7715272e45ebc15e8aac7a6801bec945db199a43032278557",
+   "darkNative": true
+  },
+  "fx-step-box-step-down": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 35391,
+   "sha256": "25b95943ea871195e3ac2df1602450100ae5016c1c0f4428ac2a0454fa3181fb",
+   "darkNative": true
+  },
+  "fx-db-neutral-grip-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 54076,
+   "sha256": "51e2cd8d8a320e0f0f93dcbcead96b7cae9d5177875046037dcba41a96ecd25a",
+   "darkNative": true
+  },
+  "fx-db-split-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 50287,
+   "sha256": "ca486fb86815b3c8b81aba8e182f5a82000f4e31a73272bcbfc852f92b37f6f8",
+   "darkNative": true
+  },
+  "fx-double-plate-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 63477,
+   "sha256": "b5fae4069d2b8631a9135611d1e0a51dedd38bbae5a844372a4ccf41925614db",
+   "darkNative": true
+  },
+  "fx-plank-hand-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 50933,
+   "sha256": "6df3c55369b0bf807e4f494d259fe5e828e1103866e0e19a3d338b9983bc9b18",
+   "darkNative": true
+  },
+  "fx-landmine-standing-shoulder-press": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 55982,
+   "sha256": "71e3221f28d4e919ffe4607c35453d700a788eb103bbea6acbc440ce8b18d378",
+   "darkNative": true
+  },
+  "fx-dumbbell-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 61329,
+   "sha256": "29dfafd973d750cb5b91a4ab75bdb0b531a5ae26aef7fba1aba045eae178fa1f",
+   "darkNative": true
+  },
+  "fx-slam-ball-kneeling-slam": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51528,
+   "sha256": "f300e560cbdcdeb0c808aa5220f7695023d4a6ff5afa3b5cd7a8f0f536c0f4c4",
+   "darkNative": true
+  },
+  "fx-plate-back-loaded-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 55137,
+   "sha256": "5cf74510efec67044c7689238c1dc0d90e7b7ab467a0d3515710a00fc6f78009",
+   "darkNative": true
+  },
+  "fx-hip-band-dumbbell-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 47640,
+   "sha256": "a0c7327da7d551aa15927a3d029de450335716bc7eeec9e1f4c561f41760f8ea",
+   "darkNative": true
+  },
+  "fx-dumbbell-one-arm-box-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 47935,
+   "sha256": "0dca5862bc890cd690d36b02878f39b72446030fd8ef52ab258dd76b22cef568",
+   "darkNative": true
+  },
+  "fx-kettlebell-tall-kneeling-alternating-rotational-press": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46426,
+   "sha256": "371906a136a09e510369ed7b6c5b0c0417257a8954203839a6c0d1e7b3db7dbd",
+   "darkNative": true
+  },
+  "fx-air-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 43618,
+   "sha256": "ea50ed521d24c1210a5df10770882862118b712715e8ea8c69d916703dae693d",
+   "darkNative": true
+  },
+  "fx-barbell-hip-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 67422,
+   "sha256": "b66f0c30fbdd1ce3e3bb452819244281fbf117893854d27c59118745dcce036d",
+   "darkNative": true
+  },
+  "fx-dumbbell-incline-neutral-grip-bench-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45528,
+   "sha256": "5a8af4cace30704e729ab8a9f0da89bc4651a4d45b89c52c6d0934262ed5040c",
+   "darkNative": true
+  },
+  "fx-leg-crossover-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 35666,
+   "sha256": "b7410137bc3f1ee93d6fdfc93f9447adec2f8a947b42fa32e7dd894e4651a4c6",
+   "darkNative": true
+  },
+  "fx-alternating-worlds-greatest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 81941,
+   "sha256": "54a04164adee1330308ffb08eaceb6ed260384142434314869af3535b31b8df2",
+   "darkNative": true
+  },
+  "fx-dumbbell-alternating-neutral-grip-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 48805,
+   "sha256": "731cceba9cb2bf52413b6811c5a2d8e58d0415e14868dca985afd7fc301722f4",
+   "darkNative": true
+  },
+  "fx-plate-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 52773,
+   "sha256": "470e4fac28ac74a2f1a4cfe489f7d970caa86d82ff836507a85f1d035ed72a83",
+   "darkNative": true
+  },
+  "fx-seated-dumbbell-alternating-front-raise": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 45106,
+   "sha256": "20b2e6974b74cacefce355903d6de277c608f9ceef6471f06c6f9970aa25a4c5",
+   "darkNative": true
+  },
+  "fx-wingbo-face-pull-with-d-grip": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 36075,
+   "sha256": "3cf76cce9dd7878e1927c747e3a8202f3f6879dee509702aaedb916f986d06d0",
+   "darkNative": true
+  },
+  "fx-slam-ball-v-up": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 74469,
+   "sha256": "50f2aaf9cc768e823ef9217c3da0da7e82018404fa660fa0eaf7b5b9379b568a",
+   "darkNative": true
+  },
+  "fx-band-pull-apart": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 39292,
+   "sha256": "8165d660b422c0796255b078d7c3ae1ebd3f6427fd560ff7f72ac401cab94439",
+   "darkNative": true
+  },
+  "fx-hip-band-kettlebell-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46563,
+   "sha256": "507667dd2f250ac4f03ac35a2157f39117aab09e368f9c8af8acfa63f050a838",
+   "darkNative": true
+  },
+  "fx-landmine-hip-band-three-point-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 57643,
+   "sha256": "d8c977533c35d769dac070fbd93698bc5d7d24a7b4a8d7021e2142b98b03c409",
+   "darkNative": true
+  },
+  "fx-dumbbell-front-rack-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42623,
+   "sha256": "0e6e4d158d3b8b17cbd660f7dac29eb4d8140febebfb61b23b99ff55d488c527",
+   "darkNative": true
+  },
+  "fx-dumbbell-cross-body-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-slam-ball-hold-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57704,
+   "sha256": "becfd79ab8bdfb1388b0b5caa698028cb4903d014498124825384beaa1950de2",
+   "darkNative": true
+  },
+  "fx-dumbbell-offset-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60404,
+   "sha256": "62a2b9dfe652a3893c5f17680ce6b7c3ef95036b2d07455be977385e330c5f10",
+   "darkNative": true
+  },
+  "fx-dumbbell-one-arm-half-curl": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40100,
+   "sha256": "e06b666e06c1adc1692ca37181e60645b420fdaf535354115c9e76b1d5804cbf",
+   "darkNative": true
+  },
+  "fx-rack-anchored-band-single-kettlebell-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 43379,
+   "sha256": "6dfe7df61e67824d8bdbf837cf2bf89360462951d5a24995446f060d2ad01b1a",
+   "darkNative": true
+  },
+  "fx-dumbbell-one-arm-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40037,
+   "sha256": "bee0cfc22dfe60b798d36d53eb3f37d0e906543f7f29f4a857d1b2d783c6320f",
+   "darkNative": true
+  },
+  "fx-dumbbell-standing-strict-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55150,
+   "sha256": "78f162df8021f7c088daa095a90ade554449339ecbd75f34f68cdf96103dfd82",
+   "darkNative": true
+  },
+  "fx-alternating-deep-glute-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 84834,
+   "sha256": "970b442b351d21acc437bea9bf2c3fb5dffb11be257b0de05c4c86a54c716c62",
+   "darkNative": true
+  },
+  "fx-one-side-overhead-triceps-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 45658,
+   "sha256": "e0988026a4a2ce022e8feb8f7a94cc65629e6f2964ad648831712e8ae47b8617",
+   "darkNative": true
+  },
+  "fx-double-plate-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60278,
+   "sha256": "f8ff9d83846c4188e327612810760ca91336d62be939e64e52ee30b6bdbf92df",
+   "darkNative": true
+  },
+  "fx-sb-halo": {
+   "source": "template:halo",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 52807,
+   "sha256": "88683cf8246ea714520c82d94f7ab50adb29061251f929282bd609fbf1656969",
+   "darkNative": true
+  },
+  "fx-band-thruster": {
+   "source": "template:thruster",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 45435,
+   "sha256": "517bab3af24a579408a40de499e8aed9a2e3f9a5eef24552eb86814659538571",
+   "darkNative": true
+  },
+  "fx-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 40637,
+   "sha256": "ed45ef1d446aac022f399405d58d69aef8cce75acc72c921245cdc6d152361fe",
+   "darkNative": true
+  },
+  "fx-double-plate-front-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 46981,
+   "sha256": "a863e745c8ab26d84c21f06f692636b1c59c84b69849c9c2c3d7eb19563a12bc",
+   "darkNative": true
+  },
+  "fx-seated-45-degree-db-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52332,
+   "sha256": "36a46d819339193281d0756b59884c61700851e370cdc270acc8621a663f528f",
+   "darkNative": true
+  },
+  "fx-triceps-childs-pose-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 33769,
+   "sha256": "516529bd6b92549b15b6dbc9272ca31c6a1dccb10f9aaaf0bc5930afac4e97dd",
+   "darkNative": true
+  },
+  "fx-db-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 44608,
+   "sha256": "ca911b46fe52d2cd590cc682ebe5cd724725003741c924f34b32bcd1b0f41980",
+   "darkNative": true
+  },
+  "fx-landmine-curtsy-lunge": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 47208,
+   "sha256": "0c504cb1021cc2f322a29d6dff84dee35d3b3ffca2009d2766ca4acb01890a64",
+   "darkNative": true
+  },
+  "fx-bodyweight-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 39910,
+   "sha256": "0f942fec8754ab99930d441df6e1ceeda0e67ac82db698489de4f8ce6d512010",
+   "darkNative": true
+  },
+  "fx-double-kb-neutral-grip-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 42766,
+   "sha256": "be8b28da303cabd34da7f1f17a9fd9d33d6e91a33e35f84704b772038d5118a1",
+   "darkNative": true
+  },
+  "fx-knee-triceps-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 37154,
+   "sha256": "917b2a7783abd8c184c09ef9be7055c52bad845b665ca9fbdd47cda007f8224b",
+   "darkNative": true
+  },
+  "fx-plate-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 53270,
+   "sha256": "eefd5a89a656e935b5d7158099158b1599d975ce7103a90fd8650bd37dc2c811",
+   "darkNative": true
+  },
+  "fx-landmine-hip-band-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 57643,
+   "sha256": "d8c977533c35d769dac070fbd93698bc5d7d24a7b4a8d7021e2142b98b03c409",
+   "darkNative": true
+  },
+  "fx-landmine-hip-band-pulse-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 57415,
+   "sha256": "df19cd697dc40f267464db53a2af289da44fe97d7870418a08e3159797b1e20d",
+   "darkNative": true
+  },
+  "fx-kb-upright-row": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 56823,
+   "sha256": "21c0e053a3ed8a5da1a1aa0d9bce8f91fedb11ffcd30cd46579650b88dc1bab7",
+   "darkNative": true
+  },
+  "fx-alternating-db-fly": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 40736,
+   "sha256": "bd4776c82a0635084c487511d4e96d5a3004215ff18f2e3d265b18e7677a80fd",
+   "darkNative": true
+  },
+  "fx-db-rotation-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-double-db-seated-narrow-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 53044,
+   "sha256": "5b0ac9e970b5a0584acff9977ff2a93c01d6f87cdf407a7ed0bddb685130f07b",
+   "darkNative": true
+  },
+  "fx-kneeling-single-db-arnold-press": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 38818,
+   "sha256": "b84bc99ca51ba2842804beeb00860a7a4089c820cbbaab0e34c422eb7d1a1068",
+   "darkNative": true
+  },
+  "fx-deficit-bb-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 59108,
+   "sha256": "bfae9115c38ff69ea21b9361da6613e466e87d5951d7b80143f7f5d8773db5b2",
+   "darkNative": true
+  },
+  "fx-standing-45-degree-db-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55150,
+   "sha256": "78f162df8021f7c088daa095a90ade554449339ecbd75f34f68cdf96103dfd82",
+   "darkNative": true
+  },
+  "fx-yogi-squat-reach-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60479,
+   "sha256": "46214c5c5fc0fb33513de4504b2de2ab53d6b23d3a1e539a871b78760ea278f9",
+   "darkNative": true
+  },
+  "fx-downward-dog-to-plank": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.1,
+   "frames": 63,
+   "bytes": 53666,
+   "sha256": "bdf75386ac8cc5a83ddec1d4752d0e2e8be21eeec69938cf39d11d0fb0f8afe9",
+   "darkNative": true
+  },
+  "fx-standing-quad-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46891,
+   "sha256": "f0432a6fad2d4e11e9f8cf92f6759ffb35b7c1ed0f97d82f2a1c9feceabe1cbb",
+   "darkNative": true
+  },
+  "fx-sit-up-and-twist": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 91356,
+   "sha256": "121a0e977f2e7a5f51ddd812d828155f6049363cfadc525ded6c1127ad5161d4",
+   "darkNative": true
+  },
+  "fx-cobra-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35145,
+   "sha256": "46c3a7c2ae419ea9dc0006baf43f870bc003046f248dd4707f56e0f2d3a7c043",
+   "darkNative": true
+  },
+  "fx-single-kb-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 62082,
+   "sha256": "67420bec28e5718bae61d85fbd1f1fb4347578e0cd6b6c7397288b5f20afefac",
+   "darkNative": true
+  },
+  "fx-lunge-hold": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56701,
+   "sha256": "f81556802d52d272e0aea52cbea8b8f840cae6eb0439fd4eef5d128616fcbc1f",
+   "darkNative": true
+  },
+  "fx-frog-leg-cobra-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 35192,
+   "sha256": "c477301ee6f7967280e24abde8d024d69acc2887e74195674efb9c50c09e4826",
+   "darkNative": true
+  },
+  "fx-db-alternating-underhand-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56509,
+   "sha256": "f86e772bdae1c0fdc79c6d51e8e73edb676ecbbdb3a60001939efbb8f1f7ba58",
+   "darkNative": true
+  },
+  "fx-landmine-hip-band-squat-hold-knee-out": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 57453,
+   "sha256": "3d5e03cc8ca3733f358106fc85db7a478740a8213392c9a4d5104960511b11f2",
+   "darkNative": true
+  },
+  "fx-lunge-with-tap-in-between": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 58826,
+   "sha256": "0551e0bb379a4728c6eec9b913c1adbb7fd9499d086660a87d2a51c637269b48",
+   "darkNative": true
+  },
+  "fx-bb-wide-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 63889,
+   "sha256": "5f5d86b89eaf1c248d7235c78acd9bd960619638577de92005e805251359fb1b",
+   "darkNative": true
+  },
+  "fx-double-db-underhand-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 54777,
+   "sha256": "4e35438564f59eeee9a6a240982188eaf9dc9bcdb895462035c52340e72ebaea",
+   "darkNative": true
+  },
+  "fx-childs-pose-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 33944,
+   "sha256": "08c860ebf9cb8bdaa41f0c0f2a18e08336d745b00b19f06f0e1ee7c17f86ba32",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-goblet-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59765,
+   "sha256": "4e3e5fe5b4cc77c1781fcc7c4c488a9fe05b1536774eaa2ec13e47f3f0e75385",
+   "darkNative": true
+  },
+  "fx-seated-single-dumbbell-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 44840,
+   "sha256": "e9f8a580bb5eb9c5c4516a690351a5d5ca7aa2be4b1c573367445b3a5f0c8775",
+   "darkNative": true
+  },
+  "fx-chest-to-bar-pull-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 36722,
+   "sha256": "7a57765d852f171226d40de8f9bd208d55eddbdf5466dfa0d9b88bd592c83019",
+   "darkNative": true
+  },
+  "fx-double-kettlebell-alternating-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 50654,
+   "sha256": "186f5b7d5d9420bbe5c05f94f09cf105ba2960c8d4d338f79f17f5d0a75b9d9b",
+   "darkNative": true
+  },
+  "fx-dumbbell-wide-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-barbell-quarter-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 55378,
+   "sha256": "9194b42a0d625bea838d8ea8fe123d76b009178265a3a982eb2a662f67e763e4",
+   "darkNative": true
+  },
+  "fx-landmine-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 58277,
+   "sha256": "a5f98945a60160b86b2545b54a7cb27ecb5f41c83b34d45a8ad2fa81bebfa7aa",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-standing-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 55448,
+   "sha256": "97677b825de43afd2db0581dc33a32394fc6c8d63c1d3cdbd6e2bc2963c5a528",
+   "darkNative": true
+  },
+  "fx-deep-squat-thoracic-rotation": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59963,
+   "sha256": "b6813acb8687f5c615b5707d66bd15bc3545ec2dfadf192fad266d23fba80ccd",
+   "darkNative": true
+  },
+  "fx-incline-alternating-dumbbell-curl": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 41240,
+   "sha256": "5d6658b24e1784de40ad27c2c0df096898ae50740052714905f1639c45e72a72",
+   "darkNative": true
+  },
+  "fx-single-kettlebell-one-arm-overhead-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57370,
+   "sha256": "e143dc2c1098cff137a365d3a528555faec74d087d0f0e901ad7c070ffd4566e",
+   "darkNative": true
+  },
+  "fx-kettlebell-staggered-goblet-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46685,
+   "sha256": "9d117a4c4872f793ae86f212aea795f2f3eddc4299b5a9ab29a9aca3e82772ac",
+   "darkNative": true
+  },
+  "fx-hip-band-dumbbell-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 55171,
+   "sha256": "a1fa80c06ae2abd208969deea934feb3fc1f65d183f3f2a81c1bc6787eb96284",
+   "darkNative": true
+  },
+  "fx-band-push-up": {
+   "source": "template:pushup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 49663,
+   "sha256": "a6279b4c1d7cb493ea0b6c38fc52049504cdd36311b8c085bef75d4029d47945",
+   "darkNative": true
+  },
+  "fx-high-knee-pull-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 52665,
+   "sha256": "e181da186cf60855268b3799d0897cbc9a9b899fa1254aed0cea199e29d45516",
+   "darkNative": true
+  },
+  "fx-dumbbell-close-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-single-kettlebell-one-arm-overhead-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57911,
+   "sha256": "8ee02e3d9eb43c1362155ba14fdfd4533fe6f8efb84f6858c656ee4700a895f3",
+   "darkNative": true
+  },
+  "fx-band-shoulder-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 48616,
+   "sha256": "9f12a4e79610945cc615283bfe365008b7696b662cf080cf3de24cd3c4a45faf",
+   "darkNative": true
+  },
+  "fx-double-kettlebell-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 39065,
+   "sha256": "b7788fb9587674f7a6941f8a33d0dbe14f73a542b798b57ecdb8f467d66d50f6",
+   "darkNative": true
+  },
+  "fx-burpee-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59795,
+   "sha256": "3c448198360ff0b0224abbc93b3a1999ce231ef0bb9c6aa1eb881ed802d5b64f",
+   "darkNative": true
+  },
+  "fx-flat-bench-lying-dumbbell-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 46623,
+   "sha256": "fcb7421bacda6fce5509357f1b3cacc313a42d253ca0c2bdca0cfa199c7b6aa7",
+   "darkNative": true
+  },
+  "fx-slam-ball-hold-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60212,
+   "sha256": "a841cd328d284b827da6369ba9170ad66c6385833223ab10756382b672fb9d73",
+   "darkNative": true
+  },
+  "fx-dumbbell-curtsy-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 51034,
+   "sha256": "a23b0733a0bae22e4037726b0c09e3fa244013de2c0cd78524e4cca31cf87dd4",
+   "darkNative": true
+  },
+  "fx-slam-ball-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.8,
+   "frames": 84,
+   "bytes": 66632,
+   "sha256": "344e3798f9ee3703fe88dce249d275b3fe9a8d82964ea0982bf261dd666b1008",
+   "darkNative": true
+  },
+  "fx-pull-up-one-and-a-half-rep": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 36788,
+   "sha256": "48a3f7e308a7c2f18d3c31b946468e6b5f2ec0d848791c2ff5c823ae944cd062",
+   "darkNative": true
+  },
+  "fx-band-single-arm-push-down": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 32566,
+   "sha256": "27411bcd9c5c4f02ae236f056e2563b0d949b5e16e721293005a82571996760c",
+   "darkNative": true
+  },
+  "fx-landmine-pulse-and-pulse-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 58277,
+   "sha256": "a5f98945a60160b86b2545b54a7cb27ecb5f41c83b34d45a8ad2fa81bebfa7aa",
+   "darkNative": true
+  },
+  "fx-double-plate-lateral-raise": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 47063,
+   "sha256": "da13e955bf920723fce0d85181bd3efc666c41ef0eba6f7934ca925b7ce84a5b",
+   "darkNative": true
+  },
+  "fx-lean-back-bicycle": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 43113,
+   "sha256": "b2071ac76dd311a321e5e914c399a219d35c345212abc934516cbc3d5f1ae767",
+   "darkNative": true
+  },
+  "fx-cable-cross-upright-row": {
+   "source": "template:upright_row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 40454,
+   "sha256": "e7922d3778c426d98007cc962ce7de7ee716b0f0ec129b99f90ab8867f797510",
+   "darkNative": true
+  },
+  "fx-db-box-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 47875,
+   "sha256": "20bb56d31f0fc34a3ab5cacb1f698395a166e8b4b478135df11f58dd2b4205d4",
+   "darkNative": true
+  },
+  "fx-double-db-lying-curl": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 38726,
+   "sha256": "622aa1d61e583cc8b6d60e4d9127d473c2f4ca8923ad51c009957c62a96cd22a",
+   "darkNative": true
+  },
+  "fx-single-db-box-one-arm-row-wide-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-db-uppercut-lunge": {
+   "source": "template:uppercut",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 63865,
+   "sha256": "3804a7fd271df2c77db8539a80afdfd1738c4ca942dd18a7e6dc0fb562c6d336",
+   "darkNative": true
+  },
+  "fx-hip-jumping-jack": {
+   "source": "template:jumping_jack",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.17,
+   "frames": 65,
+   "bytes": 76284,
+   "sha256": "a42138d63e47cd330d9e41808f35aa09254a747ee492a3f06291d620831a57a9",
+   "darkNative": true
+  },
+  "fx-wingbo-face-pull-bar-grip": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 36075,
+   "sha256": "3cf76cce9dd7878e1927c747e3a8202f3f6879dee509702aaedb916f986d06d0",
+   "darkNative": true
+  },
+  "fx-lying-db-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.47,
+   "frames": 74,
+   "bytes": 46623,
+   "sha256": "fcb7421bacda6fce5509357f1b3cacc313a42d253ca0c2bdca0cfa199c7b6aa7",
+   "darkNative": true
+  },
+  "fx-db-one-arm-bent-over-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-kb-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45310,
+   "sha256": "ccfb8b40e674f8fb9f96b190df71c12356002c6faaf9ff1f33290ec265a6f1d7",
+   "darkNative": true
+  },
+  "fx-single-kb-box-under-grip-row-wide-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42670,
+   "sha256": "f09a3a993a7809965fc060fa049136896858b9e8fab89bcfd6b6423d13b43221",
+   "darkNative": true
+  },
+  "fx-band-overhead-tricep-extension": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 30320,
+   "sha256": "cc0615ebe4df4be020e6d8e9a92191d459f8c8c5abf5f9dacaac0a48a7e07dad",
+   "darkNative": true
+  },
+  "fx-single-db-lunge-right": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 62856,
+   "sha256": "e38cfd487438391f8fedffa506034bbfa58dd2a894831c6ef5ecece8ba568c87",
+   "darkNative": true
+  },
+  "fx-stand-chest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 30769,
+   "sha256": "faa6c043769fd086302e9ae023097d283d19d21b07db651d1ab475574a3997f6",
+   "darkNative": true
+  },
+  "fx-standing-behind-arm-chest-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 30769,
+   "sha256": "faa6c043769fd086302e9ae023097d283d19d21b07db651d1ab475574a3997f6",
+   "darkNative": true
+  },
+  "fx-sb-headlock-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 43557,
+   "sha256": "9247480135dd0b5559a2e3c03da6573a65e70f06fd2657239c0435911892ea63",
+   "darkNative": true
+  },
+  "fx-one-side-band-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 65227,
+   "sha256": "1ecc53c4f255209a97788738c04ae522896bcc069f61eb681a014da63c1ae6a0",
+   "darkNative": true
+  },
+  "fx-walking-lunge-lean-forward": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59166,
+   "sha256": "7a53da2029b50135d82c471c32bd76910d97a66836978ae6a902745b2e6bd202",
+   "darkNative": true
+  },
+  "fx-step-box-mountain-climber": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.07,
+   "frames": 62,
+   "bytes": 35432,
+   "sha256": "5f8c0195c320e336e1cb1cb4ed700dc0c766a131fc1a656c21dff8f56f608380",
+   "darkNative": true
+  },
+  "fx-db-rear-delt-flys": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 47101,
+   "sha256": "b59279132a99013f9e6ea45d838909bbc72df8bdda720b1060fbea233a548da2",
+   "darkNative": true
+  },
+  "fx-cable-chest-fly": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43230,
+   "sha256": "5da87e12c4f4e3f2e0ec407b207a38afadb5088feb9c3d191640a57d6da06c0e",
+   "darkNative": true
+  },
+  "fx-bench-supported-undergrip-db-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 50079,
+   "sha256": "003aee1716618823abdcae11bb35385603fa330bde97bbc95b1aa2a708dbc4f6",
+   "darkNative": true
+  },
+  "fx-db-one-leg-bridge": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 53151,
+   "sha256": "49e12de464b0623012ef95e8c1a2d063db2deac8f5978449d2fb577bff525341",
+   "darkNative": true
+  },
+  "fx-double-db-floor-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45754,
+   "sha256": "2accfb277be9ffb2dd4578bc09d7fd579bf8a26a665d9b83e5308d8b96ecf648",
+   "darkNative": true
+  },
+  "fx-seated-shell-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 32835,
+   "sha256": "da4b28b6c109b8b82cbab2654d0a2d4418577f08a506fd8adca1c23296d3956d",
+   "darkNative": true
+  },
+  "fx-kneeling-cable-crunch-with-rope": {
+   "source": "template:cable_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 36022,
+   "sha256": "a04487bb50e62dab10c35e4083387f40aa71881722729428b09cc6a1185bb7d2",
+   "darkNative": true
+  },
+  "fx-squat-and-overhead-reach": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59578,
+   "sha256": "54638ee20cdf32458a578507d0b677a4b2553f78ca0f869d9121d4315f3a8765",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-box-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 35429,
+   "sha256": "42bb5d84553687b8972b7afbefddb0784ccf8e8a38da2308918e2fa01e3683c0",
+   "darkNative": true
+  },
+  "fx-plank-knee-tap": {
+   "source": "template:plank_move",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 37352,
+   "sha256": "e1e36a03d72c933b754b778b0172100fdab8b97c85c284bb863e64ab188ad735",
+   "darkNative": true
+  },
+  "fx-deep-glute-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 84834,
+   "sha256": "970b442b351d21acc437bea9bf2c3fb5dffb11be257b0de05c4c86a54c716c62",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-front-rack-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42188,
+   "sha256": "cd88f0a7d95938e72be2a39ad5ba7154be19907ba2501a9e9100548f09b8d774",
+   "darkNative": true
+  },
+  "fx-hip-band-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 51301,
+   "sha256": "1d1c1767f1b8596a2b2d87e4b230615612074c2fa7135cbdcadd7107ae9b57ca",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-box-supported-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 62856,
+   "sha256": "e38cfd487438391f8fedffa506034bbfa58dd2a894831c6ef5ecece8ba568c87",
+   "darkNative": true
+  },
+  "fx-dumbbell-hammer-tension-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-goblet-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 40855,
+   "sha256": "58baa41c3f37a6b91eedc4cbf77bc589f53484a4a1fedd7e594d78323d9679ff",
+   "darkNative": true
+  },
+  "fx-kneeling-chest-opener-stretch": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 29446,
+   "sha256": "00822026e00f9d5b27ce732cf7677f347b0a3e74f362546735d29d406a1b8e0f",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-diamond-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 46448,
+   "sha256": "73e77e67bf1dd999c70285a47ec74babffcd59580ca4c5d843426594b555ea51",
+   "darkNative": true
+  },
+  "fx-single-leg-seated-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 83110,
+   "sha256": "7b03e526aaa70de886e5d8efac6c87f5796bf5f2ff1638a689bcccfd28d9d74e",
+   "darkNative": true
+  },
+  "fx-bench-supported-single-arm-kettlebell-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 43538,
+   "sha256": "e76d720e7cb1550e14d830841d11a54be78700b59c8e19ce11d9285221cd957f",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-offset-forward-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 63436,
+   "sha256": "754dca990af11f8be63fe08e0f24cbb6098cbabcc78dd1d4e5605562b96b5fe6",
+   "darkNative": true
+  },
+  "fx-slam-ball-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 39745,
+   "sha256": "9e0d3a6e8a4a1711efbcd301c66b3bbb0c2942d8c3e2d80b71291421635c1180",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-lunge-arnold-press": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 65094,
+   "sha256": "c144f602c141c471b9af12a1119f095fa4060ace1d885f5d98da67a811f72b1e",
+   "darkNative": true
+  },
+  "fx-incline-narrow-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 51202,
+   "sha256": "e0056bd55515b2b505806d58647ce5f796a85b0e1e8c6387707a9e41b27976e4",
+   "darkNative": true
+  },
+  "fx-dumbbell-unilateral-incline-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 34260,
+   "sha256": "a3a60b50358eefe0f2e62fa81f37ccc2723d3e0afa2cf257fac919065bbd8146",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-jumping-lunge-slayer": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 97402,
+   "sha256": "84eb98256cff2c1d03b6ec9dca059b265b3f05d7afc1ca357505854cfbac87c1",
+   "darkNative": true
+  },
+  "fx-standing-toe-touch-kick-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 44163,
+   "sha256": "a10e51db886702785715406c8a24b93e0642399f042c7f047013f08bb4cf1c48",
+   "darkNative": true
+  },
+  "fx-single-kb-suitcase-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46475,
+   "sha256": "4d816d4975cade74774c6017d85c38001fa2dbbb7a9ee90aa0f04abdfb6a1d7a",
+   "darkNative": true
+  },
+  "fx-plate-deficit-barbell-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 62904,
+   "sha256": "c5cd351bf4fbfd942bf403e5576804360768a74d7bceea6c895a30848dbab475",
+   "darkNative": true
+  },
+  "fx-single-db-crush-floor-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 46639,
+   "sha256": "23b42b63bf405d90a621630570da4e4d445215d1df7f890e4f6ca9dbb1779e6d",
+   "darkNative": true
+  },
+  "fx-double-kb-step-box-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 47748,
+   "sha256": "4142f98518189789b76621bae4209c1a60ec4b5d6387255c940ac5f910c69ba8",
+   "darkNative": true
+  },
+  "fx-single-db-stiff-leg-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45335,
+   "sha256": "9dab64a06cbec43334649e38ecc0fc64cdcaa32e8821f153acda93da5adb9ceb",
+   "darkNative": true
+  },
+  "fx-cable-squat-bar-grip": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 42953,
+   "sha256": "2d09e06ad3a6a23e935edd2f836bde55bc5a55cb1ad60487f010e7c7f55c405d",
+   "darkNative": true
+  },
+  "fx-kb-squat-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 50255,
+   "sha256": "25f7143afdf26457a9e460e49a73564fc8a4647d82926bfa3016b79b0ed1f1f1",
+   "darkNative": true
+  },
+  "fx-plate-deficit-single-kb-sumo-deadlift": {
+   "source": "template:hinge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 45321,
+   "sha256": "8a999d109dbbbaeb739202e52ba191ef5b0eee4eaffc35462219279a1bf173f1",
+   "darkNative": true
+  },
+  "fx-wingbo-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 48597,
+   "sha256": "a7718a31641d11b2e698d641a1e942b478e903adee6ed621d5db1f39be78c20c",
+   "darkNative": true
+  },
+  "fx-single-kb-box-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 34806,
+   "sha256": "4347c96332918492e66cb354917b7b5c1479aaa12850923e5ca4302754926fd2",
+   "darkNative": true
+  },
+  "fx-wingbo-rear-delt-fly": {
+   "source": "template:raise",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 42163,
+   "sha256": "7f695cbac6e2d98988513ec8cffd6c83c406a524e9defde1e65f9e8499695d4f",
+   "darkNative": true
+  },
+  "fx-db-y-raise": {
+   "source": "template:face_pull",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 45745,
+   "sha256": "a02aab5cf55b8906107c1ce9791f8a486b74ddce15bef18efcca147f9db4fa66",
+   "darkNative": true
+  },
+  "fx-double-db-front-rack-cossack-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 65206,
+   "sha256": "2b597c0da0f14a8e10adf988c8aa05035a3f90e10f2eabc88a011c94c6a34a50",
+   "darkNative": true
+  },
+  "fx-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 54055,
+   "sha256": "563505c59fd1b4d321f41d137cd3d666a57cfb4f61a6b9b4cb8c77c54b8046d1",
+   "darkNative": true
+  },
+  "fx-landmine-thruster": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 56324,
+   "sha256": "4f52f62a5cb86f36b4c33e6bcd7e44b193424496782a7547b462d42bb424f610",
+   "darkNative": true
+  },
+  "fx-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37469,
+   "sha256": "75bdf48545fb8f85ce4eda353ec1e35c02ed2a3dca68689d5ef3b7e3b9db56dc",
+   "darkNative": true
+  },
+  "fx-single-db-sit-up-twist": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 99948,
+   "sha256": "a24f165c9df1ec995042ffa05b5451f8ca2530353b08cd728fa4af1638187dea",
+   "darkNative": true
+  },
+  "fx-wingbo-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37189,
+   "sha256": "ca9c1ea0a9eeadee5c028cb9a1320277f2dade9b6b650bce40c288260950c8c0",
+   "darkNative": true
+  },
+  "fx-double-db-front-rack-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 47077,
+   "sha256": "9a04c00c2c3e242d8312a4de3e4d673f727bf0715ddbef81fc80a0b13bfb940c",
+   "darkNative": true
+  },
+  "fx-cable-alt-curl": {
+   "source": "template:curl_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 48722,
+   "sha256": "dfb4072bf5a13aef95ac3d1d55707af451b5d8b6dca1cb81081442f6ca9e2ba5",
+   "darkNative": true
+  },
+  "fx-sb-head-lock-rack-anchored-band-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 40433,
+   "sha256": "8551c9e3d4ab8e8e91477f84c17abfd0022dedb8b5d7d5400a3f31a00672ebf9",
+   "darkNative": true
+  },
+  "fx-lower-back-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41553,
+   "sha256": "2061614219cf06a6ed2dd00cc694e672410189c2623949a789374af28661e3f8",
+   "darkNative": true
+  },
+  "fx-rack-anchored-band-double-kb-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 47748,
+   "sha256": "4142f98518189789b76621bae4209c1a60ec4b5d6387255c940ac5f910c69ba8",
+   "darkNative": true
+  },
+  "fx-kb-front-rack-step-up": {
+   "source": "template:step_up",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.13,
+   "frames": 64,
+   "bytes": 36584,
+   "sha256": "25a4e0d137d99ea07a4cd9a8da4f8c2dee7e9959cbc15195388fc70b0b139ae1",
+   "darkNative": true
+  },
+  "fx-pl-twist-jumping-lunge": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 100701,
+   "sha256": "8752d7f6278ca232713f4f44ff5eba6efdbe6945021d7094a71647aca284b5ab",
+   "darkNative": true
+  },
+  "fx-cable-platform-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 62223,
+   "sha256": "d20b792969fdd1a20d1784295c2a89a53f0fd1b563eadac7d66abea8c921dc35",
+   "darkNative": true
+  },
+  "fx-cable-platform-crossover-raise": {
+   "source": "template:fly",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42814,
+   "sha256": "8a92c1e624a44d8983898fc0eda2f7c6bba37ab81e046d961f4291c5a675c333",
+   "darkNative": true
+  },
+  "fx-kneeling-cable-twist": {
+   "source": "template:posture",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 43750,
+   "sha256": "465247bb305d62b4374742a7448373cd59bd3c77a392ac728b7c535561567607",
+   "darkNative": true
+  },
+  "fx-kettlebell-step-box-deficit-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45364,
+   "sha256": "2992993e6401f0ae7598186cb3af1b225cee6ab94779281958bbf72c4eabf847",
+   "darkNative": true
+  },
+  "fx-db-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 49925,
+   "sha256": "24a4cca2cf6ad3fb0f539bcdbd67604ddd893cc613355c8f60da2be6f45611af",
+   "darkNative": true
+  },
+  "fx-one-side-front-leg-swing-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46100,
+   "sha256": "091969d2ac59b1e8c33d0680b5d3e0a69163bc392d27e6feeed1cbb33cc0afeb",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-sumo-jump-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.8,
+   "frames": 84,
+   "bytes": 70482,
+   "sha256": "8dfd5ec50768fc48ad60023f5ec682af4e2c86d23690121a2e7f032a07af543b",
+   "darkNative": true
+  },
+  "fx-db-front-flutter-kick": {
+   "source": "template:flutter",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.67,
+   "frames": 80,
+   "bytes": 49224,
+   "sha256": "a674e5c1611c6c06198f9c108e8e4b4eb7c19f45e28b5c9975d5686e1521807d",
+   "darkNative": true
+  },
+  "fx-double-dumbbell-skier-swing-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 49485,
+   "sha256": "b896602d9e19d2fc78e9ea9d4016373ae947ca4324890280b128090675860fc3",
+   "darkNative": true
+  },
+  "fx-lying-db-alt-neutral-grip-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56615,
+   "sha256": "a1c6add6c9ff8b27a970d0024533cb89e7050fc73f7d1b7a1dace72b3b5e1f5c",
+   "darkNative": true
+  },
+  "fx-sb-shoulder-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 43557,
+   "sha256": "9247480135dd0b5559a2e3c03da6573a65e70f06fd2657239c0435911892ea63",
+   "darkNative": true
+  },
+  "fx-sb-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 33267,
+   "sha256": "1fc1280542ef0e216da30c9d302c367ff0b1de35dc38aeae1a9997ab5296258a",
+   "darkNative": true
+  },
+  "fx-side-leg-swing-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 43119,
+   "sha256": "47a3a078805e43205cdeee0d2a701c1c49ccbb67e728a5b86fa4cc76ec080d76",
+   "darkNative": true
+  },
+  "fx-dumbbell-bench-kroc-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52834,
+   "sha256": "4cfc97bd771862a711e72c705982cad55a31f332b444ec57ae94ef1678add728",
+   "darkNative": true
+  },
+  "fx-incline-db-arnold-press": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56085,
+   "sha256": "eeff96ffbaa173cde02adc1f7bd9b8803c02ef39d94d0708fcbd1661b3f838e7",
+   "darkNative": true
+  },
+  "fx-narrow-grip-chin-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 35159,
+   "sha256": "6b9903486801acbe19d6b10fbbc00307708dddb3210f39da589c4de14be58c43",
+   "darkNative": true
+  },
+  "fx-kb-bench-bulgarian-squat-swing": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 48652,
+   "sha256": "9f6cbf359c4f04e5ff3fde49ec2ca75544913de7cbda93cfdabbec7cc05d0aa0",
+   "darkNative": true
+  },
+  "fx-alternating-seated-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 83110,
+   "sha256": "7b03e526aaa70de886e5d8efac6c87f5796bf5f2ff1638a689bcccfd28d9d74e",
+   "darkNative": true
+  },
+  "fx-db-flip-curl": {
+   "source": "template:curl",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 56658,
+   "sha256": "cda31df347cbae5b18ea12fcb71e4f2a958005af1faf4269600ae8b2e24806dd",
+   "darkNative": true
+  },
+  "fx-rack-anchored-band-single-leg-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59109,
+   "sha256": "3abb9df6b72c428ef97fe476d51cb8a11935e3ee535c3fb804507c4846637179",
+   "darkNative": true
+  },
+  "fx-standing-leg-in-and-out-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 43083,
+   "sha256": "4538f957bf951d9fa843ec859825f1eba92eeed2f0c144b25c5f0644d5a73ffb",
+   "darkNative": true
+  },
+  "fx-slam-ball-standing-twist": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 49601,
+   "sha256": "16c65352a2cae145e342cabc73be9d5ce82fbf243cfe76bc823ee50fd0cd2cba",
+   "darkNative": true
+  },
+  "fx-bb-pulse-and-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 56795,
+   "sha256": "4b873ae6f7329f35fc4d8bd9074f0401babc317aa6c8d3781d1015307817b936",
+   "darkNative": true
+  },
+  "fx-kb-box-supported-underhand-one-arm-row-narrow-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 42130,
+   "sha256": "8f09247c5347d379d63486d9415992187449069805979c854402c70205b60ad7",
+   "darkNative": true
+  },
+  "fx-dynamic-bridge": {
+   "source": "template:bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 50899,
+   "sha256": "4ed54417c41695157382147d73f7737e9f1fc5e5dce2a9492687fd270ba36340",
+   "darkNative": true
+  },
+  "fx-kb-rack-anchored-band-single-leg-split-squat": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 38056,
+   "sha256": "cce0c884c5da6f5009b774ca545065a2c45b51da61b7f2494b621c6361520d2b",
+   "darkNative": true
+  },
+  "fx-standing-side-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 49247,
+   "sha256": "ce4ec7259601f371947b75e2d3a07bd1269b23682768f5ef57469cfe76763f55",
+   "darkNative": true
+  },
+  "fx-mountain-climber-3-ways": {
+   "source": "template:mountain_climber",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.07,
+   "frames": 62,
+   "bytes": 47332,
+   "sha256": "98863a11e1985de6e6def8cf45c94444d6fedc42c54483db9f131f62dec05d15",
+   "darkNative": true
+  },
+  "fx-kb-goblet-wide-squat-pulse-and-pulse": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 43183,
+   "sha256": "4cedb079e54e9d81a412fa14b66c70c7a8a85371bee155015e650ae4a26c1eb3",
+   "darkNative": true
+  },
+  "fx-shoulder-roll-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 25312,
+   "sha256": "761f7f43fcc6390db237688259969ce8414ac19fad9115f54bee31b1ef0afc25",
+   "darkNative": true
+  },
+  "fx-single-db-bench-supported-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45069,
+   "sha256": "bfd136bdfb21f02790ebe144bab1a8ffea832351b4460fa098226ef87b4c63e2",
+   "darkNative": true
+  },
+  "fx-bb-3-pause-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 67422,
+   "sha256": "b66f0c30fbdd1ce3e3bb452819244281fbf117893854d27c59118745dcce036d",
+   "darkNative": true
+  },
+  "fx-eq-bar-neutral-grip-inverted-row-tucked": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 33830,
+   "sha256": "9e67113baecc5d19d99850231765d48901f8b6a64326065e38e010582cb7b0ee",
+   "darkNative": true
+  },
+  "fx-slam-ball-shoulder-rack-front-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61332,
+   "sha256": "742c62aad5b652cd51cf8e2473a96634115c5d7b47e2f486f322af4d49d9107f",
+   "darkNative": true
+  },
+  "fx-db-good-morning": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 50944,
+   "sha256": "bd5d7e90a77642a358559ea9e6c8a2ed4efc438dcaece56ccc87a3a31131eab7",
+   "darkNative": true
+  },
+  "fx-standing-piriformis-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 75392,
+   "sha256": "8ab94fd0b1044a90c2292cce4abc62eccc872454e0c19be8ef7e02b358b72815",
+   "darkNative": true
+  },
+  "fx-speed-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 51123,
+   "sha256": "3d470f11d874cda49509e7baffa293a144ed2da0a0b238a8e795db5d8b03c8ee",
+   "darkNative": true
+  },
+  "fx-single-db-front-raise": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 40198,
+   "sha256": "f63783c267e4f347bdff7f397bb602f1c9d8ea96b58a81a13873623bf8118c80",
+   "darkNative": true
+  },
+  "fx-overhead-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 60960,
+   "sha256": "113b8c96f126769ca1ac26c02b137153e773dd0751821553e548789cf5a18762",
+   "darkNative": true
+  },
+  "fx-single-db-incline-bench-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 45335,
+   "sha256": "9dab64a06cbec43334649e38ecc0fc64cdcaa32e8821f153acda93da5adb9ceb",
+   "darkNative": true
+  },
+  "fx-kb-bulgarian-split-squat": {
+   "source": "template:lunge_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41505,
+   "sha256": "c874920dfc0c060fbfe16d873bd6dd94ddee7542fa6149882d7ceb0f74a6e661",
+   "darkNative": true
+  },
+  "fx-db-box-supported-one-arm-row-narrow-stance": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-slam-ball-overhead-jack": {
+   "source": "template:ball_jack",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.17,
+   "frames": 65,
+   "bytes": 32590,
+   "sha256": "161e8c9c30c8cb8850d5f3ff17045a6bbccd484a629d213945ab45deaf3639f7",
+   "darkNative": true
+  },
+  "fx-hands-alternating-rotational-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 58453,
+   "sha256": "827723e725270be7c769351e02a8deb51221a934e8946d7cdbdd50c0d5720c4f",
+   "darkNative": true
+  },
+  "fx-dumbbell-band-resisted-romanian-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 51484,
+   "sha256": "ce7755e33f4078df184a69b832ec5475a9df8daa17c5ce4d22c55b85a424d067",
+   "darkNative": true
+  },
+  "fx-double-kettlebell-alternating-bent-over-row": {
+   "source": "template:row_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 51571,
+   "sha256": "c1a5c20ff0c56fffb22a3e59d12047c22da02c7cbcd6bb9c2c51d5f668045cda",
+   "darkNative": true
+  },
+  "fx-wingbo-hip-band-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 53158,
+   "sha256": "b5634b3cf59f81987c0822126bf540ce68aa03a150e6b8be17580b7aa4710517",
+   "darkNative": true
+  },
+  "fx-single-leg-bridge-thrust": {
+   "source": "template:single_bridge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 47950,
+   "sha256": "5c8852469f8c0d64a5586729ca259e53057810f64530fde2774049722eb242e6",
+   "darkNative": true
+  },
+  "fx-dumbbell-dead-bug": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 37287,
+   "sha256": "a561b603a106c282f3053f2029fce8df9af1b75766624ea0e943933d98e012b9",
+   "darkNative": true
+  },
+  "fx-slam-ball-shoulder-rack-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57187,
+   "sha256": "aaec6b04ffeebac24db25fb8a5df939702291938a74aa802ed5d03cc8e135bae",
+   "darkNative": true
+  },
+  "fx-hip-opener-lunge-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 84301,
+   "sha256": "c02413707b16e51a54e1c8528c12ec071ef54bab8dfbb06cac1e5c8b2d0ef828",
+   "darkNative": true
+  },
+  "fx-front-to-back-leg-swing": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 46100,
+   "sha256": "091969d2ac59b1e8c33d0680b5d3e0a69163bc392d27e6feeed1cbb33cc0afeb",
+   "darkNative": true
+  },
+  "fx-cable-squat": {
+   "source": "template:squat",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 42920,
+   "sha256": "241f2c1b9d4d87b0a423eb4723a8b949f1c81494278af4726219750fe8c762a4",
+   "darkNative": true
+  },
+  "fx-floor-lying-triceps-extension": {
+   "source": "template:triceps",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45754,
+   "sha256": "2accfb277be9ffb2dd4578bc09d7fd579bf8a26a665d9b83e5308d8b96ecf648",
+   "darkNative": true
+  },
+  "fx-wingbo-bar-grip-pulldown": {
+   "source": "template:cable_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.27,
+   "frames": 68,
+   "bytes": 56381,
+   "sha256": "f90d524a690d366a6a892220df3e40cde1ed53a4de7bc8880354bba06b2fb835",
+   "darkNative": true
+  },
+  "fx-v-up-to-behind-tap": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 71844,
+   "sha256": "85f66e63481714c42df6ac3a923f288b7279bd6330bf4f7fef53881f25b43034",
+   "darkNative": true
+  },
+  "fx-narrow-grip-pull-up": {
+   "source": "template:pullup",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 35159,
+   "sha256": "6b9903486801acbe19d6b10fbbc00307708dddb3210f39da589c4de14be58c43",
+   "darkNative": true
+  },
+  "fx-hollow-scissor": {
+   "source": "template:scissor",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 36936,
+   "sha256": "57dbae201a49739e2941676c2bde84e8f26d162fd3364cc53b0ec4f84b7b1219",
+   "darkNative": true
+  },
+  "fx-slam-ball-rotational-chop": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 51991,
+   "sha256": "5e826f950af72dab1cfc813a8b0ea83296970c939afa450949208a7fba7f27c7",
+   "darkNative": true
+  },
+  "fx-cable-shoulder-press-with-bar-grip": {
+   "source": "template:press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45538,
+   "sha256": "7211954ad36f80a88e8b5d366bf79c889de0ed175beb7e9594c2a17a6e2ffca6",
+   "darkNative": true
+  },
+  "fx-scissor-kick": {
+   "source": "template:scissor",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 38927,
+   "sha256": "efaa9a6fc1cae83cfc0e44a4c47e8a3b668f227300567a9681ce92f50110c0dc",
+   "darkNative": true
+  },
+  "fx-double-db-wide-push-up": {
+   "source": "template:pushup_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 46276,
+   "sha256": "0465ebf3b5e36d15f5478e579b4d3b0885f3e6e0e4209a1e3d5a8ebe195ad7de",
+   "darkNative": true
+  },
+  "fx-box-one-arm-kb-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41570,
+   "sha256": "3cbda40b446b94f05b07075d5e1d6b92db5efec3d012d02a724019222c6b4bf7",
+   "darkNative": true
+  },
+  "fx-double-db-bench-supported-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 53980,
+   "sha256": "571015cf7f5f7c03ae7a8d900204d3d308fedb294a473bab898f21722aa92358",
+   "darkNative": true
+  },
+  "fx-sb-headlock-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 57187,
+   "sha256": "aaec6b04ffeebac24db25fb8a5df939702291938a74aa802ed5d03cc8e135bae",
+   "darkNative": true
+  },
+  "fx-double-plate-chest-squeeze-press": {
+   "source": "template:ball_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 37557,
+   "sha256": "3ba024c17601f757975c2dc5d74b89df947be2359c8a103f5108904ff628d412",
+   "darkNative": true
+  },
+  "fx-plate-pinch-grip-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 45090,
+   "sha256": "7f505c756633d86a5c5015eaa3a542d401ac716d6053cbda097671b138d9a043",
+   "darkNative": true
+  },
+  "fx-dead-bug-hold": {
+   "source": "template:dead_bug",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 33026,
+   "sha256": "3d8317c6fb0c2e973969714e91c8d45562e9da9fbe1501da35393f5a60b35c02",
+   "darkNative": true
+  },
+  "fx-lying-hamstring-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 52368,
+   "sha256": "c33808b462d518fbb30996c675305efdb17be0426dd4cecbe256d5cffe6280d3",
+   "darkNative": true
+  },
+  "fx-sb-burpee": {
+   "source": "template:burpee",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.2,
+   "frames": 66,
+   "bytes": 50527,
+   "sha256": "8da693f6b406884390faf73f4294363ee702615e8c2934b20fd6f99e3cb8db7f",
+   "darkNative": true
+  },
+  "fx-double-kb-offset-walking-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 62261,
+   "sha256": "6397b0313de18614ab8b6f08864d451acf4f6d10890925ca4f8d1ce335851367",
+   "darkNative": true
+  },
+  "fx-single-kb-one-arm-underhand-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 41570,
+   "sha256": "3cbda40b446b94f05b07075d5e1d6b92db5efec3d012d02a724019222c6b4bf7",
+   "darkNative": true
+  },
+  "fx-hamstring-to-kneeling-lunge-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 84971,
+   "sha256": "ad717e71f0573c573fa6b77b2d7f20caa223d323f40c48ac607bfc537dfdf227",
+   "darkNative": true
+  },
+  "fx-slam-ball-jump-slam": {
+   "source": "template:slam",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 56198,
+   "sha256": "1265400a2980b5c55c0f0d2009ae4527c60e8505779b7cb0174af4d6c1b833a8",
+   "darkNative": true
+  },
+  "fx-elevated-bicycle": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 43113,
+   "sha256": "b2071ac76dd311a321e5e914c399a219d35c345212abc934516cbc3d5f1ae767",
+   "darkNative": true
+  },
+  "fx-wingbo-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37189,
+   "sha256": "ca9c1ea0a9eeadee5c028cb9a1320277f2dade9b6b650bce40c288260950c8c0",
+   "darkNative": true
+  },
+  "fx-landmine-hip-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 58239,
+   "sha256": "0a0726f39a06f56f65e74dfff1528386660e3400812aab8ddaff5d7144e3b077",
+   "darkNative": true
+  },
+  "fx-slam-ball-deadlift": {
+   "source": "template:hinge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 46842,
+   "sha256": "b11eafddf7937828b3ebebf33eda5cc734731261fff7632ca7e6b6c2adaf4ad5",
+   "darkNative": true
+  },
+  "fx-single-plate-front-hold-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 59964,
+   "sha256": "ccb7da1e5ca88620a5973113befc08a2e5f7d41f63d471488979efaee4c38ed9",
+   "darkNative": true
+  },
+  "fx-slam-ball-headlock-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61411,
+   "sha256": "4df7626ae0240c5f149803871f193e2e58b9e200384a954842620415c97f9d36",
+   "darkNative": true
+  },
+  "fx-landmine-reverse-lunge": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 75611,
+   "sha256": "585bc6b9d46f0c7c48a6ddb17ebd2c686d9032b3cc4a9c348b9262fd6ec86d0f",
+   "darkNative": true
+  },
+  "fx-single-dumbbell-decline-press": {
+   "source": "template:incline_press",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 42374,
+   "sha256": "b7d1318761159002426e50efd4e7395b56ceb778318a51aef545e3dda5dd3831",
+   "darkNative": true
+  },
+  "fx-dumbbell-bicycle-crunch": {
+   "source": "template:crunch_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.0,
+   "frames": 60,
+   "bytes": 43955,
+   "sha256": "52c51270722907236f0ada25644e33c3c09902ebb2a52db06c27eae5d025b7d2",
+   "darkNative": true
+  },
+  "fx-one-side-seated-hamstring-and-torso-stretch": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 80360,
+   "sha256": "4382f7cd723caf4d8497426a24dad658c07464abbbfcd26ab41e4390c9378fa2",
+   "darkNative": true
+  },
+  "fx-cable-bent-over-row-with-bar-grip": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 52807,
+   "sha256": "1637b58e620c52cc8d94ad787c2196f810679edbd22efb31f2465240ae529889",
+   "darkNative": true
+  },
+  "fx-single-kettlebell-reverse-lunge": {
+   "source": "template:lunge",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 61558,
+   "sha256": "8637c50dc54b60d6584eafea7c4af5123d444d23c6741aa3c5c05a693b31b1e2",
+   "darkNative": true
+  },
+  "fx-hip-band-donkey-kick": {
+   "source": "template:donkey_kick",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.93,
+   "frames": 88,
+   "bytes": 60685,
+   "sha256": "9c22a0502a212078cf5dc02edd43e4fb073ffdc6d9c1227918e95226f4374c35",
+   "darkNative": true
+  },
+  "fx-wide-stance-stretch-down": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 37021,
+   "sha256": "5e557b26906a5440354e0282bf8ef069f49bdf2579d87367d07d2ae13015761a",
+   "darkNative": true
+  },
+  "fx-landmine-t-bar-squat": {
+   "source": "template:landmine",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.33,
+   "frames": 70,
+   "bytes": 58416,
+   "sha256": "8dca865e5e208cfabb060ff4c5b6cf8a241ed7d08e4cc8d4dbbea8336df4ee3a",
+   "darkNative": true
+  },
+  "fx-alternating-side-leg-swing": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 43119,
+   "sha256": "47a3a078805e43205cdeee0d2a701c1c49ccbb67e728a5b86fa4cc76ec080d76",
+   "darkNative": true
+  },
+  "fx-dumbbell-unilateral-bench-press": {
+   "source": "template:one_side",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.53,
+   "frames": 76,
+   "bytes": 35674,
+   "sha256": "426336d5f96ea0ea38d89d45514ef437119023ce5b3e954d17901e85b3ffe6fe",
+   "darkNative": true
+  },
+  "fx-slam-ball-sit-up": {
+   "source": "template:crunch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.4,
+   "frames": 72,
+   "bytes": 51541,
+   "sha256": "098ad5ae3960a9295811fc0bcdcc1cc526b430c4df8abca3ccbca3dd12d89217",
+   "darkNative": true
+  },
+  "fx-dumbbell-single-row": {
+   "source": "template:row",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.5,
+   "frames": 75,
+   "bytes": 47406,
+   "sha256": "fc9b18c122fc77622211953196faa501cf9c4ed85a1b035ac751abf510afb3c4",
+   "darkNative": true
+  },
+  "fx-band-wood-chopper": {
+   "source": "template:chop",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.6,
+   "frames": 78,
+   "bytes": 65227,
+   "sha256": "1ecc53c4f255209a97788738c04ae522896bcc069f61eb681a014da63c1ae6a0",
+   "darkNative": true
+  },
+  "fx-inhale-exhale": {
+   "source": "template:stretch",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 3.0,
+   "frames": 90,
+   "bytes": 35970,
+   "sha256": "694591f4d76132a511b2ab127e5f438ebfe7d475a5f364ff2837e323e67c11a4",
+   "darkNative": true
+  },
+  "fx-kb-goblet-pulse-squat": {
+   "source": "template:squat_more",
+   "source_type": "template",
+   "date": "2026-12-07",
+   "seconds": 2.3,
+   "frames": 69,
+   "bytes": 42653,
+   "sha256": "6821ec0380316e3daed7fdeb98940cf114728f36c2f8ea71df8c5f40b85b2083",
+   "darkNative": true
+  }
+ }
+}
