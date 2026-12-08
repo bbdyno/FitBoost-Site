@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>记录训练 | FitBoost</title>
-<meta name="description" content="开始训练、记录每组、结束训练，以及修改过去的记录。">
+<meta name="description" content="开始训练、记录每组、用一键重量自动换算替换动作并结束训练，以及修改过去的记录。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="当前位置"><a href="./">使用指南</a></nav>
 <h1>记录训练</h1>
-<p class="g-lede">开始训练、记录每组、结束训练，以及修改过去的记录。</p>
+<p class="g-lede">开始训练、记录每组、用一键重量自动换算替换动作并结束训练，以及修改过去的记录。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜索指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜索指南"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#start-workout">开始训练</a></li><li><a href="#sets">记录每组</a></li><li><a href="#drop-backoff">递减组、回退组与组安排</a></li><li><a href="#effort">记录每组强度</a></li><li><a href="#rest-timer">休息计时</a></li><li><a href="#exercise-menu">动作菜单</a></li><li><a href="#gear">按器械分别记录</a></li><li><a href="#finish">结束训练</a></li><li><a href="#past">记录已完成的训练</a></li><li><a href="#edit">编辑或删除过去的记录</a></li><li><a href="#body">记录体重和照片</a></li><li><a href="#notes">备注</a></li><li><a href="#voice">力量训练语音提示</a></li><li><a href="#rep-count">语音计数</a></li><li><a href="#voice-settings">语音与语速</a></li></ol></nav>
+<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#start-workout">开始训练</a></li><li><a href="#sets">记录每组</a></li><li><a href="#drop-backoff">递减组、回退组与组安排</a></li><li><a href="#effort">记录每组强度</a></li><li><a href="#rest-timer">休息计时</a></li><li><a href="#exercise-menu">动作菜单</a></li><li><a href="#quick-swap">一键重量自动换算动作替换</a></li><li><a href="#gear">按器械分别记录</a></li><li><a href="#finish">结束训练</a></li><li><a href="#past">记录已完成的训练</a></li><li><a href="#edit">编辑或删除过去的记录</a></li><li><a href="#body">记录体重和照片</a></li><li><a href="#notes">备注</a></li><li><a href="#voice">力量训练语音提示</a></li><li><a href="#rep-count">语音计数</a></li><li><a href="#voice-settings">语音与语速</a></li></ol></nav>
 <section class="g-sec" id="start-workout">
 <h2>开始训练</h2>
 <p class="lead">在 <span class="ui"><b>今天</b></span> 最上方今天训练的下面点击 <span class="ui"><b>开始</b></span>。没有例行训练时会以空白训练开始，可以自由记录。</p>
@@ -109,12 +109,23 @@
 <h2>动作菜单</h2>
 <p class="lead">点动作名称旁的 ⋯，可以打开只针对该动作的菜单。</p>
 <ul>
-<li><span class="ui"><b>替换动作</b></span>：换成同一部位的其他动作。</li>
+<li><span class="ui"><b>替换动作</b></span>：换成同一部位的其他动作。器械被占用时，也可以直接点动作卡片上的一键替换标签，自动换算重量马上切换（<a href="#quick-swap">一键重量自动换算动作替换</a>）。</li>
 <li><span class="ui"><b>设置超级组</b></span>：与另一个动作组合，交替进行。</li>
 <li><span class="ui"><b>这里疼</b></span>：记录疼痛部位后，用到该部位的动作会提示减重或换动作。所有方案都能用。</li>
 <li><span class="ui"><b>此动作使用磅</b></span>：只让这个动作用磅记录。</li>
 <li><span class="ui"><b>备注</b></span> 和 <span class="ui"><b>移除动作</b></span> 也在这里。</li>
 </ul>
+</section>
+
+<section class="g-sec" id="quick-swap">
+<h2>一键重量自动换算动作替换</h2>
+<p class="lead">健身房器械有人使用时，无需翻找 ⋯ 菜单，直接轻点动作标题栏的替换标签，即可查看同主肌群候选以及自动换算好的起始重量和组数并一键切换。</p>
+<ol class="steps">
+<li>训练中轻点想替换动作卡片顶部的替换标签。</li>
+<li>在面板顶部选择器械筛选（推荐、器械、哑铃、杠铃、徒手）。“推荐”会优先显示与当前不同的器械。</li>
+<li>查看各候选动作换算后的起始重量和组数，点一下即可立即替换。</li>
+</ol>
+<p>已在<a href="tools.html#gym-presets">健身房器械预设</a>或<a href="tools.html#missing-equipment"><span class="ui"><b>这里没有的器械</b></span></a>中排除的器械会自动过滤。想选择列表之外的动作，请点面板底部的 <span class="ui"><b>查找其他动作</b></span>。</p>
 </section>
 
 <section class="g-sec" id="gear">

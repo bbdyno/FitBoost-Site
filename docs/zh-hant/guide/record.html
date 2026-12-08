@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>記錄訓練 | FitBoost</title>
-<meta name="description" content="開始訓練、記錄每組、結束訓練，以及修改過去的記錄。">
+<meta name="description" content="開始訓練、記錄每組、用一鍵重量自動換算替換動作並結束訓練，以及修改過去的記錄。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="目前位置"><a href="./">使用指南</a></nav>
 <h1>記錄訓練</h1>
-<p class="g-lede">開始訓練、記錄每組、結束訓練，以及修改過去的記錄。</p>
+<p class="g-lede">開始訓練、記錄每組、用一鍵重量自動換算替換動作並結束訓練，以及修改過去的記錄。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜尋指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜尋指南"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#start-workout">開始訓練</a></li><li><a href="#sets">記錄每組</a></li><li><a href="#drop-backoff">遞減組、回退組與組安排</a></li><li><a href="#effort">記錄每組強度</a></li><li><a href="#rest-timer">休息計時</a></li><li><a href="#exercise-menu">動作選單</a></li><li><a href="#gear">依器械分別記錄</a></li><li><a href="#finish">結束訓練</a></li><li><a href="#past">記錄已完成的訓練</a></li><li><a href="#edit">編輯或刪除過去的記錄</a></li><li><a href="#body">記錄體重和照片</a></li><li><a href="#notes">備註</a></li><li><a href="#voice">力量訓練語音提示</a></li><li><a href="#rep-count">語音計數</a></li><li><a href="#voice-settings">語音與語速</a></li></ol></nav>
+<nav class="g-toc" aria-label="本頁內容"><p>本頁內容</p><ol><li><a href="#start-workout">開始訓練</a></li><li><a href="#sets">記錄每組</a></li><li><a href="#drop-backoff">遞減組、回退組與組安排</a></li><li><a href="#effort">記錄每組強度</a></li><li><a href="#rest-timer">休息計時</a></li><li><a href="#exercise-menu">動作選單</a></li><li><a href="#quick-swap">一鍵重量自動換算動作替換</a></li><li><a href="#gear">依器械分別記錄</a></li><li><a href="#finish">結束訓練</a></li><li><a href="#past">記錄已完成的訓練</a></li><li><a href="#edit">編輯或刪除過去的記錄</a></li><li><a href="#body">記錄體重和照片</a></li><li><a href="#notes">備註</a></li><li><a href="#voice">力量訓練語音提示</a></li><li><a href="#rep-count">語音計數</a></li><li><a href="#voice-settings">語音與語速</a></li></ol></nav>
 <section class="g-sec" id="start-workout">
 <h2>開始訓練</h2>
 <p class="lead">在 <span class="ui"><b>今天</b></span> 最上方今天訓練的下面點選 <span class="ui"><b>開始</b></span>。沒有例行訓練時會以空白訓練開始，可以自由記錄。</p>
@@ -109,12 +109,23 @@
 <h2>動作選單</h2>
 <p class="lead">點動作名稱旁的 ⋯，可以開啟只針對該動作的選單。</p>
 <ul>
-<li><span class="ui"><b>替換動作</b></span>：換成同一部位的其他動作。</li>
+<li><span class="ui"><b>替換動作</b></span>：換成同一部位的其他動作。器材被佔用時，也可以直接點動作卡片上的一鍵替換標籤，自動換算重量馬上切換（<a href="#quick-swap">一鍵重量自動換算動作替換</a>）。</li>
 <li><span class="ui"><b>設定超級組</b></span>：與另一個動作組合，交替進行。</li>
 <li><span class="ui"><b>這裡痛</b></span>：記錄疼痛部位後，用到該部位的動作會提示減重或換動作。所有方案都能用。</li>
 <li><span class="ui"><b>此動作使用磅</b></span>：只讓這個動作用磅記錄。</li>
 <li><span class="ui"><b>備註</b></span> 和 <span class="ui"><b>移除動作</b></span> 也在這裡。</li>
 </ul>
+</section>
+
+<section class="g-sec" id="quick-swap">
+<h2>一鍵重量自動換算動作替換</h2>
+<p class="lead">健身房器材有人使用時，無需翻找 ⋯ 選單，直接輕點動作標題列的替換標籤，即可查看同主肌群候選以及自動換算好的起始重量與組數並一鍵切換。</p>
+<ol class="steps">
+<li>訓練中輕點想替換動作卡片頂部的替換標籤。</li>
+<li>在面板頂部選擇器材篩選（推薦、器械、啞鈴、槓鈴、徒手）。「推薦」會優先顯示與目前不同的器材。</li>
+<li>檢視各候選動作換算後的起始重量與組數，點一下即可立即替換。</li>
+</ol>
+<p>已在<a href="tools.html#gym-presets">健身房器材預設</a>或<a href="tools.html#missing-equipment"><span class="ui"><b>這裡沒有的器械</b></span></a>中排除的器材會自動過濾。想選擇列表之外的動作，請點面板底部的 <span class="ui"><b>尋找其他動作</b></span>。</p>
 </section>
 
 <section class="g-sec" id="gear">

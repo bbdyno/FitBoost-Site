@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>分析とレポート | FitBoost</title>
-<meta name="description" content="記録タブの分析で見る回復・筋力バランス・ボリュームと、週間コーチングレポートです。">
+<meta name="description" content="記録タブの分析で見る回復・筋力バランス・同世代パーセンタイル比較・ボリュームと、週間コーチングレポートです。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="現在の位置"><a href="./">使い方ガイド</a></nav>
 <h1>分析とレポート</h1>
-<p class="g-lede">記録タブの分析で見る回復・筋力バランス・ボリュームと、週間コーチングレポートです。</p>
+<p class="g-lede">記録タブの分析で見る回復・筋力バランス・同世代パーセンタイル比較・ボリュームと、週間コーチングレポートです。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">ガイドを検索</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="ガイドを検索"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#overview">分析タブで見られること</a></li><li><a href="#recovery">筋肉の回復マップ</a></li><li><a href="#balance">筋力バランス</a></li><li><a href="#weight-guide">スマート重量ガイド</a></li><li><a href="#weekly-report">週間コーチングレポート PRO</a></li><li><a href="#share">記録カードの共有</a></li><li><a href="#score">ワークアウトスコアとトレーニング段階</a></li></ol></nav>
+<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#overview">分析タブで見られること</a></li><li><a href="#recovery">筋肉の回復マップ</a></li><li><a href="#balance">筋力バランス</a></li><li><a href="#peer">同世代パーセンタイル比較</a></li><li><a href="#weight-guide">スマート重量ガイド</a></li><li><a href="#weekly-report">週間コーチングレポート PRO</a></li><li><a href="#share">記録カードの共有</a></li><li><a href="#score">ワークアウトスコアとトレーニング段階</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>分析タブで見られること</h2>
 <p class="lead"><span class="ui"><b>記録</b></span>の上で<span class="ui"><b>分析</b></span>を選び、<span class="ui"><b>筋トレ</b></span>・<span class="ui"><b>ランニング</b></span>・<span class="ui"><b>からだ</b></span>のセクションを選びます。2.0.0で統計タブがここに移りました。<span class="ui"><b>筋トレ</b></span>には、いちばん上に今週のボリュームと先週と比べたひとことが大きく表示され、その下に筋肉の回復、筋力バランス、ボリュームの推移が順に並んでいます。</p>
@@ -75,6 +75,16 @@
 <h2>筋力バランス</h2>
 <p class="lead">直近8週の記録から、スクワット・ベンチプレス・デッドリフトなどのリフト同士の比率を表示します。</p>
 <p>リフトごとの推定1RMと体重比のレベル、足りない側を補う処方をルーティンに入れる機能はPROです。レベルの表示にはプロフィールの性別が必要です。</p>
+</section>
+
+<section class="g-sec" id="peer">
+<h2>同世代パーセンタイル比較</h2>
+<p class="lead">種目ごとの推定1RMが同じ年齢層（5歳刻み）・性別・体重帯（5kg刻み）で上位何%に入るかを、オフライン統計分布から端末内で即座に比較します。</p>
+<ol class="steps">
+<li><span class="ui"><b>記録</b> → <b>分析</b></span>の<span class="ui"><b>筋トレ</b></span>セクション、ワークアウトのまとめ、または種目詳細画面で同世代パーセンタイルカードを確認します。</li>
+<li>プロフィールに性別・生年・体重が入っていれば、自分の区分に合わせた21段階の分布ヒストグラムと上位%がすぐ計算されます。</li>
+</ol>
+<p>標準の比較はアプリ内蔵のオフライン統計分布を使って<strong>端末内だけで</strong>計算するため、オフラインでも動作し個人データを外へ送りません。ライブの利用者分布とも比較したい場合だけ<span class="ui"><b>マイ</b> → <b>アプリ設定</b> → <b>一般設定</b> → <b>同世代と比べる</b></span>で同意のうえオンにでき（50人以上の集団のみ公開）、いつでもオフにして<span class="ui"><b>送った記録を削除</b></span>で送信済みの匿名要約をすぐ削除できます。</p>
 </section>
 
 <section class="g-sec" id="weight-guide">

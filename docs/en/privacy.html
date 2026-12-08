@@ -43,7 +43,7 @@
 
 <main class="doc wrap">
 <h1>Privacy Policy</h1>
-<p class="doc__meta">Last updated: December 7, 2026</p>
+<p class="doc__meta">Last updated: December 8, 2026</p>
 
 <p>FitBoost is a workout log app. This policy explains what information the app handles and where that information is kept.</p>
 
@@ -56,7 +56,7 @@
   <li>We do not collect your name, email address or phone number.</li>
   <li>We collect <strong>usage statistics</strong> to see how the app is used. The contents of your workout records and advertising identifiers are not sent.</li>
   <li>While you use the app for free, <strong>Google AdMob ads</strong> appear, and the advertising identifier and device information may be sent to Google for them. Subscribing to PRO removes ads.</li>
-  <li><strong>Peer comparison</strong> sends anonymous summary values (age range, sex, bodyweight range, best estimated one-rep max per exercise) only if you turn it on.</li>
+  <li><strong>Peer comparison</strong> calculates percentiles on your device by default using built-in offline statistical distributions without sending any data; anonymous summary values (age range, sex, bodyweight range, best estimated one-rep max per exercise) are sent only if you explicitly turn on live distribution sync.</li>
   <li><strong>Run location</strong> is used only while a run is being measured, stays on your device and in your health app, and is never sent to our servers. Sending and receiving courses doesn't go through a server either. When you view a course map, the map for the area you're viewing comes from <strong>Apple Maps</strong> on iPhone and <strong>Google Maps</strong> on Android; your route and location are not sent.</li>
   <li>If you turn on <strong>Garmin Connect linking</strong>, workouts measured on your Garmin watch (runs included), your sleep and heart rate records, and your VO2 max and fitness age come to the app through our server (Supabase, Seoul). Workouts other than runs come in as summaries only, without routes. They stay on the server only until your device downloads them (30 days at most), and we never sell them or use them for ads or AI training.</li>
 </ul>
@@ -79,7 +79,7 @@
 <p>The app creates a report (PDF) and a client file from the records in a period you choose, and sends them through an app you pick (a messenger, email and so on). The files go only to the person you send them to and do not pass through our servers. The receiving app stores those records only on the recipient's device.</p>
 
 <h3>Backup file (optional)</h3>
-<p>When you create a backup file in Transfer &amp; backup on the Me tab, the app puts your workouts, routines, schedules, body records, photos and settings into a single file (.fitboost) and hands it to the place you pick (the Files app, a messenger, email and so on). The file also records when it was made, the app version and the device type (iOS or Android). It does not pass through our servers, and if you set a password it cannot be opened without that password. Your subscription status, health app connections and notification permission are not included. The on-device backup copy of your runs is included too. Copies for deleted records are left out.</p>
+<p>When you create a backup file in Transfer &amp; backup on the Me screen (profile button), the app puts your workouts, routines, schedules, body records, photos and settings into a single file (.fitboost) and hands it to the place you pick (the Files app, a messenger, email and so on). The file also records when it was made, the app version and the device type (iOS or Android). It does not pass through our servers, and if you set a password it cannot be opened without that password. Your subscription status, health app connections and notification permission are not included. The on-device backup copy of your runs is included too. Copies for deleted records are left out.</p>
 
 <h3>Health data (optional)</h3>
 <p>Only if you allow it, the app exchanges workout records with Apple Health or Health Connect. If you decline, or turn it off later, the rest of the app keeps working as before. Health data never leaves your device. When you measure a run, time series such as the route (location, elevation and accuracy), distance and heart rate are written to the health app with that workout.</p>
@@ -149,17 +149,18 @@
 <p>Usage statistics are not linked to your name or contact details, and are not used to track you across other apps or websites. The statistics are processed on Google's servers.</p>
 
 <h3>Peer comparison (optional)</h3>
-<p>Only if you turn on "Compare with peers" in the app, FitBoost collects the following anonymously when you finish a workout: a random device number used only for this feature, your age range (5-year bands), sex, bodyweight range (5 kg bands), and your best estimated one-rep max over the last 90 days for each exercise. We do not collect your name, account, email, exact age or bodyweight, dated workout history, photos or location. The feature is off by default.</p>
+<p>By default, peer percentile comparison runs <strong>entirely on your device</strong> using built-in offline statistical reference distributions, and no personal data leaves your device.</p>
+<p>Only if you explicitly turn on live "Compare with peers" in the app, FitBoost collects the following anonymously when you finish a workout: a random device number used only for this feature, your age range (5-year bands), sex, bodyweight range (5 kg bands), and your best estimated one-rep max over the last 90 days for each exercise. We do not collect your name, account, email, exact age or bodyweight, dated workout history, photos or location. Live syncing is off by default.</p>
 <p>This information is used only to build distributions for people of the same age range, sex and bodyweight range, and a distribution is published only for groups of 50 or more people. Your rank is calculated on your device.</p>
 <p>We keep only the latest values per device. They are deleted immediately when you tap "Delete sent data" in the app, and automatically after one year without new data; deleted values leave the distribution from the next daily update.</p>
-<p>The server runs on Cloudflare, Inc. (United States) Workers, D1 and R2, and data is sent over encrypted connections (HTTPS). You can decline by leaving the feature off, or turn it off and delete your data at any time; only peer comparison is then unavailable.</p>
+<p>The server runs on Cloudflare, Inc. (United States) Workers, D1 and R2, and data is sent over encrypted connections (HTTPS). You can decline by leaving live syncing off, or turn it off and delete your data at any time; offline statistical percentile comparison still works on your device.</p>
 
 <h3>Race results and analysis</h3>
 <p>Race results you add in the Race tab (finish time, segment times, race format and division) and your race practice records are stored on your device like your other workout records.</p>
 <p>When you open Race analysis, the app receives the finishers' segment distribution for that race format and division (for example, Open Women) from our server (Workers and R2 from Cloudflare, Inc., USA). The request contains only the names of the race format and division; your records are not sent, and only the connection information that comes with any internet request (such as your IP address) is passed on. The distribution is kept on your device and fetched again once a week, and your percentile is calculated on your device.</p>
 <p>If you paste the address of your own result (hyresult.com) into Read from link, the app fetches that one result page directly from HYRESULT and reads only the finish time and segment times. HYRESULT receives connection information (IP address, app name). The app does not read other people's results or names, and it does not save the result number in the address.</p>
 <h3>Exercise motion videos</h3>
-<p>Motion videos for exercises that are not built into the app are downloaded from this site (GitHub Pages, GitHub, Inc., USA) when you first open that exercise or start a workout that includes it. The list of available videos is downloaded at most once a day. The request contains only the exercise (the video file name); your records are not sent, and only the connection information that comes with any internet request (such as your IP address) is passed on. Downloaded videos and the list are kept on your device and downloaded again only when a video is remade on the site.</p>
+<p>3D motion and equipment videos for exercises that are not built into the app are downloaded as static MP4 files from this site (<code>bbdyno.github.io/FitBoost-Site/motion-v3/</code> on GitHub Pages, GitHub, Inc., USA) when you first open that exercise or start a workout that includes it. The list of available videos is downloaded at most once a day. It is a static file download only: the request contains only the exercise (the video file name), no personal data or workout records are sent, and only the connection information that comes with any internet request (such as your IP address) is passed on. Downloaded videos and the list are kept on your device and downloaded again only when a video is remade on the site.</p>
 
 <h2>Third-party services</h2>
 
@@ -233,7 +234,7 @@
 
 <h3>Ads</h3>
 <p>While you use FitBoost for free, ads from Google AdMob appear: banners and other ads on many screens, including the workout screen and the rest timer; ads mixed into lists; full-screen ads at natural breaks such as after you finish a workout; ads when you open the app; and rewarded ads that you choose to watch. We do not show full-screen ads in the middle of a workout, and we do not show ads on payment screens.</p>
-<p>To show ads and measure their performance, the advertising identifier, device and app information, and an approximate location estimated from your IP address are sent to Google. Your workout and body records are not used for ads. On iPhone, the app does not ask for tracking permission and does not read the advertising identifier (IDFA); you see non-personalized ads. On Android, the advertising identifier (AAID) is sent to Google, and the app currently shows non-personalized ads. If we switch to personalized ads, we will update this document first. In the European Economic Area and the UK, you can give or change your ad consent in the consent dialog shown the first time in the app and in Ad privacy settings on the Me tab.</p>
+<p>To show ads and measure their performance, the advertising identifier, device and app information, and an approximate location estimated from your IP address are sent to Google. Your workout and body records are not used for ads. On iPhone, the app does not ask for tracking permission and does not read the advertising identifier (IDFA); you see non-personalized ads. On Android, the advertising identifier (AAID) is sent to Google, and the app currently shows non-personalized ads. If we switch to personalized ads, we will update this document first. In the European Economic Area and the UK, you can give or change your ad consent in the consent dialog shown the first time in the app and in Ad privacy settings on the Me screen (profile button).</p>
 <p><strong>Subscribing to PRO or PRO+ removes all ads.</strong></p>
 <ul>
   <li>Google advertising policy: <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a></li>
@@ -258,7 +259,7 @@
 <p>FitBoost is not directed at children under 14, and we do not knowingly collect personal information from children.</p>
 
 <h2>Your rights</h2>
-<p>Because your workout and body records are on your device, you can view, correct and delete them yourself in the app. In Transfer &amp; backup on the Me tab, you can put all of your records into a single backup file to keep wherever you like or move to another device. The same applies to records received from Garmin.</p>
+<p>Because your workout and body records are on your device, you can view, correct and delete them yourself in the app. In Transfer &amp; backup on the Me screen (profile button), you can put all of your records into a single backup file to keep wherever you like or move to another device. The same applies to records received from Garmin.</p>
 <p>You can withdraw Garmin Connect linking at any time with "Unlink" in the app's settings or in your Garmin Connect account settings. The connection information and records not yet downloaded are then deleted from the server.</p>
 
 <h2>Changes</h2>

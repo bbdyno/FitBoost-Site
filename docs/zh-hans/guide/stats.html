@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>分析与报告 | FitBoost</title>
-<meta name="description" content="记录标签页的分析中查看的恢复、力量平衡、训练量，以及每周教练报告。">
+<meta name="description" content="记录页的分析中查看的恢复、力量平衡、同龄百分位对比、训练量，以及每周教练报告。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="当前位置"><a href="./">使用指南</a></nav>
 <h1>分析与报告</h1>
-<p class="g-lede">记录标签页的分析中查看的恢复、力量平衡、训练量，以及每周教练报告。</p>
+<p class="g-lede">记录页的分析中查看的恢复、力量平衡、同龄百分位对比、训练量，以及每周教练报告。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜索指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜索指南"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#overview">分析栏能看到什么</a></li><li><a href="#recovery">肌肉恢复图</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#weight-guide">智能重量指南</a></li><li><a href="#weekly-report">每周教练报告 PRO</a></li><li><a href="#share">分享记录卡片</a></li><li><a href="#score">训练评分与训练阶段</a></li></ol></nav>
+<nav class="g-toc" aria-label="本页内容"><p>本页内容</p><ol><li><a href="#overview">分析栏能看到什么</a></li><li><a href="#recovery">肌肉恢复图</a></li><li><a href="#balance">力量平衡</a></li><li><a href="#peer">同龄百分位对比</a></li><li><a href="#weight-guide">智能重量指南</a></li><li><a href="#weekly-report">每周教练报告 PRO</a></li><li><a href="#share">分享记录卡片</a></li><li><a href="#score">训练评分与训练阶段</a></li></ol></nav>
 <section class="g-sec" id="overview">
 <h2>分析栏能看到什么</h2>
 <p class="lead">在 <span class="ui"><b>记录</b></span> 上方选择 <span class="ui"><b>分析</b></span>，再选择<span class="ui"><b>力量</b></span>、<span class="ui"><b>跑步</b></span>、<span class="ui"><b>身体</b></span>分区。2.0.0 把统计页移到了这一栏。<span class="ui"><b>力量</b></span>最上方大字显示本周训练量和与上周对比的一行，下面依次是肌肉恢复、力量平衡和训练量趋势。</p>
@@ -75,6 +75,16 @@
 <h2>力量平衡</h2>
 <p class="lead">根据最近 8 周的记录，显示深蹲、卧推、硬拉等动作之间的比例。</p>
 <p>各动作的预估 1RM、相对体重的水平，以及把补强弱项的处方加入例行训练，属于 PRO 功能。显示水平需要个人资料中填写了性别。</p>
+</section>
+
+<section class="g-sec" id="peer">
+<h2>同龄百分位对比</h2>
+<p class="lead">基于内置离线统计分布，在设备本地即时查看你各动作的估算 1RM 在同年龄段（每 5 岁）、性别、体重区间（每 5kg）中所处的百分位。</p>
+<ol class="steps">
+<li>在 <span class="ui"><b>记录</b> → <b>分析</b></span> 的 <span class="ui"><b>力量</b></span> 分区、训练总结或动作详情页查看同龄百分位卡片。</li>
+<li>个人资料填有性别、出生年份和体重时，即可立即看到对应区间的 21 档分布直方图与前百分比位置。</li>
+</ol>
+<p>默认对比仅使用应用内置的离线统计分布<strong>在设备本地</strong>计算，无需联网也不会向外发送任何个人数据。如需同时参考实时匿名群体分布，可在 <span class="ui"><b>我的</b> → <b>应用设置</b> → <b>通用设置</b> → <b>与同龄人比较</b></span> 中同意后开启（仅针对 50 人以上群体生成分布），并可随时关闭且用 <span class="ui"><b>删除已发送的记录</b></span> 立即删除已发送的匿名摘要。</p>
 </section>
 
 <section class="g-sec" id="weight-guide">

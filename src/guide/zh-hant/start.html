@@ -45,15 +45,16 @@
 <p>記錄每組、休息計時、語音提示和 App 內建的動作影片都不需要連網。只有同步、下載還沒看過的動作影片、地圖、Garmin Connect、購買訂閱這類與外部交換資料的功能才需要網路。訓練中切到其他 App 或 App 被關閉，回來後進行中的訓練仍然保留。</p>
 </section>
 
-<section id="tabs" data-ask="畫面結構是怎樣的|底部有哪些標籤|東西都在哪裡|標籤變了|選單標籤去哪了|今天頁的快捷入口是什麼|顯示今天休息|首頁的分組在哪裡" data-keys="標籤 分頁 畫面 結構 今天 計畫 比賽 紀錄 記錄 我的 首頁 統計 教練 選單 分析 本週 分組 分區 快捷入口 五個 休息日 今天休息 恢復地圖 結構條 分段線 今年 齒輪 ipad duo 兩欄 2.0.0 改版">
+<section id="tabs" data-ask="畫面結構是怎樣的|底部有哪些標籤|東西都在哪裡|標籤變了|我的分頁去哪了|選單標籤去哪了|右上角的個人檔案按鈕是什麼|訓練中查看其他分頁怎麼返回|今天頁的快捷入口是什麼|顯示今天休息" data-keys="標籤 分頁 畫面 結構 底部 4分頁 四個 膠囊 水平展開 個人檔案 按鈕 寶石環 今天 計畫 比賽 紀錄 記錄 我 首頁 統計 教練 選單 分析 本週 分組 快捷入口 即時返回列 返回 resume ipad 垂直 寶石導覽列 摺疊螢幕 雙螢幕 桌面模式 懸停 2.3.0 改版">
 <h2>畫面結構</h2>
-<p class="lead">底部的標籤有 {{> tabToday}}、{{> tabPlan}}、{{> tabRace}}、{{> tabRecord}}、{{> tabMe}} 五個。2.0.0 把首頁、紀錄、統計、教練、選單改成了這樣：統計移到 {{> tabRecord}} 的 {{> recordsViewAnalysis}} 欄，教練、訓練計畫和例行移到 {{> tabPlan}}，選單移到 {{> tabMe}}。</p>
+<p class="lead">自 2.3.0 起，手機採用底部 4 分頁水平展開膠囊列（{{> tabToday}} · {{> tabPlan}} · {{> tabRace}} · {{> tabRecord}}）加上螢幕右上角的圓形個人檔案按鈕（{{> tabMe}}寶石環）。訓練中瀏覽其他分頁時，膠囊列上方會浮現即時返回列（<b>Resume ›</b>），點一下即可返回訓練。</p>
 <ul>
 <li>{{> tabToday}}：最上方大大地顯示今天要做的一件事。力量日是肌肉恢復地圖，跑步日是訓練結構條，比賽練習日是分段線，用它下面的按鈕開始。按鈕旁的 ⋯ 可以依當天的身體狀態<a href="routines.html#today-builder">重新安排力量訓練</a>。緊接著的五個快捷入口（{{> sectionStrength}}、{{> sectionRunning}}、{{> todayQuickCircuit}}、{{> todayQuickRace}}、{{> homeQuickRecord}}）可以直接開始其他訓練。點選最下方的 {{> todayWeek}} 一行，會開啟有{{> sectionStrength}}、{{> sectionRunning}}、{{> sectionBody}}分組的畫面。休息日會顯示 {{" todayRestTitle}} 和恢復地圖，快捷入口照常保留。</li>
 <li>{{> tabPlan}}：有本週每天要做的訓練和 {{> planSourcesTitle}}。{{> raceHubTitle}}、{{> planCoachStrength}}、{{> homePrograms}}、{{> homeMyRoutines}}、{{> assessEntryTitle}}、{{> circuitTitle}}、{{> planCoachRunning}}、{{> assessEntryRunTitle}}、{{> runZonesTitle}} 都從這裡開啟。見<a href="coach.html#overview">計畫頁與教練畫面</a>。</li>
-<li>{{> tabRace}}：選擇混合賽形式或自己建立，進行逐段計時的練習並查看比賽成績分析。見<a href="coach.html#race">備賽與練習</a>。</li>
+<li>{{> tabRace}}：11 種混合健身賽與自訂賽事、69 組別智慧目標層級、86 場館 2D/3D 賽場模擬器、分段計時練習與比賽成績分析。見<a href="coach.html#race">備賽與練習</a>。</li>
 <li>{{> tabRecord}}：在上方選擇 {{> recordsViewLog}} 和 {{> recordsViewAnalysis}} 欄。{{> recordsViewLog}} 欄是日曆和過去的訓練列表，用{{> historyAllWorkouts}}、{{> historyStrengthOnly}}、{{> historyRunsOnly}}標籤篩選。日曆的每一天會立起項目顏色的柱子（力量為桃色，跑步為天藍色，比賽為主題色），越高表示那天練得越久。{{> recordsViewAnalysis}} 欄就是以前的統計，可選擇{{> sectionStrength}}、{{> sectionRunning}}、{{> sectionBody}}分區。見<a href="stats.html#overview">分析欄能看到什麼</a>。</li>
-<li>{{> tabMe}}：最上方是把今年每週做的訓練依項目顏色疊起來的條和 FitBoost PRO 一行，下面是力量工具、跑步工具、健康 App 連線、{{> backupTitle}}、{{> trainerShareTitle}} 和 {{> calculators}}。{{> setAppSettings}} 是右上角的齒輪按鈕。</li>
+<li>{{> tabMe}}（右上角個人檔案寶石環）：點螢幕右上角圓形個人檔案按鈕即可開啟 {{> tabMe}} 畫面。最上方是今年每週訓練依項目顏色疊起的條和 FitBoost PRO 一行，下面是力量工具、跑步工具、健康 App 連線、{{> backupTitle}}、{{> trainerShareTitle}} 和 {{> calculators}}。{{> setAppSettings}} 是 {{> tabMe}} 畫面右上角的齒輪按鈕。</li>
 </ul>
-<p>{{> todayWeek}}畫面中分組的順序和一開始折疊哪些分組由<a href="#mix">主要項目</a>決定。點分組標題折疊或展開後會記住，折疊的一行也顯示本週數值。有進行中的訓練或跑步時，{{> tabToday}}最上方會變成繼續進行，快捷入口中不屬於正在進行項目的格子會變淡，點選了會告訴你原因。升級到 2.0.0 後第一次開啟時，{{> tabToday}}會顯示一次 {{" tabsNotice}}。在 iPad 和展開的 iPhone Duo 上為兩欄：左側是每項都帶即時數值的選單，右側一開始是恢復地圖，在選單中選擇後右側顯示該內容。</p>
+<p>底部 4 分頁膠囊列僅讓目前選中的分頁水平展開顯示文字，向下捲動時會平滑收窄為精簡膠囊以留出更多內容空間。進行力量訓練或跑步時若切換到其他分頁，膠囊列上方會浮現帶已用時長與摘要的即時返回列（<b>Resume ›</b>），一鍵即可返回進行中的訓練。</p>
+<p>大螢幕和摺疊裝置也會自動適配：iPad 使用懸浮於左側的垂直寶石導覽列（4 個核心分頁＋分隔線＋底部 {{> tabMe}} 按鈕）；雙螢幕摺疊機（書本模式）僅在右側控制面板底部停靠 4 分頁膠囊列，保持左側 3D 與圖紙檢視無遮擋；半摺懸停的桌面（Flex）模式則將上方顯示區與下方控制區自然分開。{{> todayWeek}} 畫面中分組的順序和預設摺疊狀態由<a href="#mix">主要項目</a>決定。</p>
 </section>

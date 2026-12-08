@@ -73,31 +73,43 @@
 <p>在從 {{> tabPlan}} 開啟的教練畫面中，在{{> sectionBodyNutrition}}分區的 {{> coachNutrition}} 卡片裡填寫體重、身高、年齡、活動量和目標，點選 {{> nutritionStart}}。最近 30 天內有體組成（去脂體重）時，會用去脂體重代替體重計算維持熱量和蛋白質，填寫 {{> nutritionTargetBodyFat}} 後會顯示目標體重（見<a href="body.html#body-coach">體組成的應用</a>）。體重趨勢需要在兩週以上紀錄至少 4 次才會顯示。只想算一次的話，請用<a href="tools.html#calculators">巨量營養素計算機</a>。</p>
 </section>
 
-<section id="race" data-ask="混合賽備賽|比賽頁能做什麼|練習 1 公里跑和項目|比賽分段成績|練習推雪橇和藥球|備賽到比賽日的計畫|自己填寫目標完賽時間|用手錶測量比賽練習" data-keys="混合賽 比賽 比賽頁 比賽標籤 比賽練習 練習 分段 分段線 轉換 限時 重量 距離 雪橇 藥球 划船 滑雪 農夫 沙袋 波比 測試 目標 完賽 自定義 時分秒 預估 現實 太快 依據 手錶 本段結束">
+<section id="race" data-ask="混合賽備賽|HYROX 練習|DEKA 練習|ATHX 練習|比賽頁能做什麼|智慧目標層級|Roxzone 轉換區時間預算|練習 1 公里跑和項目|比賽分段成績|練習推雪橇和藥球|自己填寫目標完賽時間|用手錶測量比賽練習" data-keys="混合賽 混合健身賽 hyrox deka athx mom3nt rextreme ror grit urbanwave 比賽 比賽頁 比賽標籤 比賽練習 練習 分段 分段線 轉換 轉換區 roxzone 智慧目標層級 69組別 三分時間預算 跑步 站點 限時 重量 距離 雪橇 藥球 划船 滑雪 農夫 沙袋 波比 測試 目標 完賽 自訂 手錶 本段結束">
 <h2>備賽與練習</h2>
-<p class="lead">在 {{> tabRace}} 中，按正在準備的比賽的每個分段計時，像正式比賽一樣練習並留下記錄。練習免費，每週最多 3 次。</p>
+<p class="lead">在 {{> tabRace}} 中，使用 69 個組別基準智慧目標層級（跑步·轉換區 Roxzone·站點三分時間預算）備戰 HYROX、DEKA、ATHX 等 11 種混合健身賽與自訂賽事，逐段計時練習。練習免費，每週最多 3 次。</p>
 <ol class="steps">
 <li>開啟 {{> tabRace}}。最上方顯示現在準備的比賽，想換成別的比賽就點 {{> raceFormatChange}}（<a href="#race-format">選擇比賽與自己建立</a>）。</li>
 <li>點 {{> todayQuickRace}} 開啟備賽畫面。{{> tabToday}} 快捷入口中的 {{> todayQuickRace}} 也會開啟同一畫面。</li>
-<li>選擇{{> raceDivisionTitle}}、{{> raceModeTitle}}和{{> raceGoalTitle}}，即可用分段線看到每段的量、重量和目標。想單獨測量進入項目前的移動時間，就開啟 {{> raceTransitionsTitle}}。雙人和接力見<a href="#race-team">團隊分工</a>。</li>
-<li>點選 {{> raceStart}}，每完成一段就按下方的大按鈕。也可以在手錶上結束。</li>
+<li>選擇 {{> raceDivisionTitle}}、{{> raceModeTitle}} 和 {{> raceGoalTitle}}，即可看到基於 69 個組別基準的智慧目標層級（前 5%、前 10%、前 25%、中位數、地區平均、完賽目標）以及跑步、轉換區（Roxzone）和站點的三分時間預算。想單獨測量轉換時間，就開啟 {{> raceTransitionsTitle}}。雙人和接力見<a href="#race-team">團隊分工</a>。</li>
+<li>點選 {{> raceStart}}，每完成一段就按下方的大按鈕，也可以透過<a href="watch.html#hybrid-race">智慧手錶混合賽指導</a>在手腕上推進。</li>
 <li>全部完成後會顯示分段表和落後最多的分段，用 {{> raceSave}} 保存。</li>
 </ol>
 <p>練習中，這一段的用時顯示得最大，下方是離目標還剩的時間，以及畫出已完成、目前和下一個分段的分段線。以重量或距離決勝的分段會倒數限時，進入下一段時會詢問舉起的重量或完成的距離。點 {{> raceEnterLater}} 的話，之後在分段表的 {{> raceValueEmpty}} 中補填。限時過了也不會自動進入下一段，只會提醒。</p>
-<p>目標可以從預設時間中選，或用 {{> raceGoalCustom}} 填寫時、分、秒（5 分鐘到 5 小時）。按填寫的目標重新算出分段目標，以及跑步配速、項目合計和轉換時間。目標比最快的完整練習或第一週測試得出的預估快 2% 以上時，會提示可能過於勉強。分段預估依據在真實比賽中測得的研究數值和教練實踐方法，沒有研究的部分會另外標為現場估計。出處可在 {{> raceSourcesButton}} 中查看。沒有完賽者分布資料的比賽，不會把目標拆成分段或編造預估，而是與你過去的練習對比；不只以時間決勝的比賽沒有完賽時間目標。</p>
-<p>在備賽畫面用 {{> racePickDate}} 選定比賽日期後，會把剩餘週數分為 {{> planPhaseShortBase}}、{{> planPhaseShortBuild}}、{{> planPhaseShortPeak}}、{{> planPhaseShortTaper}} 並告訴你現在該做什麼，{{> tabRace}} 和 {{> tabPlan}} 會顯示離比賽還剩的天數和目前階段。有分布資料的比賽，第一週測試還會找出較弱的項目。此練習功能與任何賽事主辦方無關，距離、次數和重量依據公開的規則，未能從官方資料確認的數值會顯示為 {{" raceFormatUnconfirmed}}。</p>
-<p>在手機上開始的練習，可以在 Apple Watch、Galaxy Watch 和 Garmin 手錶上測量，查看目前分段名稱、量和目標、這一段用的時間以及手腕心率。結束一段時，Apple Watch 和 Galaxy Watch 點 {{> raceWatchLap}}，Garmin 按開始鍵。跑步分段的距離用手機定位測量。需要填寫重量或距離的分段，在手錶上進入下一段時會不帶數值結束，請在手機的分段表中補填。</p>
+<p>目標可從 69 個組別基準智慧目標層級中選擇，或用 {{> raceGoalCustom}} 填寫時、分、秒（5 分鐘到 5 小時），系統會自動分配跑步配速、Roxzone 轉換區預算和各站點目標時間。目標比最快的完整練習或第一週測試預估快 2% 以上時，會提示可能過於勉強。出處可在 {{> raceSourcesButton}} 查看。想提前熟悉真實賽場動線與圈數，請開啟<a href="#arena">2D/3D 賽場模擬器與幽靈配速員</a>。</p>
+<p>在備賽畫面用 {{> racePickDate}} 選定比賽日期後，會把剩餘週數分為 {{> planPhaseShortBase}}、{{> planPhaseShortBuild}}、{{> planPhaseShortPeak}}、{{> planPhaseShortTaper}} 並告訴你現在該做什麼，{{> tabRace}} 和 {{> tabPlan}} 會顯示離比賽還剩的天數和目前階段。有分布資料的比賽，第一週測試還會找出較弱的項目。此練習功能與任何賽事主辦方無關，距離、次數和重量依據公開規則，未能從官方資料確認的數值會顯示為 {{" raceFormatUnconfirmed}}。</p>
+<p>Apple Watch、Galaxy Watch 和 Garmin（41 款）支援室內賽場手動跑道圈數計數、即時目標 ±秒差值、轉換區（Roxzone）超時震動提醒以及手錶獨立比賽模式。詳情見<a href="watch.html#hybrid-race">智慧手錶混合賽指導</a>。</p>
 </section>
 
-<section id="race-format" data-ask="可以選哪些比賽形式|更換比賽形式|想自己建立健身房的比賽|沒有跑步的比賽也能練嗎|自己編排比賽分段|跑步比賽在哪裡準備" data-keys="選擇比賽 比賽 形式 賽制 十一種 11 選擇 更換 更換比賽 我的比賽 自己建立 自定義 模擬賽 健身房 分段 新增跑步 新增項目 已確認 未確認 部分未確認 時間限制 限時 跑步比賽 馬拉松 半馬 商標">
+<section id="race-format" data-ask="可以選哪些比賽形式|11 種混合健身賽有哪些|支援 HYROX DEKA ATHX 嗎|更換比賽形式|想自己建立健身房的比賽|沒有跑步的比賽也能練嗎" data-keys="選擇比賽 比賽 形式 賽制 十一種 11 hyrox deka fit mile strong athx lite pro mom3nt rextreme ror grit urbanwave 選擇 更換 我的比賽 自己建立 自訂 模擬賽 健身房 分段 新增跑步 新增項目 已確認 未確認 限時 跑步比賽 馬拉松 半馬">
 <h2>選擇比賽與自己建立</h2>
-<p class="lead">點 {{> tabRace}} 的 {{> raceFormatChange}}，可在 {{> raceFormatPickTitle}} 畫面從十一種混合賽形式中選擇，或用 {{> raceCustomTitle}} 建立自己的比賽。</p>
+<p class="lead">點 {{> tabRace}} 的 {{> raceFormatChange}}，可在 {{> raceFormatPickTitle}} 畫面從 HYROX、DEKA（FIT/MILE/STRONG）、ATHX（Lite/ATHX/Pro）、MOM3NT、REXTREME、ROR GRIT、URBANWAVE 等 11 種混合健身賽中選擇，或用 {{> raceCustomTitle}} 建立自訂賽事。</p>
 <ol class="steps">
 <li>點 {{> tabRace}} 最上方比賽名稱旁的 {{> raceFormatChange}}。</li>
-<li>每種形式都會顯示通用名稱、分段數、畫出分段順序的小條和確認狀態（{{> raceFormatStatusConfirmed}}、{{> raceFormatStatusPartial}}）。點其中一個，會用分段線顯示各組別的分段。</li>
-<li>點 {{> raceFormatUse}}，這場比賽就成為 {{> raceFormatMine}}，練習、輸入成績和每週計畫中的比賽練習日都會按它的分段順序進行。</li>
+<li>每種形式都會顯示名稱、分段數、畫出分段順序的小條和確認狀態（{{> raceFormatStatusConfirmed}}、{{> raceFormatStatusPartial}}）。點其中一個，會用分段線顯示各組別的分段。</li>
+<li>點 {{> raceFormatUse}}，這場比賽就成為 {{> raceFormatMine}}，練習、輸入成績、賽場模擬器和每週計畫中的比賽練習日都會按它的分段順序進行。</li>
 </ol>
-<p>在 {{> raceCustomTitle}} 中填寫 {{> raceCustomName}}，用 {{> raceCustomAddRun}} 和 {{> raceCustomAddStation}} 依次排好分段，再點 {{> raceCustomSave}}。項目要填寫名稱、數量（公尺、次數、卡路里）和重量。沒有跑步的比賽、跑步距離不同的比賽、以重量或距離決勝的比賽，也都在同一畫面練習。{{> raceFormatPickTitle}} 畫面和 {{> tabRace}} 下方的 {{> raceRunRaceTitle}} 一行用於馬拉松、半馬這類跑步比賽，會以已選取 {{> runTitleRace}} 的狀態開啟跑步開始畫面（PRO）。比賽名稱是各主辦方的商標，FitBoost 是獨立 App，與任何比賽都沒有合作或贊助關係。</p>
+<p>在 {{> raceCustomTitle}} 中填寫 {{> raceCustomName}}，用 {{> raceCustomAddRun}} 和 {{> raceCustomAddStation}} 依次排好分段，再點 {{> raceCustomSave}}。項目要填寫名稱、數量（公尺、次數、卡路里）和重量。沒有跑步的比賽、跑步距離不同的比賽、以重量或距離決勝的比賽（含 ATHX 複合 3 區計分）都在同一畫面練習。{{> raceFormatPickTitle}} 畫面和 {{> tabRace}} 下方的 {{> raceRunRaceTitle}} 一行用於馬拉松、半馬這類跑步比賽，會以已選取 {{> runTitleRace}} 的狀態開啟跑步開始畫面（PRO）。比賽名稱是各主辦方的商標，FitBoost 是獨立 App，與任何比賽都沒有合作或贊助關係。</p>
+</section>
+
+<section id="arena" data-ask="3D 賽場模擬器怎麼用|場館平面圖模擬器|用幽靈配速員預演比賽|首爾 KINTEX 賽場圖|仁川松島賽場圖|預覽 Roxzone 轉換動線|切換 2D CAD 和 3D 等軸測圖" data-keys="賽場 場館 圖紙 模擬器 2d cad 3d 等軸測 iso 86場館 86 首爾 kintex 仁川 松島 幽靈配速員 ghost pacer 目標差 roxzone 轉換區 跑道 圈數 動線 預覽 9:16 限時動態 分享">
+<h2>2D/3D 賽場模擬器與幽靈配速員</h2>
+<p class="lead">在 2D CAD 與 3D 等軸測檢視中瀏覽全球 86 個場館（含首爾 KINTEX、仁川松島）平面圖，並與目標層級的幽靈配速員同場模擬整場賽程。</p>
+<ol class="steps">
+<li>從 {{> tabRace}} 開啟賽場模擬器，依城市、展館或國家搜尋目標賽場（顯示 1:1 實測 CAD、場館規格或標準藍圖徽章）。</li>
+<li>使用頂部切換按鈕在 <b>2D CAD</b> 平面圖與 <b>3D ISO</b> 等軸測立體圖之間切換，檢視單圈跑道長度、每段圈數、轉換區（Roxzone）進出路線與站點配置。</li>
+<li>點選播放，與目標層級幽靈配速員同步前進，即時檢視目標差（±秒）及各分段通過時刻。</li>
+<li>模擬結果可直接匯出為 9:16 限時動態分享卡片（見<a href="sharing.html#cards">選擇分享卡片</a>）。</li>
+</ol>
+<p>選定賽場後，其室內跑道單圈距離與圈數也會自動帶入<a href="watch.html#hybrid-race">智慧手錶混合賽指導</a>的手動跑道圈數計數器，即使室內展館無 GPS 訊號也能精準計圈。</p>
 </section>
 
 <section id="race-result" data-ask="想輸入比賽成績|查看比賽成績分析|想知道在哪一段損失了時間|用成績連結匯入比賽成績|查看比賽百分位|過往比賽的成績在哪裡" data-keys="比賽成績 成績 結果 輸入成績 輸入 完賽時間 分段成績 分析 比賽分析 百分位 排名 損失時間 下一個目標 成績連結 連結 讀取 過往比賽 練習紀錄">
