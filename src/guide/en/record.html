@@ -55,12 +55,23 @@
 <h2>Exercise menu</h2>
 <p class="lead">Tap ⋯ next to an exercise name to open options for that exercise only.</p>
 <ul>
-<li>{{> swapExercise}}: replace it with another exercise for the same muscles.</li>
+<li>{{> swapExercise}}: replace it with another exercise for the same muscles. When a machine is taken, you can also use the 1-tap swap pill on the exercise header with automatic weight conversion (<a href="#quick-swap">1-tap weight-adjusted exercise swap</a>).</li>
 <li>{{> setUpSuperset}}: pair it with another exercise and alternate.</li>
 <li>{{> painHereAction}}: log where it hurts, and exercises that use that area will suggest a lighter weight or a swap. Available on every plan.</li>
 <li>{{> exerciseUnitToLb}}: log just this exercise in pounds.</li>
 <li>{{> notes}} and {{> removeExercise}} are here too.</li>
 </ul>
+</section>
+
+<section id="quick-swap" data-ask="Quickly swap an exercise when a machine is busy|1-tap weight-adjusted exercise swap|Does swapping an exercise convert the weight automatically|Swap barbell for dumbbell with auto weight conversion" data-keys="1-tap one tap quick swap substitute replace weight conversion auto-converted starting weight busy gym machine taken recommended machine dumbbell barbell bodyweight primary muscle">
+<h2>1-tap weight-adjusted exercise swap</h2>
+<p class="lead">When a machine is busy, tap the swap pill right on the exercise header — no need to dig into ⋯ — to switch to a same-muscle alternative with an automatically converted starting weight and set count.</p>
+<ol class="steps">
+<li>During a workout, tap the swap pill at the top of the exercise card you want to switch.</li>
+<li>Choose an equipment filter at the top of the sheet (Recommended, Machine, Dumbbell, Barbell, or Bodyweight). Recommended prioritizes different equipment first.</li>
+<li>Check each candidate's converted starting weight and sets, then tap one to swap immediately.</li>
+</ol>
+<p>Equipment excluded by your <a href="tools.html#gym-presets">gym presets</a> or <a href="tools.html#missing-equipment">{{> gymMissingTitle}}</a> is filtered out automatically. To pick any other exercise, tap {{> swapFindOther}} at the bottom of the sheet.</p>
 </section>
 
 <section id="gear" data-ask="The same machine feels different at another gym|Log weights separately for each machine|Separate Hammer Strength and Life Fitness|What is the gear chip|Can I split barbell lifts by gear|Delete a gear name" data-keys="gear chip machine cable smith brand hammer strength life fitness feel separate log label note seat height gym">

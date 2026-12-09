@@ -207,8 +207,8 @@
       "note": "Treadmill · 6.5 km/h · 8% incline · 30 min"
     },
     "sets": {
-      "title": "Warm-ups, drops, back-offs and supersets",
-      "body": "Plan warm-up sets apart from working sets, and add warm-ups mid-workout for free. Get suggested weights and reps for every drop and back-off set. Pair two exercises as a superset, log planks in seconds, and tap Count aloud to have reps counted to a tempo.",
+      "title": "Warm-ups, drops, back-offs & 1-tap swaps",
+      "body": "Plan warm-up sets apart from working sets, and add warm-ups mid-workout for free. Get suggested weights and reps for every drop and back-off set, and when a machine is busy, switch instantly with 5 gym equipment presets and 1-tap weight-adjusted exercise swaps. Pair two exercises as a superset, log planks in seconds, and tap Count aloud to have reps counted to a tempo.",
       "pair": "Pull-up + Dip",
       "plank": "Plank"
     },
@@ -219,8 +219,8 @@
       "range": "Sep 1 – Sep 30 · 14 workouts"
     },
     "run": {
-      "title": "Strength and running in one app",
-      "body": "Strength and running live in one app. The Today tab leads with the one thing to do today, and the shortcuts right below start strength, a run, a circuit or race practice; your main focus only sets the order, and nothing is hidden. In the Race tab, pick one of 11 hybrid race formats or build your own, and practice timing each segment. Track runs on your phone, Apple Watch, Galaxy Watch or Garmin, and one reference result sets your pace zones and predicted times. A single run is kept within 110% of your longest in the last 30 days, and the weekly plan (PRO+) spreads strength, circuits and runs across the week and turns a quality run the day after legs into an easy run. Race strategy plans splits, fueling and taper from 5K to the marathon, and the 10K goal-pace block builds your pace from a starting test through three workouts.",
+      "title": "Strength, running & hybrid races in one app",
+      "body": "The Today tab leads with the one thing to do today, and the shortcuts right below start strength, a run, a circuit or race practice; your main focus only sets the order, and nothing is hidden. In the Race tab, train for 11 hybrid race formats — HYROX, DEKA (FIT/MILE/STRONG), ATHX (Lite/ATHX/Pro), MOM3NT, REXTREME, ROR GRIT, URBANWAVE — or build your own, with 69-division smart goal tiers (3-way time budget across running, Roxzone transitions and stations) and an 86-venue 2D CAD / 3D isometric Arena Simulator & Ghost Pacer including Seoul KINTEX and Incheon Songdo. Track runs on your phone, Apple Watch, Galaxy Watch or Garmin (41 models), and let the weekly plan (PRO+) spread strength, circuits and runs across the week.",
       "c1": "Mostly strength",
       "c2": "Strength and running",
       "c3": "Mostly running",
@@ -237,8 +237,8 @@
       "file": "File"
     },
     "rm": {
-      "title": "Estimated 1RM",
-      "body": "Completed sets of 12 reps or fewer go through Epley, Brzycki and Lombardi, and we take the median. Log RIR and it gets sharper."
+      "title": "Estimated 1RM & peer percentile",
+      "body": "Completed sets of 12 reps or fewer take the median of Epley, Brzycki and Lombardi, and compare your lift against peers of your age band, sex and bodyweight offline right on your device."
     },
     "sync": {
       "title": "Sync across devices",
@@ -250,8 +250,8 @@
       "body": "Set one unit for the whole app, or a different one per exercise."
     },
     "share": {
-      "title": "Sharing and customizing",
-      "body": "Turn runs and strength workouts into cards sized for Instagram stories and post them straight away. Like an Instagram story, drag and type right on a full-screen canvas, and drop stickers on the bin to delete them. 26 ready-made layouts fill in with this record, and you can add word chips, speech bubbles, location pins and photo stickers, pick a font and color for each number, unit and label, and tuck stickers behind the person in your photo. Runs exported as GPX or TCX from other apps come in too, and cards save straight to Photos. Photos are processed only on your device, and routes are drawn with your privacy zones left out.",
+      "title": "9:16 story cards & customizing",
+      "body": "Turn lifts, runs, hybrid race results and Arena Simulator runs into 9:16 story share cards and post straight to Instagram Stories. Drag and type right on a full-screen canvas, and drop stickers on the bin to delete them. 26 ready-made layouts fill in with this record, and you can add word chips, speech bubbles, location pins and photo stickers, pick a font and color for each number, unit and label, and tuck stickers behind the person in your photo. Runs exported as GPX or TCX from other apps come in too, and cards save straight to Photos. Photos stay on your device, and routes leave out your privacy zones.",
       "k1": "Route",
       "k2": "Splits",
       "k3": "On a photo",
@@ -268,8 +268,8 @@
   },
   "watch": {
     "label": "Watch",
-    "title": "Finish the set on your wrist.",
-    "body": "Finish a set and pick the effort. The rest timer starts, and a tap on your wrist says when it's time to go. Timed moves like planks show in seconds, and you can adjust them right on the watch. The Apple Watch, Galaxy Watch and Garmin apps are all free.",
+    "title": "Finish sets and races on your wrist.",
+    "body": "Finish a set and pick the effort; the rest timer starts and taps your wrist when it's time to go. For hybrid races, your wrist handles an indoor arena manual track lap counter, real-time ±s delta vs target, Roxzone transition ceiling vibration alerts and watch standalone race mode. The Apple Watch, Galaxy Watch and Garmin (41 models) apps are all free.",
     "rest": "Rest",
     "next": "Next",
     "effort": "Reps left?",
@@ -279,7 +279,7 @@
   "lib": {
     "label": "Exercise library",
     "title": "All 1,690 exercises come with a picture and a guide.",
-    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included. 1,166 exercises have mannequin motion demos that shade the muscles they work, for free."
+    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included. 1,694 3D exercise and equipment motion demos (271 bundled, 1,423 remote) highlight working muscles in your app's theme color and respect your device's Reduce Motion setting, for free."
   },
   "price": {
     "label": "Pricing",
@@ -290,19 +290,19 @@
       "price": "$0",
       "items": [
         "Unlimited workout records",
-        "1,690 exercises with guides, 1,166 motion demos",
-        "Recovery map and pain notes",
-        "Program builder, today's workout builder",
+        "1,690 exercises with guides, 1,694 3D motion & equipment demos (theme-reactive muscles)",
+        "Recovery map, pain notes, and offline peer percentile comparison",
+        "Program builder, today's workout builder, 5 gym presets & 1-tap weight-adjusted swaps",
         "Drop and back-off sets with a set plan, warm-ups added mid-workout",
         "Plate calculator",
         "Device sync and backup files",
         "Run tracking, pace zones, my courses",
-        "11 race formats and your own, result analysis, segment-timed practice 3 times a week",
+        "11 hybrid race formats & custom builder, 69-division smart goal tiers, 86-venue 2D/3D Arena Simulator & Ghost Pacer, segment practice 3×/week",
         "Body composition trend, filling body records from a result sheet photo, cardio fitness tests, Garmin Connect linking",
-        "Share cards, editor layouts, stickers and saving to Photos",
+        "9:16 story share cards, editor layouts, stickers and saving to Photos",
         "Movement assessment tests, results and result cards",
         "Voice coach for lifts and counting reps aloud",
-        "Apple Watch, Galaxy Watch and Garmin apps",
+        "Apple Watch, Galaxy Watch and Garmin (41 models) apps with hybrid race coaching",
         "Workout score and training stages",
         "3 routines, 5 custom exercises"
       ]

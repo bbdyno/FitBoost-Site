@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ワークアウトの記録 | FitBoost</title>
-<meta name="description" content="ワークアウトを始めてセットを記録し、終える方法と、過去の記録の直し方です。">
+<meta name="description" content="ワークアウトを始めてセットを記録し、1タップ重量自動換算で種目を代替して終える方法と、過去の記録の直し方です。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,14 +44,14 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="現在の位置"><a href="./">使い方ガイド</a></nav>
 <h1>ワークアウトの記録</h1>
-<p class="g-lede">ワークアウトを始めてセットを記録し、終える方法と、過去の記録の直し方です。</p>
+<p class="g-lede">ワークアウトを始めてセットを記録し、1タップ重量自動換算で種目を代替して終える方法と、過去の記録の直し方です。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">ガイドを検索</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="ガイドを検索"
     role="combobox" aria-expanded="false" aria-controls="g-find-list" aria-autocomplete="list">
   <ul class="g-suggest" id="g-find-list" role="listbox" hidden></ul>
 </form>
-<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#start-workout">ワークアウトを始める</a></li><li><a href="#sets">セットを記録する</a></li><li><a href="#drop-backoff">ドロップ・バックオフとセット構成</a></li><li><a href="#effort">セットの強度を記録する</a></li><li><a href="#rest-timer">休憩タイマー</a></li><li><a href="#exercise-menu">種目ごとのメニュー</a></li><li><a href="#gear">器具ごとに分けて記録する</a></li><li><a href="#finish">ワークアウトを終える</a></li><li><a href="#past">済んだワークアウトを記録する</a></li><li><a href="#edit">過去の記録を編集・削除する</a></li><li><a href="#body">体重と写真の記録</a></li><li><a href="#notes">メモ</a></li><li><a href="#voice">筋トレの音声ガイド</a></li><li><a href="#rep-count">声でカウント</a></li><li><a href="#voice-settings">声と話す速さ</a></li></ol></nav>
+<nav class="g-toc" aria-label="このページの内容"><p>このページの内容</p><ol><li><a href="#start-workout">ワークアウトを始める</a></li><li><a href="#sets">セットを記録する</a></li><li><a href="#drop-backoff">ドロップ・バックオフとセット構成</a></li><li><a href="#effort">セットの強度を記録する</a></li><li><a href="#rest-timer">休憩タイマー</a></li><li><a href="#exercise-menu">種目ごとのメニュー</a></li><li><a href="#quick-swap">1タップ重量自動換算の種目代替</a></li><li><a href="#gear">器具ごとに分けて記録する</a></li><li><a href="#finish">ワークアウトを終える</a></li><li><a href="#past">済んだワークアウトを記録する</a></li><li><a href="#edit">過去の記録を編集・削除する</a></li><li><a href="#body">体重と写真の記録</a></li><li><a href="#notes">メモ</a></li><li><a href="#voice">筋トレの音声ガイド</a></li><li><a href="#rep-count">声でカウント</a></li><li><a href="#voice-settings">声と話す速さ</a></li></ol></nav>
 <section class="g-sec" id="start-workout">
 <h2>ワークアウトを始める</h2>
 <p class="lead"><span class="ui"><b>今日</b></span>のいちばん上、今日のワークアウトの下にある<span class="ui"><b>開始</b></span>をタップします。ルーティンがなければ空のワークアウトで始まり、自由に記録できます。</p>
@@ -109,12 +109,23 @@
 <h2>種目ごとのメニュー</h2>
 <p class="lead">種目名の横の⋯をタップすると、その種目だけを変えるメニューが開きます。</p>
 <ul>
-<li><span class="ui"><b>種目を差し替え</b></span>：同じ部位の別の種目に替えます。</li>
+<li><span class="ui"><b>種目を差し替え</b></span>：同じ部位の別の種目に替えます。器具が混んでいるときは種目カード上の1タップ代替チップから重量自動換算ですぐ替えることもできます（<a href="#quick-swap">1タップ重量自動換算の種目代替</a>）。</li>
 <li><span class="ui"><b>スーパーセット設定</b></span>：別の種目と組んで交互に行います。</li>
 <li><span class="ui"><b>ここが痛い</b></span>：痛む部位を記録すると、その部位を使う種目で重量を下げるか別の種目に替えるよう案内します。どのプランでも使えます。</li>
 <li><span class="ui"><b>この種目はポンドで</b></span>：その種目だけポンドで記録します。</li>
 <li><span class="ui"><b>メモ</b></span>、<span class="ui"><b>種目を削除</b></span>もここにあります。</li>
 </ul>
+</section>
+
+<section class="g-sec" id="quick-swap">
+<h2>1タップ重量自動換算の種目代替</h2>
+<p class="lead">ジムの器具が使用中でも⋯メニューを開かずに種目ヘッダーの代替チップを1回タップするだけで、同じ主働筋の候補と自動換算された開始重量・セット数へすぐ切り替えられます。</p>
+<ol class="steps">
+<li>ワークアウト中に替えたい種目カード上部の代替チップを1回タップします。</li>
+<li>シート上部の器具フィルター（おすすめ・マシン・ダンベル・バーベル・自重）を選びます。おすすめは現在の器具と異なる器具を優先して表示します。</li>
+<li>各候補の換算済み開始重量とセット数を確認し、タップするとすぐ差し替わります。</li>
+</ol>
+<p><a href="tools.html#gym-presets">ジム器具プリセット</a>や<a href="tools.html#missing-equipment"><span class="ui"><b>ここにない器具</b></span></a>で除外した器具は候補から自動で省かれます。ほかの種目を探すにはシート下部の<span class="ui"><b>ほかの種目を探す</b></span>をタップしてください。</p>
 </section>
 
 <section class="g-sec" id="gear">

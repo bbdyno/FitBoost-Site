@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>例行训练与计划 | FitBoost</title>
-<meta name="description" content="创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表。">
+<meta name="description" content="创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表与 3D 动作视频。">
 <meta name="theme-color" content="#EDEDE8">
 <link rel="icon" href="../../assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
@@ -44,7 +44,7 @@
 <main class="doc guide wrap">
 <nav class="g-crumb" aria-label="当前位置"><a href="./">使用指南</a></nav>
 <h1>例行训练与计划</h1>
-<p class="g-lede">创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表。</p>
+<p class="g-lede">创建例行训练、按当天身体状态生成今日训练、生成适合自己的计划、使用动作列表与 3D 动作视频。</p>
 <form class="g-find" action="./" role="search" data-base="./">
   <label class="sr" for="g-find-q">搜索指南</label>
   <input id="g-find-q" name="q" type="search" autocomplete="off" placeholder="搜索指南"
@@ -81,7 +81,7 @@
 <p class="lead">按当天的肌肉恢复、可用时间和地点，重新安排一次力量训练。不需要例行训练，免费使用。</p>
 <ol class="steps">
 <li>点 <span class="ui"><b>今天</b></span> 最上方 <span class="ui"><b>开始</b></span> 旁的 ⋯（<span class="ui"><b>更多</b></span>），选择最上面的 <span class="ui"><b>生成今日训练</b></span>。</li>
-<li>在上方的胶囊按钮中选择时间（30～90 分钟）、部位（<span class="ui"><b>自动选部位</b></span>、<span class="ui"><b>全身</b></span>、<span class="ui"><b>上肢</b></span>、<span class="ui"><b>下肢</b></span>、<span class="ui"><b>推</b></span>、<span class="ui"><b>拉</b></span>）和地点（<span class="ui"><b>健身房</b></span>、<span class="ui"><b>家里（哑铃）</b></span>、<span class="ui"><b>徒手</b></span>），会随之重新安排。</li>
+<li>在上方的胶囊按钮中选择时间（30～90 分钟）、部位（<span class="ui"><b>自动选部位</b></span>、<span class="ui"><b>全身</b></span>、<span class="ui"><b>上肢</b></span>、<span class="ui"><b>下肢</b></span>、<span class="ui"><b>推</b></span>、<span class="ui"><b>拉</b></span>）、地点（<span class="ui"><b>健身房</b></span>、<span class="ui"><b>家里（哑铃）</b></span>、<span class="ui"><b>徒手</b></span>）以及<a href="tools.html#gym-presets">5 种健身房器械预设</a>，会随之重新安排。</li>
 <li>点动作行，可以换成同一位置的其他动作，或用 <span class="ui"><b>移除</b></span> 去掉。收尾的有氧行也可以同样替换或去掉。</li>
 <li>点 <span class="ui"><b>开始训练</b></span>，或用右上角的 <span class="ui"><b>保存为训练计划</b></span> 按钮存为例行训练。</li>
 </ol>
@@ -116,9 +116,9 @@
 
 <section class="g-sec" id="exercise-list">
 <h2>动作列表与动作指南</h2>
-<p class="lead">在 <span class="ui"><b>我的</b> → <b>动作列表</b></span> 中搜索 1,690 个动作，打开后可查看做法和注意事项。</p>
+<p class="lead">在 <span class="ui"><b>我的</b> → <b>动作列表</b></span> 中搜索 1,690 个动作，打开后可查看做法和 1,694 种 3D 动作与器械视频。</p>
 <p>每个动作都有 <span class="ui"><b>说明</b></span>、注意事项、技巧、我的记录与统计，以及 <span class="ui"><b>替代动作</b></span>，点 <span class="ui"><b>记录这个动作</b></span> 可直接开始记录。可按名称搜索或按部位、器械筛选，常练的动作可以收藏。</p>
-<p>1,166 个动作会在动作页面顶部的图片位置由人体模型无声循环示范。其中 294 个常用动作内置于应用中，离线也能播放；其余 872 个会在首次打开或开始包含该动作的训练时下载，之后离线也能播放。视频会给该动作用到的肌肉上色，主要肌肉清晰、辅助肌肉较淡。动作视频免费。没有视频的动作显示图片。如果设备开启了减弱动态效果(iPhone：设置 › 辅助功能 › 动态效果 › 减弱动态效果；Android：在无障碍中关闭动画)，视频不会自动播放，图片上会显示 <span class="ui"><b>播放动作视频</b></span> 和一行暂停原因。点一下即可播放，再点视频即可暂停。</p>
+<p>1,694 个动作会在动作页面顶部以 3D 动作与器械示范视频无声循环播放。其中 271 个常用动作内置于应用中，离线也能直接播放；其余 1,423 个会在首次打开或开始包含该动作的训练时从静态路径（<code>FitBoost-Site/motion-v3/</code>）下载并缓存在设备上，之后离线也能播放。视频会随应用主题色动态给用到的肌肉上色，主要肌肉清晰醒目、辅助肌肉较淡。动作视频免费。没有视频的动作显示图片。如果设备开启了减弱动态效果(iPhone：设置 › 辅助功能 › 动态效果 › 减弱动态效果；Android：在无障碍中关闭动画)，视频不会自动播放，图片上会显示 <span class="ui"><b>播放动作视频</b></span> 和一行暂停原因。点一下即可播放，再点视频即可暂停。</p>
 </section>
 
 <section class="g-sec" id="share">

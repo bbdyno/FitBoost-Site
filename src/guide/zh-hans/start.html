@@ -45,15 +45,16 @@
 <p>记录每组、休息计时、语音提示和应用内置的动作视频都无需联网。只有同步、下载还没看过的动作视频、地图、Garmin Connect、购买订阅这类与外部交换数据的功能才需要网络。训练中切到其他应用或应用被关闭，回来后进行中的训练仍然保留。</p>
 </section>
 
-<section id="tabs" data-ask="画面结构是怎样的|底部有哪些标签|东西都在哪里|标签变了|菜单标签去哪了|今天页的快捷入口是什么|显示今天休息|首页的分组在哪里" data-keys="标签 标签页 画面 结构 今天 计划 比赛 记录 我的 首页 统计 教练 菜单 分析 本周 分组 分区 快捷入口 五个 休息日 今天休息 恢复地图 结构条 分段线 今年 齿轮 ipad duo 两栏 2.0.0 改版">
+<section id="tabs" data-ask="画面结构是怎样的|底部有哪些标签|东西都在哪里|标签变了|我的标签去哪了|菜单标签去哪了|右上角的个人资料按钮是什么|训练中查看其他标签怎么返回|今天页的快捷入口是什么|显示今天休息" data-keys="标签 标签页 画面 结构 底部 4标签 四个 胶囊 水平展开 个人资料 按钮 宝石环 今天 计划 比赛 记录 我 首页 统计 教练 菜单 分析 本周 分组 快捷入口 实时返回栏 返回 resume ipad 竖向 宝石导航栏 折叠屏 双屏 桌面模式 悬停 2.3.0 改版">
 <h2>画面结构</h2>
-<p class="lead">底部的标签有 {{> tabToday}}、{{> tabPlan}}、{{> tabRace}}、{{> tabRecord}}、{{> tabMe}} 五个。2.0.0 把首页、记录、统计、教练、菜单改成了这样：统计移到 {{> tabRecord}} 的 {{> recordsViewAnalysis}} 栏，教练、训练计划和例行移到 {{> tabPlan}}，菜单移到 {{> tabMe}}。</p>
+<p class="lead">自 2.3.0 起，手机采用底部 4 标签水平展开胶囊栏（{{> tabToday}} · {{> tabPlan}} · {{> tabRace}} · {{> tabRecord}}）加上屏幕右上角的圆形个人资料按钮（{{> tabMe}}宝石环）。训练中浏览其他标签时，胶囊栏上方会浮现实时返回栏（<b>Resume ›</b>），点一下即可返回训练。</p>
 <ul>
 <li>{{> tabToday}}：最上方大大地显示今天要做的一件事。力量日是肌肉恢复地图，跑步日是训练结构条，比赛练习日是分段线，用它下面的按钮开始。按钮旁的 ⋯ 可以按当天的身体状态<a href="routines.html#today-builder">重新安排力量训练</a>。紧接着的五个快捷入口（{{> sectionStrength}}、{{> sectionRunning}}、{{> todayQuickCircuit}}、{{> todayQuickRace}}、{{> homeQuickRecord}}）可以直接开始其他训练。点最下方的 {{> todayWeek}} 一行，会打开有{{> sectionStrength}}、{{> sectionRunning}}、{{> sectionBody}}分组的画面。休息日会显示 {{" todayRestTitle}} 和恢复地图，快捷入口照常保留。</li>
 <li>{{> tabPlan}}：有本周每天要做的训练和 {{> planSourcesTitle}}。{{> raceHubTitle}}、{{> planCoachStrength}}、{{> homePrograms}}、{{> homeMyRoutines}}、{{> assessEntryTitle}}、{{> circuitTitle}}、{{> planCoachRunning}}、{{> assessEntryRunTitle}}、{{> runZonesTitle}} 都从这里打开。见<a href="coach.html#overview">计划页与教练画面</a>。</li>
-<li>{{> tabRace}}：选择混合赛形式或自己创建，进行逐段计时的练习并查看比赛成绩分析。见<a href="coach.html#race">备赛与练习</a>。</li>
+<li>{{> tabRace}}：11 种混合健身赛与自定义比赛、69 组别智能目标层级、86 场馆 2D/3D 赛场模拟器、分段计时练习与比赛成绩分析。见<a href="coach.html#race">备赛与练习</a>。</li>
 <li>{{> tabRecord}}：在上方选择 {{> recordsViewLog}} 和 {{> recordsViewAnalysis}} 栏。{{> recordsViewLog}} 栏是日历和过去的训练列表，用{{> historyAllWorkouts}}、{{> historyStrengthOnly}}、{{> historyRunsOnly}}标签筛选。日历的每一天会立起项目颜色的柱子（力量为桃色，跑步为天蓝色，比赛为主题色），越高表示那天练得越久。{{> recordsViewAnalysis}} 栏就是以前的统计，可选择{{> sectionStrength}}、{{> sectionRunning}}、{{> sectionBody}}分区。见<a href="stats.html#overview">分析栏能看到什么</a>。</li>
-<li>{{> tabMe}}：最上方是把今年每周做的训练按项目颜色叠起来的条和 FitBoost PRO 一行，下面是力量工具、跑步工具、健康应用连接、{{> backupTitle}}、{{> trainerShareTitle}} 和 {{> calculators}}。{{> setAppSettings}} 是右上角的齿轮按钮。</li>
+<li>{{> tabMe}}（右上角个人资料宝石环）：点屏幕右上角圆形个人资料按钮即可打开 {{> tabMe}} 画面。最上方是今年每周训练按项目颜色叠起的条和 FitBoost PRO 一行，下面是力量工具、跑步工具、健康应用连接、{{> backupTitle}}、{{> trainerShareTitle}} 和 {{> calculators}}。{{> setAppSettings}} 是 {{> tabMe}} 画面右上角的齿轮按钮。</li>
 </ul>
-<p>{{> todayWeek}}画面中分组的顺序和一开始折叠哪些分组由<a href="#mix">主要项目</a>决定。点分组标题折叠或展开后会记住，折叠的一行也显示本周数值。有进行中的训练或跑步时，{{> tabToday}}最上方会变成继续进行，快捷入口中不属于正在进行项目的格子会变淡，点了会告诉你原因。升级到 2.0.0 后第一次打开时，{{> tabToday}}会显示一次 {{" tabsNotice}}。在 iPad 和展开的 iPhone Duo 上为两栏：左侧是每项都带实时数值的菜单，右侧一开始是恢复地图，在菜单中选择后右侧显示该内容。</p>
+<p>底部 4 标签胶囊栏仅让当前选中的标签水平展开显示文字，向下滚动时会平滑收窄为紧凑胶囊以留出更多内容空间。进行力量训练或跑步时若切换到其他标签，胶囊栏上方会浮现带已用时长和摘要的实时返回栏（<b>Resume ›</b>），一键即可返回进行中的训练。</p>
+<p>大屏和折叠设备也会自动适配：iPad 使用悬浮于左侧的竖向宝石导航栏（4 个核心标签＋分隔线＋底部 {{> tabMe}} 按钮）；双屏折叠机（书本模式）仅在右侧控制面板底部停靠 4 标签胶囊栏，保持左侧 3D 与图纸视图无遮挡；半折悬停的桌面（Flex）模式则将上方显示区与下方控制区自然分开。{{> todayWeek}} 画面中分组的顺序和默认折叠状态由<a href="#mix">主要项目</a>决定。</p>
 </section>

@@ -45,15 +45,16 @@
 <p>세트 기록, 휴식 타이머, 음성 안내, 앱에 든 동작 영상은 인터넷 없이 돕니다. 동기화, 처음 보는 동작 영상 받기, 지도, 가민 커넥트, 구독 결제처럼 밖과 주고받는 것만 인터넷이 필요합니다. 운동 중에 다른 앱을 다녀오거나 앱이 꺼져도 하던 운동은 그대로 남습니다.</p>
 </section>
 
-<section id="tabs" data-ask="화면 구성이 어떻게 되나요|아래 탭은 뭐가 있나요|어디에 뭐가 있나요|탭이 바뀌었어요|메뉴 탭은 어디 갔나요|오늘 탭 바로가기는 뭔가요|오늘은 쉬어요라고 떠요|홈 화면 묶음은 어디 있나요" data-keys="탭 화면 구성 오늘 계획 대회 기록 나 홈 통계 코치 메뉴 메뉴판 분석 이번주 묶음 구획 바로가기 다섯 쉬는날 쉬어요 회복지도 구조띠 구간선 올해 톱니 아이패드 듀오 두칸 2.0.0 개편">
+<section id="tabs" data-ask="화면 구성이 어떻게 되나요|아래 탭은 뭐가 있나요|어디에 뭐가 있나요|탭이 바뀌었어요|나 탭은 어디 갔나요|메뉴 탭은 어디 갔나요|오른쪽 위 프로필 버튼은 뭔가요|운동 중에 다른 탭을 보면 어떻게 돌아가나요|오늘 탭 바로가기는 뭔가요|오늘은 쉬어요라고 떠요" data-keys="탭 화면 구성 하단 4탭 네탭 캡슐 수평 확장 프로필 버튼 주얼 링 오늘 계획 대회 기록 나 홈 통계 코치 메뉴 분석 이번주 묶음 바로가기 복귀 라이브 복귀 바 아이패드 수직 주얼 레일 폴더블 듀얼스크린 테이블탑 플렉스 2.3.0 개편">
 <h2>화면 구성</h2>
-<p class="lead">아래쪽 탭은 {{> tabToday}}, {{> tabPlan}}, {{> tabRace}}, {{> tabRecord}}, {{> tabMe}} 다섯 개입니다. 2.0.0에서 홈·기록·통계·코치·메뉴가 이렇게 바뀌어, 통계는 {{> tabRecord}}의 {{> recordsViewAnalysis}} 칸으로, 코치·프로그램·루틴은 {{> tabPlan}}으로, 메뉴는 {{> tabMe}}로 옮겼습니다.</p>
+<p class="lead">2.3.0부터 스마트폰은 하단 4탭 수평 확장 캡슐({{> tabToday}} · {{> tabPlan}} · {{> tabRace}} · {{> tabRecord}})과 화면 오른쪽 위 프로필 버튼({{> tabMe}} 주얼 링)으로 구성됩니다. 운동 중 다른 탭을 볼 때는 탭바 바로 위에 라이브 복귀 바(<b>복귀 ›</b>)가 떠 한 번 눌러 하던 운동으로 돌아갑니다.</p>
 <ul>
 <li>{{> tabToday}}: 맨 위에 오늘 할 것 하나가 크게 보입니다. 근력 날은 근육 회복 지도, 달리기 날은 운동 구조 띠, 대회 연습 날은 구간 선이고, 그 아래 단추로 시작합니다. 단추 옆 ⋯에서는 그날 몸 상태로 <a href="routines.html#today-builder">근력 운동을 새로 짭니다</a>. 바로 아래 바로가기 다섯({{> sectionStrength}}·{{> sectionRunning}}·{{> todayQuickCircuit}}·{{> todayQuickRace}}·{{> homeQuickRecord}})으로 다른 운동을 바로 시작합니다. 맨 아래 {{> todayWeek}} 줄을 누르면 {{> sectionStrength}}·{{> sectionRunning}}·{{> sectionBody}} 묶음이 있는 화면이 열립니다. 쉬는 날에는 {{" todayRestTitle}}와 회복 지도가 보이고, 바로가기는 그대로 있습니다.</li>
 <li>{{> tabPlan}}: 이번 주 날마다 할 운동과 {{> planSourcesTitle}}이 있습니다. {{> raceHubTitle}}, {{> planCoachStrength}}, {{> homePrograms}}, {{> homeMyRoutines}}, {{> assessEntryTitle}}, {{> circuitTitle}}, {{> planCoachRunning}}, {{> assessEntryRunTitle}}, {{> runZonesTitle}}을 여기서 엽니다. <a href="coach.html#overview">계획 탭과 코치 화면</a>을 보세요.</li>
-<li>{{> tabRace}}: 하이브리드 대회 형식을 고르거나 직접 만들고, 구간마다 재는 연습과 대회 결과 분석을 봅니다. <a href="coach.html#race">대회 준비와 연습</a>을 보세요.</li>
+<li>{{> tabRace}}: 하이브리드 레이스 11종과 커스텀 대회, 69개 부문 스마트 목표 티어, 86개 경기장 2D/3D 시뮬레이터와 구간 연습·결과 분석을 봅니다. <a href="coach.html#race">대회 준비와 연습</a>을 보세요.</li>
 <li>{{> tabRecord}}: 위쪽에서 {{> recordsViewLog}}과 {{> recordsViewAnalysis}} 칸을 고릅니다. {{> recordsViewLog}} 칸은 달력과 지난 운동 목록이고 {{> historyAllWorkouts}}·{{> historyStrengthOnly}}·{{> historyRunsOnly}} 칩으로 거릅니다. 달력의 날 칸에는 종목 색 막대(근력은 피치, 달리기는 하늘, 대회는 테마 색)가 서고, 높을수록 오래 한 날입니다. {{> recordsViewAnalysis}} 칸은 예전 통계이고 {{> sectionStrength}}·{{> sectionRunning}}·{{> sectionBody}} 구획을 고릅니다. <a href="stats.html#overview">분석 칸에서 보는 것</a>을 보세요.</li>
-<li>{{> tabMe}}: 맨 위에 올해 주마다 한 운동을 종목 색으로 쌓은 띠와 FitBoost PRO 줄이 있고, 그 아래 근력 도구·달리기 도구, 건강 앱 연동, {{> backupTitle}}, {{> trainerShareTitle}}, {{> calculators}}가 있습니다. {{> setAppSettings}}은 오른쪽 위 톱니 단추입니다.</li>
+<li>{{> tabMe}} (오른쪽 위 프로필 주얼 링): 화면 오른쪽 위 원형 프로필 버튼을 누르면 {{> tabMe}} 화면이 열립니다. 맨 위에 올해 주마다 한 운동을 종목 색으로 쌓은 띠와 FitBoost PRO 줄이 있고, 그 아래 근력 도구·달리기 도구, 건강 앱 연동, {{> backupTitle}}, {{> trainerShareTitle}}, {{> calculators}}가 있습니다. {{> setAppSettings}}은 {{> tabMe}} 화면 오른쪽 위 톱니 단추입니다.</li>
 </ul>
-<p>{{> todayWeek}} 화면의 묶음 순서와 처음 접어 둘 묶음은 <a href="#mix">주 종목</a>이 정합니다. 묶음 제목을 눌러 접고 펴면 그대로 기억하고, 접힌 줄에도 이번 주 수치가 보입니다. 진행 중인 운동이나 달리기가 있으면 {{> tabToday}} 맨 위가 그 이어 하기가 되고, 바로가기에서 하던 종목이 아닌 칸은 흐려져 누르면 까닭을 알립니다. 2.0.0으로 올린 뒤 처음 열면 {{> tabToday}}에 {{" tabsNotice}} 줄이 한 번 뜹니다. iPad와 펼친 iPhone Duo는 왼쪽에 항목마다 수치가 붙은 메뉴, 오른쪽에 처음에는 회복 지도가 있고 메뉴에서 고르면 그 내용이 오른쪽에 열리는 두 칸입니다.</p>
+<p>하단 4탭 캡슐은 선택한 탭 하나만 이름과 함께 부드럽게 펼쳐지고, 아래로 스크롤하면 얇은 알약 모양으로 줄어들어 콘텐츠 영역을 넓혀 줍니다. 운동이나 달리기가 진행 중일 때 다른 탭으로 이동하면 하단 캡슐 바로 위에 경과 시간과 요약이 담긴 라이브 복귀 바(<b>복귀 ›</b>)가 떠올라 언제든 한 번 눌러 운동 화면으로 돌아갑니다.</p>
+<p>큰 화면과 폴더블 기기도 화면 형태에 맞춰 바뀝니다. iPad는 왼쪽에 떠 있는 수직 주얼 레일(4개 핵심 탭 + 구분선 + 아래쪽 {{> tabMe}} 슬롯)을 쓰고, 폴더블 듀얼스크린(북 모드)에서는 왼쪽 시네마·도면 화면을 가리지 않도록 오른쪽 제어 화면 하단에만 4탭 캡슐이 붙습니다. 화면을 반 접어 세우는 테이블탑(플렉스) 모드에서는 위쪽에 시네마·회복·도면 뷰, 아래쪽에 조작 데크가 나뉘어 놓입니다. {{> todayWeek}} 화면의 묶음 순서와 처음 접어 둘 묶음은 <a href="#mix">주 종목</a>이 정합니다.</p>
 </section>

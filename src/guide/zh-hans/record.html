@@ -55,12 +55,23 @@
 <h2>动作菜单</h2>
 <p class="lead">点动作名称旁的 ⋯，可以打开只针对该动作的菜单。</p>
 <ul>
-<li>{{> swapExercise}}：换成同一部位的其他动作。</li>
+<li>{{> swapExercise}}：换成同一部位的其他动作。器械被占用时，也可以直接点动作卡片上的一键替换标签，自动换算重量马上切换（<a href="#quick-swap">一键重量自动换算动作替换</a>）。</li>
 <li>{{> setUpSuperset}}：与另一个动作组合，交替进行。</li>
 <li>{{> painHereAction}}：记录疼痛部位后，用到该部位的动作会提示减重或换动作。所有方案都能用。</li>
 <li>{{> exerciseUnitToLb}}：只让这个动作用磅记录。</li>
 <li>{{> notes}} 和 {{> removeExercise}} 也在这里。</li>
 </ul>
+</section>
+
+<section id="quick-swap" data-ask="器械被占用时如何快速换动作|一键重量自动换算动作替换|替换动作时重量会自动换算吗|把杠铃换成哑铃并自动换算重量" data-keys="一键 快速替换 替换 动作替换 更换 换算 重量换算 自动换算 起始重量 器械拥挤 占用 推荐 器械 哑铃 杠铃 徒手 主肌群">
+<h2>一键重量自动换算动作替换</h2>
+<p class="lead">健身房器械有人使用时，无需翻找 ⋯ 菜单，直接轻点动作标题栏的替换标签，即可查看同主肌群候选以及自动换算好的起始重量和组数并一键切换。</p>
+<ol class="steps">
+<li>训练中轻点想替换动作卡片顶部的替换标签。</li>
+<li>在面板顶部选择器械筛选（推荐、器械、哑铃、杠铃、徒手）。“推荐”会优先显示与当前不同的器械。</li>
+<li>查看各候选动作换算后的起始重量和组数，点一下即可立即替换。</li>
+</ol>
+<p>已在<a href="tools.html#gym-presets">健身房器械预设</a>或<a href="tools.html#missing-equipment">{{> gymMissingTitle}}</a>中排除的器械会自动过滤。想选择列表之外的动作，请点面板底部的 {{> swapFindOther}}。</p>
 </section>
 
 <section id="gear" data-ask="同一台器械在不同健身房手感不一样|想按器械分别记录重量|分开记录Hammer Strength和Life Fitness|器械标签是什么|杠铃也想按器械区分|删除器械名称" data-keys="器械 器械标签 器械机 绳索 史密斯 品牌 手感 分别 记录 名称 备注 座椅高度 健身房 区分">
