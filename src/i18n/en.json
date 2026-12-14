@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "FitBoost | The workout log that picks your next weight",
-    "description": "Log a set, say how hard it was, and FitBoost sizes your next set and tells you when to stop. Recovery map, camera movement assessment, routine auto progression, plate math and 1,690 exercises. Workout records stay free and unlimited."
+    "description": "Log a set, say how hard it was, and FitBoost sizes your next set and tells you when to stop. Recovery map, camera movement assessment, routine auto progression, Road Marathon Hub and Running Shoe Garage, 85 coaching share stickers, and 1,694 exercises with 3D motion demos. Workout records stay free and unlimited."
   },
   "nav": {
     "label": "Main menu",
@@ -220,7 +220,7 @@
     },
     "run": {
       "title": "Strength and running in one app",
-      "body": "Strength and running live in one app. The Today tab leads with the one thing to do today, and the shortcuts right below start strength, a run, a circuit or race practice; your main focus only sets the order, and nothing is hidden. In the Race tab, pick one of 11 hybrid race formats or build your own, and practice timing each segment. Track runs on your phone, Apple Watch, Galaxy Watch or Garmin, and one reference result sets your pace zones and predicted times. A single run is kept within 110% of your longest in the last 30 days, and the weekly plan (PRO+) spreads strength, circuits and runs across the week and turns a quality run the day after legs into an easy run. Race strategy plans splits, fueling and taper from 5K to the marathon, and the 10K goal-pace block builds your pace from a starting test through three workouts.",
+      "body": "Strength, running and hybrid racing live in one app. Shortcuts on the Today tab start strength, a run, a circuit or race practice (11 hybrid formats or your own), tracked on your phone, Apple Watch, Galaxy Watch or Garmin. The Road Marathon Hub covers 13 major marathon presets, PacePro splits, a gel and hydration timeline, and a 4-step realistic race predictor adjusted for weekly mileage and longest run. Plan track sessions in the 1-line Track Builder (lanes 1–8) with 7-day watch calendar sync and the 10K goal-pace block. Running Shoe Garage 2.0 (free) brings 86 popular shoe models with autocomplete and studio cutouts, 1-tap on-device photo background removal for your own shoes, per-shoe mileage and pace, and 85% lifespan alerts. The weekly plan (PRO+) swaps a quality run the day after legs for an easy run.",
       "c1": "Mostly strength",
       "c2": "Strength and running",
       "c3": "Mostly running",
@@ -250,20 +250,20 @@
       "body": "Set one unit for the whole app, or a different one per exercise."
     },
     "share": {
-      "title": "Sharing and customizing",
-      "body": "Turn runs and strength workouts into cards sized for Instagram stories and post them straight away. Like an Instagram story, drag and type right on a full-screen canvas, and drop stickers on the bin to delete them. 26 ready-made layouts fill in with this record, and you can add word chips, speech bubbles, location pins and photo stickers, pick a font and color for each number, unit and label, and tuck stickers behind the person in your photo. Runs exported as GPX or TCX from other apps come in too, and cards save straight to Photos. Photos are processed only on your device, and routes are drawn with your privacy zones left out.",
+      "title": "Workout decorating and sharing 2.0",
+      "body": "Decorate and share runs, strength workouts and hybrid/HYROX races. With 1-tap Quick Stickers, copy any of 85 borderless and Pro Coaching composite stickers (255 layout variants — Daniels VDOT zones, 4-step realistic marathon predictor, pace consistency CV%, GAP, e1RM working tables, muscle recovery ETA, HYROX fade and more) as a transparent PNG straight to your clipboard and paste into Instagram Stories, Reels or chats. In full-screen Studio, use 6 full-canvas frame presets (camera viewfinder, 35mm film, Polaroid instant print, chat thread, Swiss dot poster, magazine cover), 5 analog film filters, free Undo/Redo, and 30 ready-made templates (17 run, 9 strength, 4 hybrid) for free — plus per-part typography and on-device Behind Person cutout in PRO. Import GPX or TCX runs from other apps too, with routes drawn excluding your privacy zones.",
       "k1": "Route",
       "k2": "Splits",
       "k3": "On a photo",
-      "k4": "Sticker",
+      "k4": "Quick Stickers",
       "f1": "Story",
       "f2": "Feed",
       "f3": "Square"
     },
     "fonts": {
-      "title": "22 fonts",
+      "title": "30 fonts",
       "unit": "fonts",
-      "note": "Set per number, unit and label. All under the Open Font License."
+      "note": "All bundled offline under the SIL Open Font License (SIL OFL 1.1), selectable separately for each number, unit and label."
     }
   },
   "watch": {
@@ -278,8 +278,8 @@
   },
   "lib": {
     "label": "Exercise library",
-    "title": "All 1,690 exercises come with a picture and a guide.",
-    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included. 1,166 exercises have mannequin motion demos that shade the muscles they work, for free."
+    "title": "All 1,694 exercises come with a guide and a 3D motion demo.",
+    "body": "Each one covers setup, steps, breathing and precautions. Filter by muscle and equipment, with functional moves like burpees and man makers included. All 1,694 exercises feature dark 3D biomechanical mannequin motion demos that shade primary and secondary muscles, for free."
   },
   "price": {
     "label": "Pricing",
@@ -290,16 +290,16 @@
       "price": "$0",
       "items": [
         "Unlimited workout records",
-        "1,690 exercises with guides, 1,166 motion demos",
+        "1,694 exercises with guides and 1,694 dark 3D motion demos",
         "Recovery map and pain notes",
         "Program builder, today's workout builder",
         "Drop and back-off sets with a set plan, warm-ups added mid-workout",
         "Plate calculator",
         "Device sync and backup files",
-        "Run tracking, pace zones, my courses",
+        "Run tracking, pace zones, my courses, Running Shoe Garage 2.0 (86 shoe models, 1-tap on-device photo cutout, 85% mileage alerts)",
         "11 race formats and your own, result analysis, segment-timed practice 3 times a week",
         "Body composition trend, filling body records from a result sheet photo, cardio fitness tests, Garmin Connect linking",
-        "Share cards, editor layouts, stickers and saving to Photos",
+        "85 borderless & Pro Coaching stickers (255 variants), 1-tap transparent PNG clipboard copy, 6 frame presets, 5 film filters, free Undo/Redo, 30 templates and saving to Photos",
         "Movement assessment tests, results and result cards",
         "Voice coach for lifts and counting reps aloud",
         "Apple Watch, Galaxy Watch and Garmin apps",
@@ -319,10 +319,10 @@
         "Personal 1–15 rep load curve",
         "Weekly coaching report",
         "Unlimited routines and exercises",
-        "Run analysis, structured runs, race-day mode, race strategy, 10K goal pace",
+        "Run analysis, 1-line Track Builder (lanes 1–8) and structured runs, 7-day watch sync, race-day mode, Road Marathon Hub (13 major presets, PacePro splits, fueling timeline), 10K goal pace",
         "Assessment results applied to your plan, video replay",
         "Cardio fitness sessions and 6–8 week blocks",
-        "Pro editing, 22 fonts, my templates"
+        "Per-part typography across 30 SIL OFL fonts, photo color extraction, eyedropper & HEX, Behind Person cutout, pace/grade colored routes, fine photo sliders, layer lock & coordinates, My Templates"
       ]
     },
     "plus": {
@@ -332,13 +332,13 @@
         "Block-periodized program",
         "Daily intensity tuned to readiness",
         "Back-off loads adjusted mid-session",
-        "Deload suggestions",
-        "Weekly sets per muscle",
+        "Reactive deload suggestions",
+        "Weekly sets per muscle (MEV/MRV)",
         "Plan and auto-fill warm-up sets",
         "Nutrition targets that use your body composition",
-        "Weekly plan for strength, circuits and runs",
+        "Integrated weekly plan for strength, circuits and runs",
         "Day-of adjustments from jump readiness, in-set bar speed cues",
-        "Share cards ready from your template when you finish"
+        "Instant Auto-Template share card creation right after finishing a workout or run"
       ]
     },
     "note": "Subscriptions are billed through your Apple or Google account and can be canceled in the store at any time. Prices shown are in US dollars; the price in your store's purchase sheet applies."

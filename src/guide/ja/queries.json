@@ -223,5 +223,8 @@
  "最初のワークアウトの日を決めたい": "start#first-run",
  "声を変えたい": "record#voice-settings",
  "音声ガイドが速すぎる": "record#voice-settings",
- "カウントのテンポを速く": "record#voice-settings"
+ "カウントのテンポを速く": "record#voice-settings",
+ "透過ステッカーをクリップボードにコピー": "sharing#cards",
+ "ランニングシューズの走行距離と寿命": "running#shoes",
+ "シューズの写真の背景を切り抜く": "running#shoes"
 }

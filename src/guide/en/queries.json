@@ -224,5 +224,8 @@
  "pick a day for my first workout": "start#first-run",
  "change the voice": "record#voice-settings",
  "voice coach talks too fast": "record#voice-settings",
- "rep count tempo faster": "record#voice-settings"
+ "rep count tempo faster": "record#voice-settings",
+ "copy transparent sticker to clipboard": "sharing#cards",
+ "track running shoe mileage": "running#shoes",
+ "remove background from running shoe photo": "running#shoes"
 }
