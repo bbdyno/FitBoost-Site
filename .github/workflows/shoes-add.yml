@@ -1,0 +1,73 @@
+name: 러닝화 추가
+
+# 깃허브 웹이나 앱의 Actions > 러닝화 추가 > Run workflow에서 칸을 채우면
+# 목록에 더하고 바로 게시한다. 쓰기 권한이 있는 사람만 돌릴 수 있다.
+on:
+  workflow_dispatch:
+    inputs:
+      brand:
+        description: 브랜드(영문, 예 Nike)
+        required: true
+      model:
+        description: 모델(영문, 예 Pegasus 43)
+        required: true
+      category:
+        description: 종류
+        type: choice
+        options: [daily, tempo, race, trail]
+        required: true
+      korean:
+        description: 한글 검색어(쉼표로 여러 개)
+      released:
+        description: 출시 시점(2027-06 또는 2027)
+      stack:
+        description: 뒤꿈치 밑창 두께 mm(모르면 비움)
+      plate:
+        description: 플레이트
+        type: choice
+        options: [unknown, none, carbon, nylon, other]
+        default: unknown
+      source:
+        description: 근거 주소(https)
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: shoes-add
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 목록에 더하기
+        env:
+          BRAND: ${{ inputs.brand }}
+          MODEL: ${{ inputs.model }}
+          CATEGORY: ${{ inputs.category }}
+          KOREAN: ${{ inputs.korean }}
+          RELEASED: ${{ inputs.released }}
+          STACK: ${{ inputs.stack }}
+          PLATE: ${{ inputs.plate }}
+          SOURCE: ${{ inputs.source }}
+        run: |
+          python3 tools/shoes.py add --brand="$BRAND" --model="$MODEL" \
+            --category="$CATEGORY" --korean="$KOREAN" --released="$RELEASED" \
+            --stack="$STACK" --plate="$PLATE" --source="$SOURCE"
+      - name: 올리고 게시하기
+        env:
+          BRAND: ${{ inputs.brand }}
+          MODEL: ${{ inputs.model }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "러닝화 추가: $BRAND $MODEL" docs/shoes/catalog.json
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # 액션이 올린 커밋은 페이지 게시를 부르지 않아 직접 부른다.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

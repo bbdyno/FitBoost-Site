@@ -1,0 +1,17 @@
+name: 러닝화 목록 검사
+
+on:
+  push:
+    paths: ["docs/shoes/**", "tools/shoes.py"]
+  pull_request:
+    paths: ["docs/shoes/**", "tools/shoes.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/shoes.py check
