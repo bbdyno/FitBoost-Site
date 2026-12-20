@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "aliases": {},
   "palettes": {
     "neutral": [["Studio White", "#F4F6F8", "#3E7BFA"], ["Ekiden Volt", "#D9FF38", "#FF5A1F"], ["Sunrise Coral", "#FF5232", "#FFD43B"], ["Stealth Black", "#1E2126", "#9EA6B2"]],
@@ -31,6 +31,7 @@
     {"id": "nike_downshifter_14", "brand": "Nike", "model": "Downshifter 14", "korean": ["다운시프터 14"], "category": "daily", "silhouette": "daily_trainer", "stackMm": 34, "plate": "none", "palette": "nikeDaily", "seenOn": "2026-05", "source": "https://runrepeat.com/nike-downshifter-14"},
     {"id": "nike_acg_pegasus_trail", "brand": "Nike", "model": "ACG Pegasus Trail", "korean": ["ACG 페가수스 트레일"], "category": "trail", "silhouette": "trail_lug", "plate": "none", "palette": "nikeTrail", "releasedOn": "2026-04", "source": "https://runrepeat.com/nike-acg-pegasus-trail"},
     {"id": "nike_acg_zegama_trail", "brand": "Nike", "model": "ACG Zegama Trail", "korean": ["ACG 제가마", "ACG 제가마 트레일"], "category": "trail", "silhouette": "trail_lug", "stackMm": 38, "plate": "none", "palette": "nikeTrail", "releasedOn": "2026-04", "source": "https://runrepeat.com/nike-acg-zegama-trail"},
+    {"id": "nike_pegasus_42", "brand": "Nike", "model": "Pegasus 42", "korean": ["페가수스 42", "페가42"], "category": "daily", "silhouette": "daily_trainer", "maxKm": 750, "stackMm": 37, "plate": "none", "palette": "nikeDaily", "releasedOn": "2026-04", "source": "https://runrepeat.com/nike-pegasus-42"},
     {"id": "nike_winflo_12", "brand": "Nike", "model": "Winflo 12", "korean": ["윈플로 12"], "category": "daily", "silhouette": "daily_trainer", "maxKm": 700, "stackMm": 40, "plate": "none", "palette": "nikeDaily", "releasedOn": "2026-03", "source": "https://runrepeat.com/nike-winflo-12"},
     {"id": "nike_structure_plus", "brand": "Nike", "model": "Structure Plus", "korean": ["스트럭처 플러스", "스트럭쳐 플러스"], "category": "daily", "silhouette": "max_cushion", "stackMm": 42, "plate": "none", "palette": "nikeDaily", "releasedOn": "2026-02", "source": "https://believeintherun.com/shoe-reviews/nike-structure-plus-review/"},
     {"id": "nike_acg_ultrafly_trail", "brand": "Nike", "model": "ACG Ultrafly Trail", "korean": ["ACG 울트라플라이", "ACG 울트라플라이 트레일"], "category": "trail", "silhouette": "trail_lug", "stackMm": 38, "plate": "carbon", "palette": "nikeTrail", "releasedOn": "2026", "source": "https://runrepeat.com/nike-acg-ultrafly-trail"},
