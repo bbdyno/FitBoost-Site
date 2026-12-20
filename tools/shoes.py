@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import unicodedata
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -217,6 +218,8 @@ def add(data, args):
         shoe["plate"] = args.plate
     if args.released:
         shoe["releasedOn"] = args.released.strip()
+    else:  # 출시 시점을 모르면 더한 달을 적어 목록 위쪽에 보이게 한다.
+        shoe["seenOn"] = date.today().strftime("%Y-%m")
     if args.source:
         shoe["source"] = args.source.strip()
     data["shoes"].append(shoe)
