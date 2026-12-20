@@ -39,7 +39,7 @@ ALL_SILHOUETTES = {*SILHOUETTES.values(), "super_trainer", "max_cushion"}
 PLATES = ("carbon", "nylon", "other", "none")
 KEYS = (
     "id", "brand", "model", "korean", "category", "silhouette", "maxKm",
-    "stackMm", "plate", "palette", "releasedOn", "source",
+    "stackMm", "plate", "palette", "releasedOn", "seenOn", "source",
 )
 HANGUL = re.compile("[ㄱ-ㆎ가-힣]")
 DATE = re.compile(r"20\d\d(-(0[1-9]|1[0-2]))?")
@@ -59,7 +59,9 @@ def ordered(data):
         shoe
         for group in groups.values()
         for shoe in sorted(
-            group, key=lambda s: s.get("releasedOn") or "", reverse=True
+            group,
+            key=lambda s: s.get("releasedOn") or s.get("seenOn") or "",
+            reverse=True,
         )
     ]
 
@@ -88,7 +90,8 @@ def dump(data):
 
 
 def name_key(shoe):
-    return re.sub(r"[\W_]+", "", (shoe["brand"] + shoe["model"]).lower())
+    name = f"{shoe['brand']} {shoe['model']}".lower().replace("+", " plus")
+    return re.sub(r"[\W_]+", "", name)
 
 
 def problems(data):
@@ -152,9 +155,9 @@ def problems(data):
                 isinstance(value, (int, float)) and low <= value <= high
             ):
                 bad(f"{key}는 {low}~{high}")
-        released = shoe.get("releasedOn")
-        if released is not None and not DATE.fullmatch(str(released)):
-            bad("releasedOn은 2026-04 또는 2026처럼 적는다")
+        for key in ("releasedOn", "seenOn"):
+            if shoe.get(key) is not None and not DATE.fullmatch(str(shoe[key])):
+                bad(f"{key}은 2026-04 또는 2026처럼 적는다")
         source = shoe.get("source")
         if source is not None and not str(source).startswith("https://"):
             bad("source는 https 주소")
