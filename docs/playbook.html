@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitBoost | 12-Week Training Sheet &amp; Pace Courses</title>
+<meta name="description" content="Put in one working set and a 5K time to get four to twelve weeks of working weights, weekly set ranges, and pace courses that open in FitBoost.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FitBoost - 12-Week Training Sheet &amp; Pace Courses">
+<meta property="og:description" content="Enter one recent set and a 5K time. Get median 1RM loads, weekly set ranges, and pace courses that open straight in FitBoost.">
+<meta property="og:url" content="https://bbdyno.github.io/FitBoost-Site/playbook.html">
+<meta property="og:image" content="https://bbdyno.github.io/FitBoost-Site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#EDEDE8">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.pb-hero { padding: 64px 0 40px; }
+.pb-title { font-size: clamp(36px, 5.4vw, 66px); max-width: 13.5em; line-height: 1.05; letter-spacing: -0.035em; }
+.pb-grid { display: grid; grid-template-columns: 1fr 1.28fr; gap: 24px; margin: 24px 0 56px; align-items: start; }
+@media (max-width: 860px) { .pb-grid { grid-template-columns: 1fr; } }
+.pb-card { background: var(--white); border-radius: var(--r); padding: clamp(22px, 3.2vw, 36px); box-shadow: 0 0 0 1px var(--line); }
+.pb-card--dark { background: var(--ink); color: #F4F4F2; box-shadow: none; }
+.pb-card h2 { font-size: clamp(24px, 2.6vw, 30px); max-width: none; margin-bottom: 8px; letter-spacing: -0.025em; }
+.pb-sub { margin: 0 0 22px; font-size: 16px; color: var(--mute); line-height: 1.6; }
+.pb-card--dark .pb-sub { color: var(--mute-d); }
+.pb-field { margin-bottom: 18px; }
+.pb-field label { display: block; font-size: 14px; font-weight: 600; color: var(--mute); margin-bottom: 7px; }
+.pb-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.pb-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pb-input, .pb-select {
+  width: 100%; padding: 11px 13px; font: inherit; font-size: 16px; font-weight: 600;
+  border-radius: 14px; border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.pb-seg { display: inline-flex; background: var(--paper); border-radius: 99px; padding: 3px; gap: 2px; }
+.pb-seg button {
+  border: 0; background: transparent; padding: 6px 15px; border-radius: 99px;
+  font-size: 14px; font-weight: 700; cursor: pointer; color: var(--mute);
+}
+.pb-seg button[aria-pressed="true"] { background: var(--ink); color: #F4F4F2; }
+.pb-stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 18px 0 26px; }
+.pb-stat { background: var(--paper); border-radius: 18px; padding: 14px 16px; font-variant-numeric: tabular-nums; }
+.pb-stat span { display: block; font-size: 13px; font-weight: 600; color: var(--mute); }
+.pb-stat strong { display: block; font-size: 25px; font-weight: 800; letter-spacing: -0.03em; margin-top: 3px; }
+.pb-table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; margin-top: 10px; }
+.pb-table th { text-align: left; font-size: 13px; font-weight: 600; color: var(--mute); padding: 9px 8px; border-bottom: 1px solid var(--line); }
+.pb-table td { padding: 11px 8px; border-bottom: 1px solid var(--line); font-weight: 500; }
+.pb-table td:first-child { font-weight: 700; }
+.pb-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  text-decoration: none; border: 0; cursor: pointer; font-size: 15px; font-weight: 700;
+  padding: 13px 22px; border-radius: 99px; background: var(--ink); color: #F4F4F2;
+}
+.pb-btn--lime { background: var(--lime); color: var(--ink); }
+.pb-btn--ghost { background: var(--paper); color: var(--ink); box-shadow: 0 0 0 1px var(--line); }
+.pb-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.pb-courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 22px; }
+.pb-course-item { background: var(--ink-2); border: 1px solid var(--line-d); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+.pb-course-item h3 { color: #F4F4F2; font-size: 18px; margin-bottom: 6px; }
+.pb-course-item p { margin: 0 0 18px; font-size: 14px; color: var(--mute-d); line-height: 1.55; }
+.pb-ebook-box { margin: 40px 0 72px; display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; align-items: start; }
+@media (max-width: 860px) { .pb-ebook-box { grid-template-columns: 1fr; } }
+.pb-list { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); }
+.pb-list li { padding: 11px 0; font-size: 15px; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+.pb-note { font-size: 13px; color: var(--mute); margin-top: 14px; line-height: 1.55; }
+@media print {
+  .nav, .no-print, .foot { display: none !important; }
+  body { background: #FFF; font-size: 13px; }
+  .pb-grid { grid-template-columns: 1fr; }
+  .pb-card { box-shadow: none; border: 1px solid #DDD; page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="en/" aria-label="FitBoost">
+      <img src="assets/icon.webp" alt="" width="30" height="30">
+      <span>FitBoost</span>
+    </a>
+    <nav class="nav__links" aria-label="Page sections">
+      <a href="#calculator">Weights</a>
+      <a href="#courses">Courses</a>
+      <a href="#full-sheet">12-week sheet</a>
+      <a href="en/">About the app</a>
+    </nav>
+    <a class="nav__cta" id="top-store-cta" href="go.html?c=tt-playbook">Download</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="pb-hero">
+    <p class="label">Training sheet</p>
+    <h1 class="pb-title">Enter one set. Get four weeks of working weights.</h1>
+    <p class="lede">Put in a recent working set for bench, squat and deadlift, plus a 5K time. This page takes the median of Epley, Brzycki and Lombardi, rounds loads to real plates, and builds pace courses you can open straight in FitBoost. Nothing leaves your browser.</p>
+  </section>
+
+  <section class="pb-grid" id="calculator">
+    <div class="pb-card no-print">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+        <h2>Recent numbers</h2>
+        <div class="pb-seg" role="group" aria-label="Weight unit">
+          <button type="button" id="u-lb" aria-pressed="true">lb</button>
+          <button type="button" id="u-kg" aria-pressed="false">kg</button>
+        </div>
+      </div>
+      <p class="pb-sub">RIR is how many reps you still had left when you racked the bar.</p>
+
+      <div class="pb-field">
+        <label for="in-goal">Weekly focus</label>
+        <select class="pb-select" id="in-goal">
+          <option value="hypertrophy">Four-day upper and lower</option>
+          <option value="hybrid">Lifting and marathon build</option>
+          <option value="hyrox">Hybrid race and threshold runs</option>
+        </select>
+      </div>
+
+      <div class="pb-field">
+        <label>Bench press (weight, reps, RIR left)</label>
+        <div class="pb-row">
+          <input class="pb-input" id="b-w" type="number" value="185" min="20" max="1000" step="2.5" aria-label="Bench weight">
+          <input class="pb-input" id="b-r" type="number" value="6" min="1" max="15" step="1" aria-label="Bench reps">
+          <input class="pb-input" id="b-rir" type="number" value="2" min="0" max="5" step="1" aria-label="Bench RIR">
+        </div>
+      </div>
+
+      <div class="pb-field">
+        <label>Barbell squat (weight, reps, RIR left)</label>
+        <div class="pb-row">
+          <input class="pb-input" id="s-w" type="number" value="245" min="20" max="1200" step="5" aria-label="Squat weight">
+          <input class="pb-input" id="s-r" type="number" value="5" min="1" max="15" step="1" aria-label="Squat reps">
+          <input class="pb-input" id="s-rir" type="number" value="2" min="0" max="5" step="1" aria-label="Squat RIR">
+        </div>
+      </div>
+
+      <div class="pb-field">
+        <label>Deadlift (weight, reps, RIR left)</label>
+        <div class="pb-row">
+          <input class="pb-input" id="d-w" type="number" value="315" min="20" max="1400" step="5" aria-label="Deadlift weight">
+          <input class="pb-input" id="d-r" type="number" value="5" min="1" max="15" step="1" aria-label="Deadlift reps">
+          <input class="pb-input" id="d-rir" type="number" value="2" min="0" max="5" step="1" aria-label="Deadlift RIR">
+        </div>
+      </div>
+
+      <div class="pb-field" style="margin-bottom:0;">
+        <label>5K time (minutes and seconds)</label>
+        <div class="pb-row-2">
+          <input class="pb-input" id="run-m" type="number" value="23" min="12" max="55" step="1" aria-label="5K minutes">
+          <input class="pb-input" id="run-s" type="number" value="30" min="0" max="59" step="5" aria-label="5K seconds">
+        </div>
+      </div>
+    </div>
+
+    <div class="pb-card" id="playbook-sheet">
+      <h2 id="out-heading">Weeks 1 to 4</h2>
+      <p class="pb-sub" id="out-summary">Estimated 1RM and starting working weights rounded to standard plates.</p>
+
+      <div class="pb-stat-strip">
+        <div class="pb-stat"><span>Bench 1RM</span><strong id="st-bench">-</strong></div>
+        <div class="pb-stat"><span>Squat 1RM</span><strong id="st-squat">-</strong></div>
+        <div class="pb-stat"><span>Deadlift 1RM</span><strong id="st-dead">-</strong></div>
+        <div class="pb-stat"><span>Threshold pace</span><strong id="st-pace">-</strong></div>
+      </div>
+
+      <h3>Working weights</h3>
+      <table class="pb-table" aria-label="Weekly load table">
+        <thead>
+          <tr>
+            <th>Week</th>
+            <th>Effort</th>
+            <th>Bench (3-4x8)</th>
+            <th>Squat (3-4x6)</th>
+            <th>Deadlift (3x5)</th>
+          </tr>
+        </thead>
+        <tbody id="out-weeks"></tbody>
+      </table>
+
+      <h3 style="margin-top:24px;">Weekly sets per muscle group</h3>
+      <table class="pb-table" aria-label="Weekly set volume">
+        <thead>
+          <tr>
+            <th>Group</th>
+            <th>Week 1</th>
+            <th>Week 2</th>
+            <th>Week 3</th>
+            <th>Week 4</th>
+          </tr>
+        </thead>
+        <tbody id="out-vol"></tbody>
+      </table>
+
+      <div class="pb-actions no-print">
+        <a class="pb-btn pb-btn--lime" id="btn-open-app" href="go.html?c=tt-playbook">Get FitBoost (free)</a>
+        <a class="pb-btn pb-btn--ghost" href="fitboost://open/routine">Open routines</a>
+        <a class="pb-btn pb-btn--ghost" href="fitboost://open/recovery">Recovery map</a>
+        <button type="button" class="pb-btn pb-btn--ghost" id="btn-print">Print / save PDF</button>
+      </div>
+      <p class="pb-note">In the app, workout records stay free with no cap. PRO adjusts next week's weights from what you actually lifted.</p>
+    </div>
+  </section>
+
+  <section class="pb-card pb-card--dark no-print" id="courses">
+    <p class="label">Pace courses</p>
+    <h2>Courses paced to your 5K</h2>
+    <p class="pb-sub">Each link carries the route and your <strong id="course-pace-label" style="color:#FFF;">4:42/km</strong> splits after the <code>#</code> in the address, with no server or login. Open one on your phone to run against your target pace in FitBoost.</p>
+    <div class="pb-courses" id="course-cards"></div>
+  </section>
+
+  <section class="pb-card pb-ebook-box no-print" id="full-sheet">
+    <div>
+      <p class="label">12-week sheet</p>
+      <h2>Need weeks 5 through 12 as well?</h2>
+      <p class="pb-sub" style="margin-top:8px;">Unlocks the strength and peaking blocks right on this table so you can print the whole twelve-week cycle on a single sheet, or keep a copy in your inbox so you are not stuck inside an in-app browser.</p>
+      <ul class="pb-list">
+        <li>Weeks 5 to 8 strength block and weeks 9 to 12 peaking and taper loads</li>
+        <li>Phone camera movement check notes for left-right shoulder and hip differences</li>
+        <li>Leg-day and threshold-run spacing rules so heavy squats don't wreck your long run</li>
+      </ul>
+    </div>
+    <div class="pb-card" style="background:var(--paper);box-shadow:none;">
+      <h3>Open all 12 weeks</h3>
+      <p class="pb-sub" style="margin-top:6px;margin-bottom:16px;">Enter your email to expand weeks 5 to 12 below and save a clean PDF copy.</p>
+      <form id="lead-form">
+        <div class="pb-field">
+          <label for="lead-email">Email address</label>
+          <input class="pb-input" style="background:var(--white);" id="lead-email" type="email" placeholder="you@example.com" required>
+        </div>
+        <button type="submit" class="pb-btn" style="width:100%;">Show weeks 5 to 12</button>
+      </form>
+      <div id="lead-confirm" style="display:none;margin-top:14px;padding:14px;border-radius:14px;background:var(--white);font-size:14px;">
+        Weeks 5 to 12 are now added to the table above. <button type="button" id="unlock-print" style="background:none;border:0;text-decoration:underline;font-weight:700;cursor:pointer;padding:0;">Print or save as PDF</button>, or <a id="checkout-link" href="go.html?c=tt-playbook-vault" style="font-weight:700;">get FitBoost on your phone</a>.
+      </div>
+      <p class="pb-note" style="margin-bottom:0;">No account is needed to use FitBoost on iOS, Android or Garmin.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <img src="assets/icon.webp" alt="" width="28" height="28">
+      <p>The workout log that picks your next weight</p>
+    </div>
+    <nav class="foot__links" aria-label="Site links">
+      <a href="en/guide/">Guide</a>
+      <a href="en/support.html">Support</a>
+      <a href="en/privacy.html">Privacy Policy</a>
+      <a href="en/terms.html">Terms of Use</a>
+    </nav>
+    <p class="foot__copy">&copy; 2026 FitBoost</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var CONFIG = {
+    checkoutUrl: '',
+    formEndpoint: ''
+  };
+
+  var rawC = new URLSearchParams(location.search).get('c') || 'tt-playbook';
+  var campaign = rawC.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'tt-playbook';
+  var storeHref = 'go.html?c=' + encodeURIComponent(campaign);
+  document.getElementById('top-store-cta').href = storeHref;
+  document.getElementById('btn-open-app').href = storeHref;
+  document.getElementById('checkout-link').href = CONFIG.checkoutUrl || storeHref;
+
+  var unit = 'lb';
+  var fullUnlocked = false;
+
+  function snapLoad(val, u) {
+    var step = u === 'lb' ? 5 : 2.5;
+    return Math.max(step, Math.round(val / step) * step);
+  }
+
+  function calcMedian1RM(weight, reps, rir) {
+    var eff = Math.min(20, Math.max(1, reps + rir));
+    if (eff === 1) return weight;
+    var epley = weight * (1 + eff / 30);
+    var brzycki = eff < 36 ? weight * (36 / (37 - eff)) : epley;
+    var lombardi = weight * Math.pow(eff, 0.10);
+    var arr = [epley, brzycki, lombardi].sort(function (a, b) { return a - b; });
+    return arr[1];
+  }
+
+  function encodeSigned(num) {
+    var s = num < 0 ? ~(num << 1) : (num << 1);
+    var out = '';
+    while (s >= 0x20) {
+      out += String.fromCharCode((0x20 | (s & 0x1f)) + 63);
+      s >>>= 5;
+    }
+    out += String.fromCharCode(s + 63);
+    return out;
+  }
+
+  function encodePolyline(points) {
+    var prevLat = 0, prevLon = 0, res = '';
+    for (var i = 0; i < points.length; i++) {
+      var lat = Math.round(points[i][0] * 1e5);
+      var lon = Math.round(points[i][1] * 1e5);
+      res += encodeSigned(lat - prevLat) + encodeSigned(lon - prevLon);
+      prevLat = lat;
+      prevLon = lon;
+    }
+    return res;
+  }
+
+  function toBase64Url(obj) {
+    var bytes = new TextEncoder().encode(JSON.stringify(obj));
+    var bin = '';
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function buildLoopPoints(centerLat, centerLon, radiusLat, radiusLon, steps) {
+    var pts = [];
+    for (var i = 0; i <= steps; i++) {
+      var ang = (2 * Math.PI * i) / steps;
+      pts.push([
+        +(centerLat + radiusLat * Math.sin(ang)).toFixed(5),
+        +(centerLon + radiusLon * Math.cos(ang)).toFixed(5)
+      ]);
+    }
+    return pts;
+  }
+
+  function formatPace(secPerKm) {
+    var m = Math.floor(secPerKm / 60);
+    var s = Math.round(secPerKm % 60);
+    if (s === 60) { m += 1; s = 0; }
+    return m + ':' + (s < 10 ? '0' : '') + s + '/km';
+  }
+
+  function updateAll() {
+    var bw = parseFloat(document.getElementById('b-w').value) || 135;
+    var br = parseInt(document.getElementById('b-r').value, 10) || 5;
+    var brir = parseInt(document.getElementById('b-rir').value, 10) || 0;
+
+    var sw = parseFloat(document.getElementById('s-w').value) || 185;
+    var sr = parseInt(document.getElementById('s-r').value, 10) || 5;
+    var srir = parseInt(document.getElementById('s-rir').value, 10) || 0;
+
+    var dw = parseFloat(document.getElementById('d-w').value) || 225;
+    var dr = parseInt(document.getElementById('d-r').value, 10) || 5;
+    var drir = parseInt(document.getElementById('d-rir').value, 10) || 0;
+
+    var rm = parseInt(document.getElementById('run-m').value, 10) || 24;
+    var rs = parseInt(document.getElementById('run-s').value, 10) || 0;
+    var goal = document.getElementById('in-goal').value;
+
+    var b1 = calcMedian1RM(bw, br, brir);
+    var s1 = calcMedian1RM(sw, sr, srir);
+    var d1 = calcMedian1RM(dw, dr, drir);
+    var fiveKSec = Math.max(720, rm * 60 + rs);
+    var pacePerKm = fiveKSec / 5.0;
+
+    document.getElementById('st-bench').textContent = Math.round(b1) + ' ' + unit;
+    document.getElementById('st-squat').textContent = Math.round(s1) + ' ' + unit;
+    document.getElementById('st-dead').textContent = Math.round(d1) + ' ' + unit;
+    document.getElementById('st-pace').textContent = formatPace(pacePerKm * 1.04);
+    document.getElementById('course-pace-label').textContent = formatPace(pacePerKm);
+
+    var weeks = [
+      { w: 'Week 1', rir: '3 RIR', bp: 0.72, sp: 0.74, dp: 0.75 },
+      { w: 'Week 2', rir: '2 RIR', bp: 0.75, sp: 0.77, dp: 0.78 },
+      { w: 'Week 3', rir: '1 RIR', bp: 0.78, sp: 0.80, dp: 0.82 },
+      { w: 'Week 4 (deload)', rir: '4 RIR', bp: 0.65, sp: 0.67, dp: 0.68 }
+    ];
+    if (fullUnlocked) {
+      weeks = weeks.concat([
+        { w: 'Week 5', rir: '2 RIR (x5)', bp: 0.81, sp: 0.83, dp: 0.84 },
+        { w: 'Week 6', rir: '2 RIR (x5)', bp: 0.83, sp: 0.85, dp: 0.86 },
+        { w: 'Week 7', rir: '1 RIR (x4)', bp: 0.86, sp: 0.88, dp: 0.89 },
+        { w: 'Week 8 (deload)', rir: '4 RIR', bp: 0.68, sp: 0.70, dp: 0.70 },
+        { w: 'Week 9', rir: '2 RIR (x3)', bp: 0.88, sp: 0.89, dp: 0.90 },
+        { w: 'Week 10', rir: '1 RIR (x3)', bp: 0.90, sp: 0.92, dp: 0.92 },
+        { w: 'Week 11', rir: '0-1 RIR', bp: 0.93, sp: 0.95, dp: 0.95 },
+        { w: 'Week 12 (taper)', rir: '3-4 RIR', bp: 0.72, sp: 0.72, dp: 0.72 }
+      ]);
+      document.getElementById('out-heading').textContent = 'Weeks 1 to 12';
+    }
+
+    var tbody = document.getElementById('out-weeks');
+    tbody.innerHTML = weeks.map(function (row) {
+      return '<tr><td>' + row.w + '</td><td>' + row.rir + '</td><td>' +
+        snapLoad(b1 * row.bp, unit) + ' ' + unit + '</td><td>' +
+        snapLoad(s1 * row.sp, unit) + ' ' + unit + '</td><td>' +
+        snapLoad(d1 * row.dp, unit) + ' ' + unit + '</td></tr>';
+    }).join('');
+
+    var volPresets = {
+      hypertrophy: [
+        ['Chest and front delts', '10 sets', '13 sets', '16 sets', '8 sets'],
+        ['Back and rear delts', '12 sets', '15 sets', '18 sets', '9 sets'],
+        ['Quads and glutes', '10 sets', '12 sets', '15 sets', '7 sets'],
+        ['Hamstrings and arms', '8 sets', '11 sets', '14 sets', '6 sets']
+      ],
+      hybrid: [
+        ['Quads and glutes', '6 sets', '8 sets', '10 sets', '5 sets'],
+        ['Upper push and pull', '10 sets', '12 sets', '14 sets', '7 sets'],
+        ['Posterior chain', '6 sets', '8 sets', '9 sets', '4 sets'],
+        ['Runs (easy day after legs)', '3 runs', '4 runs', '4 runs + long', '3 easy']
+      ],
+      hyrox: [
+        ['Squat and sled push', '8 sets', '10 sets', '12 sets', '6 sets'],
+        ['Pulling, erg and carries', '10 sets', '12 sets', '14 sets', '7 sets'],
+        ['1 km repeats under fatigue', '4 x 1 km', '6 x 1 km', '8 x 1 km', '3 x 1 km'],
+        ['Shoulders and wall balls', '8 sets', '10 sets', '13 sets', '6 sets']
+      ]
+    };
+    document.getElementById('out-vol').innerHTML = volPresets[goal].map(function (r) {
+      return '<tr><td>' + r[0] + '</td><td>' + r[1] + '</td><td>' + r[2] + '</td><td>' + r[3] + '</td><td>' + r[4] + '</td></tr>';
+    }).join('');
+
+    var courseSpecs = [
+      {
+        title: 'Central Park 5K loop',
+        desc: 'Reservoir loop with 1 km splits set to ' + formatPace(pacePerKm) + '.',
+        pts: buildLoopPoints(40.78509, -73.96128, 0.00715, 0.00940, 40),
+        hunds: 50,
+        mult: 1.0
+      },
+      {
+        title: '1 km race repeat loop',
+        desc: '1,000 m loop set to ' + formatPace(pacePerKm * 0.98) + ' for compromised running.',
+        pts: buildLoopPoints(51.50810, -0.02820, 0.00143, 0.00188, 24),
+        hunds: 10,
+        mult: 0.98
+      },
+      {
+        title: 'Riverfront 10K threshold',
+        desc: 'Flat 10 km loop set to ' + formatPace(pacePerKm * 1.06) + ' threshold effort.',
+        pts: buildLoopPoints(42.35510, -71.07650, 0.01430, 0.01880, 56),
+        hunds: 100,
+        mult: 1.06
+      }
+    ];
+
+    document.getElementById('course-cards').innerHTML = courseSpecs.map(function (c) {
+      var rec = [];
+      var stepSec = (pacePerKm * c.mult) / 10.0;
+      for (var i = 1; i <= c.hunds; i++) rec.push(Math.round(i * stepSec));
+      var hash = toBase64Url({ n: c.title, l: encodePolyline(c.pts), r: rec });
+      return '<div class="pb-course-item">' +
+        '<div><h3>' + c.title + '</h3><p>' + c.desc + '</p></div>' +
+        '<a class="pb-btn pb-btn--lime" style="width:100%;font-size:14px;padding:10px 16px;" href="course.html#' + hash + '">Open course</a>' +
+        '</div>';
+    }).join('');
+  }
+
+  function convertInputs(fromU, toU) {
+    if (fromU === toU) return;
+    var factor = toU === 'kg' ? 0.45359237 : 2.20462262;
+    ['b-w', 's-w', 'd-w'].forEach(function (id) {
+      var el = document.getElementById(id);
+      var v = parseFloat(el.value) || 100;
+      el.value = snapLoad(v * factor, toU);
+    });
+  }
+
+  document.getElementById('u-lb').addEventListener('click', function () {
+    convertInputs(unit, 'lb');
+    unit = 'lb';
+    this.setAttribute('aria-pressed', 'true');
+    document.getElementById('u-kg').setAttribute('aria-pressed', 'false');
+    updateAll();
+  });
+  document.getElementById('u-kg').addEventListener('click', function () {
+    convertInputs(unit, 'kg');
+    unit = 'kg';
+    this.setAttribute('aria-pressed', 'true');
+    document.getElementById('u-lb').setAttribute('aria-pressed', 'false');
+    updateAll();
+  });
+
+  ['in-goal', 'b-w', 'b-r', 'b-rir', 's-w', 's-r', 's-rir', 'd-w', 'd-r', 'd-rir', 'run-m', 'run-s'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', updateAll);
+    document.getElementById(id).addEventListener('change', updateAll);
+  });
+
+  document.getElementById('btn-print').addEventListener('click', function () { window.print(); });
+  document.getElementById('unlock-print').addEventListener('click', function () { window.print(); });
+
+  document.getElementById('lead-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = document.getElementById('lead-email').value.trim();
+    if (!email) return;
+    fullUnlocked = true;
+    updateAll();
+    document.getElementById('lead-confirm').style.display = 'block';
+    if (CONFIG.formEndpoint) {
+      try {
+        fetch(CONFIG.formEndpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: email, campaign: campaign })
+        });
+      } catch (err) {}
+    }
+    if (CONFIG.checkoutUrl) {
+      window.open(CONFIG.checkoutUrl, '_blank', 'noopener');
+    }
+  });
+
+  updateAll();
+})();
+</script>
+</body>
+</html>
