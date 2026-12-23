@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "busan",
+  "gyms": [
+    {
+      "id": "kr_busan_healthboy_seomyeon",
+      "region": "busan",
+      "name": "HealthBoy Gym Seomyeon",
+      "ko": "헬스보이짐 서면점",
+      "district": "Busanjin-gu, Busan",
+      "districtKo": "부산 부산진구 부전동",
+      "aliases": [
+        "서면역",
+        "전포"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_able_haeundae",
+      "region": "busan",
+      "name": "Able Gym Haeundae",
+      "ko": "에이블짐 해운대점",
+      "district": "Haeundae-gu, Busan",
+      "districtKo": "부산 해운대구 우동",
+      "aliases": [
+        "해운대역",
+        "마린시티"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_gymboxx_pnu",
+      "region": "busan",
+      "name": "Gymboxx PNU",
+      "ko": "짐박스 부산대점",
+      "district": "Geumjeong-gu, Busan",
+      "districtKo": "부산 금정구 장전동",
+      "aliases": [
+        "부산대역",
+        "장전"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_spoany_centum",
+      "region": "busan",
+      "name": "SpoAny Centum City",
+      "ko": "스포애니 센텀시티점",
+      "district": "Haeundae-gu, Busan",
+      "districtKo": "부산 해운대구 우동",
+      "aliases": [
+        "센텀시티역",
+        "벡스코"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_bodychannel_hadan",
+      "region": "busan",
+      "name": "BodyChannel Hadan",
+      "ko": "바디채널 하단점",
+      "district": "Saha-gu, Busan",
+      "districtKo": "부산 사하구 하단동",
+      "aliases": [
+        "하단역",
+        "동아대"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_goto_gwangan",
+      "region": "busan",
+      "name": "GOTO Fitness Gwangalli",
+      "ko": "고투피트니스 광안리점",
+      "district": "Suyeong-gu, Busan",
+      "districtKo": "부산 수영구 광안동",
+      "aliases": [
+        "광안역",
+        "수영"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hoist",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_sajik_public",
+      "region": "busan",
+      "name": "Busan Sajik National Sports Center",
+      "ko": "부산 사직실내체육관 국민체육센터",
+      "district": "Dongnae-gu, Busan",
+      "districtKo": "부산 동래구 사직동",
+      "aliases": [
+        "사직역",
+        "동래"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_yeongdo_public",
+      "region": "busan",
+      "name": "Yeongdo National Sports Center",
+      "ko": "영도구 국민체육센터",
+      "district": "Yeongdo-gu, Busan",
+      "districtKo": "부산 영도구 동삼동",
+      "aliases": [
+        "영도",
+        "태종대"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_signiel_fitness",
+      "region": "busan",
+      "name": "Signiel Busan Fitness",
+      "ko": "시그니엘 부산 피트니스",
+      "district": "Haeundae-gu, Busan",
+      "districtKo": "부산 해운대구 중동",
+      "aliases": [
+        "엘시티",
+        "해운대"
+      ],
+      "preset": "hotel_gym",
+      "brands": [
+        "technogym",
+        "life_fitness"
+      ],
+      "smithBarKg": 10,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_busan_crossfit_seomyeon",
+      "region": "busan",
+      "name": "CrossFit Seomyeon",
+      "ko": "크로스핏 서면",
+      "district": "Busanjin-gu, Busan",
+      "districtKo": "부산 부산진구 전포동",
+      "aliases": [
+        "전포역",
+        "서면"
+      ],
+      "preset": "crossfit_box",
+      "brands": [
+        "concept2",
+        "strength_life"
+      ],
+      "smithBarKg": 20,
+      "source": "public_directory"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "jeonnamGwangju",
+  "gyms": [
+    {
+      "id": "kr_jngj_healthboy_sangmu",
+      "region": "jeonnamGwangju",
+      "name": "HealthBoy Gym Gwangju Sangmu",
+      "ko": "헬스보이짐 광주상무점",
+      "district": "Seo-gu, Gwangju",
+      "districtKo": "광주 서구 치평동",
+      "aliases": [
+        "상무지구",
+        "운천역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jngj_able_suwan",
+      "region": "jeonnamGwangju",
+      "name": "Able Gym Gwangju Suwan",
+      "ko": "에이블짐 광주수완점",
+      "district": "Gwangsan-gu, Gwangju",
+      "districtKo": "광주 광산구 수완동",
+      "aliases": [
+        "수완지구",
+        "첨단지구"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jngj_gwangju_yeomju_public",
+      "region": "jeonnamGwangju",
+      "name": "Gwangju Yeomju National Sports Center",
+      "ko": "광주 염주종합체육관 국민체육센터",
+      "district": "Seo-gu, Gwangju",
+      "districtKo": "광주 서구 금호동",
+      "aliases": [
+        "월드컵경기장",
+        "금호지구"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jngj_suncheon_public",
+      "region": "jeonnamGwangju",
+      "name": "Suncheon Palma National Sports Center",
+      "ko": "순천 팔마국민체육센터",
+      "district": "Suncheon, Jeonnam",
+      "districtKo": "전남 순천시 연향동",
+      "aliases": [
+        "순천역",
+        "조례동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jngj_yeosu_jinnam_public",
+      "region": "jeonnamGwangju",
+      "name": "Yeosu Jinnam National Sports Center",
+      "ko": "여수 진남체육관 국민체육센터",
+      "district": "Yeosu, Jeonnam",
+      "districtKo": "전남 여수시 오림동",
+      "aliases": [
+        "여수엑스포",
+        "여서동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jngj_mokpo_hadang",
+      "region": "jeonnamGwangju",
+      "name": "BodyChannel Mokpo Hadang",
+      "ko": "바디채널 목포하당점",
+      "district": "Mokpo, Jeonnam",
+      "districtKo": "전남 목포시 상동",
+      "aliases": [
+        "평화광장",
+        "하당"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

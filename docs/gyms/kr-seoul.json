@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "seoul",
+  "gyms": [
+    {
+      "id": "kr_seoul_able_yeoksam",
+      "region": "seoul",
+      "name": "Able Gym Yeoksam",
+      "ko": "에이블짐 역삼점",
+      "district": "Gangnam-gu, Seoul",
+      "districtKo": "서울 강남구 역삼동",
+      "aliases": [
+        "역삼역",
+        "테헤란로"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_able_gangnam",
+      "region": "seoul",
+      "name": "Able Gym Gangnam Station",
+      "ko": "에이블짐 강남역점",
+      "district": "Gangnam-gu, Seoul",
+      "districtKo": "서울 강남구 역삼동",
+      "aliases": [
+        "강남역",
+        "신논현"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_able_seongsu",
+      "region": "seoul",
+      "name": "Able Gym Seongsu",
+      "ko": "에이블짐 성수점",
+      "district": "Seongdong-gu, Seoul",
+      "districtKo": "서울 성동구 성수동",
+      "aliases": [
+        "성수역",
+        "뚝섬"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "arsenal"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_able_nohyon",
+      "region": "seoul",
+      "name": "Able Gym Nonhyeon",
+      "ko": "에이블짐 논현점",
+      "district": "Gangnam-gu, Seoul",
+      "districtKo": "서울 강남구 논현동",
+      "aliases": [
+        "논현역",
+        "학동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "panatta",
+        "hammer_strength",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_gymboxx_sillim",
+      "region": "seoul",
+      "name": "Gymboxx Sillim Station",
+      "ko": "짐박스 신림역점",
+      "district": "Gwanak-gu, Seoul",
+      "districtKo": "서울 관악구 신림동",
+      "aliases": [
+        "신림역",
+        "관악"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_gymboxx_seoul_univ",
+      "region": "seoul",
+      "name": "Gymboxx SNU Station",
+      "ko": "짐박스 서울대입구점",
+      "district": "Gwanak-gu, Seoul",
+      "districtKo": "서울 관악구 봉천동",
+      "aliases": [
+        "서울대입구역",
+        "샤로수길"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_gymboxx_hongdae",
+      "region": "seoul",
+      "name": "Gymboxx Hongdae",
+      "ko": "짐박스 홍대점",
+      "district": "Mapo-gu, Seoul",
+      "districtKo": "서울 마포구 동교동",
+      "aliases": [
+        "홍대입구역",
+        "연남"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "matrix",
+        "life_fitness"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_spoany_yeouido",
+      "region": "seoul",
+      "name": "SpoAny Yeouido",
+      "ko": "스포애니 여의도점",
+      "district": "Yeongdeungpo-gu, Seoul",
+      "districtKo": "서울 영등포구 여의도동",
+      "aliases": [
+        "여의도역",
+        "샛강"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_spoany_gwanghwamun",
+      "region": "seoul",
+      "name": "SpoAny Gwanghwamun",
+      "ko": "스포애니 광화문점",
+      "district": "Jongno-gu, Seoul",
+      "districtKo": "서울 종로구 신문로",
+      "aliases": [
+        "광화문역",
+        "종각"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_spoany_jamsil",
+      "region": "seoul",
+      "name": "SpoAny Jamsil",
+      "ko": "스포애니 잠실점",
+      "district": "Songpa-gu, Seoul",
+      "districtKo": "서울 송파구 잠실동",
+      "aliases": [
+        "잠실역",
+        "잠실새내"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "matrix",
+        "life_fitness"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_spoany_magok",
+      "region": "seoul",
+      "name": "SpoAny Magok",
+      "ko": "스포애니 마곡역점",
+      "district": "Gangseo-gu, Seoul",
+      "districtKo": "서울 강서구 마곡동",
+      "aliases": [
+        "마곡역",
+        "발산"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_butfit_seolleung",
+      "region": "seoul",
+      "name": "Butfit Ground Seolleung",
+      "ko": "버핏그라운드 선릉점",
+      "district": "Gangnam-gu, Seoul",
+      "districtKo": "서울 강남구 대치동",
+      "aliases": [
+        "선릉역",
+        "삼성"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "concept2",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_butfit_gongdeok",
+      "region": "seoul",
+      "name": "Butfit Ground Gongdeok",
+      "ko": "버핏그라운드 공덕점",
+      "district": "Mapo-gu, Seoul",
+      "districtKo": "서울 마포구 공덕동",
+      "aliases": [
+        "공덕역",
+        "마포"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "concept2",
+        "life_fitness"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_draxfit_cheongdam",
+      "region": "seoul",
+      "name": "DRAX Fit Cheongdam",
+      "ko": "디랙스핏 청담점",
+      "district": "Gangnam-gu, Seoul",
+      "districtKo": "서울 강남구 청담동",
+      "aliases": [
+        "청담역",
+        "압구정"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_goto_gasan",
+      "region": "seoul",
+      "name": "GOTO Fitness Gasan Digital",
+      "ko": "고투피트니스 가산디지털점",
+      "district": "Geumcheon-gu, Seoul",
+      "districtKo": "서울 금천구 가산동",
+      "aliases": [
+        "가산디지털단지역",
+        "구로"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hoist",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_bodychannel_nowon",
+      "region": "seoul",
+      "name": "BodyChannel Nowon",
+      "ko": "바디채널 노원역점",
+      "district": "Nowon-gu, Seoul",
+      "districtKo": "서울 노원구 상계동",
+      "aliases": [
+        "노원역",
+        "상계"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_healthboy_wangsimni",
+      "region": "seoul",
+      "name": "HealthBoy Gym Wangsimni",
+      "ko": "헬스보이짐 왕십리점",
+      "district": "Seongdong-gu, Seoul",
+      "districtKo": "서울 성동구 행당동",
+      "aliases": [
+        "왕십리역",
+        "한양대"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "panatta",
+        "hammer_strength"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_seocho_public",
+      "region": "seoul",
+      "name": "Seocho District Sports Center",
+      "ko": "서초구민체육센터",
+      "district": "Seocho-gu, Seoul",
+      "districtKo": "서울 서초구 잠원동",
+      "aliases": [
+        "반포",
+        "잠원역"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_olympic_swim_gym",
+      "region": "seoul",
+      "name": "Olympic Park Sports Center",
+      "ko": "올림픽공원 스포츠센터",
+      "district": "Songpa-gu, Seoul",
+      "districtKo": "서울 송파구 방이동",
+      "aliases": [
+        "올림픽공원역",
+        "방이"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "drax",
+        "technogym",
+        "kaesun"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_mapo_public",
+      "region": "seoul",
+      "name": "Mapo District Sports Center",
+      "ko": "마포구민체육센터",
+      "district": "Mapo-gu, Seoul",
+      "districtKo": "서울 마포구 망원동",
+      "aliases": [
+        "망원역",
+        "합정"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_jongno_olympic",
+      "region": "seoul",
+      "name": "Jongno Olympic Memorial Sports Center",
+      "ko": "종로구 올림픽기념국민생활관",
+      "district": "Jongno-gu, Seoul",
+      "districtKo": "서울 종로구 혜화동",
+      "aliases": [
+        "혜화역",
+        "대학로"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_crossfit_hannam",
+      "region": "seoul",
+      "name": "CrossFit Hannam",
+      "ko": "크로스핏 한남",
+      "district": "Yongsan-gu, Seoul",
+      "districtKo": "서울 용산구 한남동",
+      "aliases": [
+        "한남동",
+        "이태원"
+      ],
+      "preset": "crossfit_box",
+      "brands": [
+        "concept2",
+        "strength_life"
+      ],
+      "smithBarKg": 20,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_seoul_shilla_fitness",
+      "region": "seoul",
+      "name": "The Shilla Seoul Fitness",
+      "ko": "서울신라호텔 피트니스",
+      "district": "Jung-gu, Seoul",
+      "districtKo": "서울 중구 장충동",
+      "aliases": [
+        "동대입구역",
+        "장충"
+      ],
+      "preset": "hotel_gym",
+      "brands": [
+        "technogym",
+        "life_fitness"
+      ],
+      "smithBarKg": 10,
+      "source": "public_directory"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "chungnam",
+  "gyms": [
+    {
+      "id": "kr_chungnam_able_cheonan_buldang",
+      "region": "chungnam",
+      "name": "Able Gym Cheonan Sinbuldang",
+      "ko": "에이블짐 천안신불당점",
+      "district": "Seobuk-gu, Cheonan, Chungnam",
+      "districtKo": "충남 천안시 서북구 불당동",
+      "aliases": [
+        "천안아산역",
+        "불당동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungnam_bodychannel_cheonan",
+      "region": "chungnam",
+      "name": "BodyChannel Cheonan Dujeong",
+      "ko": "바디채널 천안두정점",
+      "district": "Seobuk-gu, Cheonan, Chungnam",
+      "districtKo": "충남 천안시 서북구 두정동",
+      "aliases": [
+        "두정역",
+        "신부동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungnam_cheonan_public",
+      "region": "chungnam",
+      "name": "Cheonan Sports Complex Center",
+      "ko": "천안 종합운동장 국민체육센터",
+      "district": "Seobuk-gu, Cheonan, Chungnam",
+      "districtKo": "충남 천안시 서북구 백석동",
+      "aliases": [
+        "백석동",
+        "천안시청"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungnam_asan_public",
+      "region": "chungnam",
+      "name": "Asan Yi Sun-sin Sports Complex",
+      "ko": "아산 이순신종합운동장 체력단련실",
+      "district": "Asan, Chungnam",
+      "districtKo": "충남 아산시 풍기동",
+      "aliases": [
+        "온양온천역",
+        "배방"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

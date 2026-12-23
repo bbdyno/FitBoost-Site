@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FitBoost — Official Equipment Lineup</title>
+<meta name="description" content="FitBoost 기구 라인업 및 무게 규격 공유 링크. 서버 전송 없이 브라우저 안에서만 해독합니다.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0F100D">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FitBoost — 헬스장 기구·브랜드 라인업 세팅">
+<meta property="og:description" content="공유 코드 한 줄이나 QR 스캔으로 봉·원판·38종 스테이션·머신 브랜드 무게 규격을 그대로 맞춥니다.">
+<meta property="og:image" content="https://bbdyno.github.io/FitBoost-Site/assets/og.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --bg: #0F100D;
+  --card: #181915;
+  --cell: #21231D;
+  --line: #2B2E26;
+  --hi: #F2F3EE;
+  --mid: #A5A89E;
+  --lo: #6E7167;
+  --peach: #F2A279;
+  --peach-soft: rgba(242, 162, 121, 0.14);
+  --peach-line: rgba(242, 162, 121, 0.36);
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--hi);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+}
+.wrap {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.nav {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+.nav__in {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--hi);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+}
+.brand img { border-radius: 7px; display: block; }
+main { padding: 28px 0 64px; }
+.kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--peach);
+}
+h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.24;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--hi);
+}
+.lead {
+  margin: 10px 0 0;
+  font-size: 15px;
+  color: var(--mid);
+}
+.card {
+  margin-top: 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px;
+}
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(124px, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.spec-grid li {
+  background: var(--cell);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-variant-numeric: tabular-nums;
+}
+.spec-grid b {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--mid);
+  margin-bottom: 2px;
+}
+.spec-grid span {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--hi);
+}
+.sec-title {
+  margin: 18px 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mid);
+  letter-spacing: 0.02em;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chip {
+  background: var(--cell);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--hi);
+  font-variant-numeric: tabular-nums;
+}
+.chip--brand {
+  background: var(--peach-soft);
+  border-color: var(--peach-line);
+  color: var(--peach);
+  font-weight: 700;
+}
+.actions {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.btn-copy {
+  appearance: none;
+  border: 0;
+  border-radius: 14px;
+  background: var(--peach);
+  color: #14120E;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 14px 20px;
+  cursor: pointer;
+  text-align: center;
+}
+.btn-copy:active { opacity: 0.88; }
+.code-box {
+  margin-top: 8px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: var(--mid);
+  word-break: break-all;
+  max-height: 76px;
+  overflow-y: auto;
+}
+.how {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: var(--mid);
+}
+.store-head {
+  margin: 28px 0 10px;
+  font-size: 14px;
+  color: var(--mid);
+}
+.stores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.store { display: inline-flex; align-items: center; }
+.privacy {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  color: var(--lo);
+}
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+}
+.langs button {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--mid);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.langs button[aria-current="true"] {
+  color: var(--hi);
+  font-weight: 700;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="../" aria-label="FitBoost">
+      <img src="../assets/icon.webp" alt="" width="30" height="30">
+      <span>FitBoost</span>
+    </a>
+  </div>
+</header>
+
+<!-- 앱이 만드는 기구 라인업 QR·링크(g/#FBGYM1.<base64url>)를 여는 정적 페이지.
+     # 뒤 조각은 서버로 전송되지 않으며, 이 페이지도 브라우저 안에서만 해독해 보여 준다.
+     의자 높이·패드·개인 메모는 코드 생성 단계에서 원천 제거되어 있다. -->
+<main class="wrap" id="gym-root">
+  <p class="kicker" id="g-kicker">FITBOOST · OFFICIAL LINEUP</p>
+  <h1 id="g-title">FitBoost</h1>
+  <p class="lead" id="g-lead"></p>
+  <div id="g-body"></div>
+  <p class="privacy" id="g-privacy"></p>
+  <ul class="langs" id="g-langs"></ul>
+</main>
+
+<script id="gym-share-core">
+/* 순수 해독기. Node.js 단위 테스트에서도 그대로 불러 검증한다. */
+var FBGymShare = (function () {
+  'use strict';
+
+  var MAX_CHARS = 8192;
+  var TOKEN = /FBGYM(\d+)\.([A-Za-z0-9_-]+)/;
+  var KNOWN_STATIONS = [
+    'smith_machine', 'power_rack', 'bench_press', 'adjustable_bench',
+    'pull_up_bar', 'landmine', 'rings_dip_bar', 'cable_crossover',
+    'lat_pulldown', 'seated_cable_row', 'chest_press_machine',
+    'pec_deck_fly', 'shoulder_press_machine', 'lateral_raise_machine',
+    'rear_delt_machine', 'assisted_pull_dip', 't_bar_row',
+    'pullover_machine', 'high_low_row', 'leg_press', 'hack_squat',
+    'v_pendulum_squat', 'belt_squat', 'leg_extension', 'leg_curl',
+    'seated_leg_curl', 'hip_thrust_machine', 'hip_abductor_adductor',
+    'calf_raise_machine', 'preacher_curl_machine', 'triceps_dip_machine',
+    'ab_crunch_machine', 'hyperextension_bench', 'kettlebell_set',
+    'stepmill', 'incline_treadmill', 'rowing_machine', 'air_bike'
+  ];
+
+  function b64urlToBytes(s) {
+    if (!/^[A-Za-z0-9_-]+$/.test(s) || s.length % 4 === 1) return null;
+    var b64 = s.replace(/-/g, '+').replace(/_/g, '/');
+    while (b64.length % 4) b64 += '=';
+    var bin;
+    try {
+      if (typeof atob === 'function') {
+        bin = atob(b64);
+      } else {
+        bin = Buffer.from(b64, 'base64').toString('binary');
+      }
+    } catch (e) { return null; }
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  function validWeight(v, allowZero) {
+    if (typeof v !== 'number' || !isFinite(v) || v < 0 || v > 500) return null;
+    if (!allowZero && v === 0) return null;
+    return v;
+  }
+
+  function decode(fragment) {
+    var raw = String(fragment || '').replace(/^#/, '').trim();
+    if (!raw) return { status: 'empty' };
+    if (raw.length > MAX_CHARS * 2) return { status: 'broken' };
+    if (raw.indexOf('%') >= 0) {
+      try { raw = decodeURIComponent(raw); } catch (e) {}
+    }
+    var m = TOKEN.exec(raw);
+    if (!m) return { status: 'broken' };
+    var ver = parseInt(m[1], 10);
+    if (!ver || ver < 1) return { status: 'broken' };
+    if (ver > 1) return { status: 'newer' };
+    var payload = m[2];
+    if (payload.length > MAX_CHARS) return { status: 'broken' };
+    var bytes = b64urlToBytes(payload);
+    if (!bytes) return { status: 'broken' };
+    var json;
+    try {
+      json = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+    } catch (e) { return { status: 'broken' }; }
+    if (!json || typeof json !== 'object' || Array.isArray(json)) {
+      return { status: 'broken' };
+    }
+
+    var barbell = validWeight(json.barbell, true);
+    var plates = [];
+    var seenPlate = {};
+    if (Array.isArray(json.plates)) {
+      for (var i = 0; i < json.plates.length && plates.length < 24; i++) {
+        var item = json.plates[i];
+        if (!item || typeof item !== 'object') continue;
+        var pw = validWeight(item.weight, false);
+        if (pw === null || seenPlate[pw]) continue;
+        seenPlate[pw] = true;
+        var pairs = (typeof item.pairs === 'number' && isFinite(item.pairs) && item.pairs >= 1)
+          ? Math.min(99, Math.floor(item.pairs))
+          : null;
+        plates.push({ weight: pw, pairs: pairs });
+      }
+    }
+    if (barbell === null && plates.length === 0) return { status: 'broken' };
+
+    var name = typeof json.name === 'string'
+      ? json.name.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 30)
+      : '';
+    var unit = json.unit === 'lb' ? 'lb' : 'kg';
+    var smithBar = validWeight(json.smithBar, true);
+    var machineStep = validWeight(json.machineStep, true);
+
+    var stations = [];
+    var stationSet = {};
+    if (Array.isArray(json.availableMachines)) {
+      json.availableMachines.forEach(function (id) {
+        if (typeof id === 'string' && KNOWN_STATIONS.indexOf(id) >= 0 && !stationSet[id]) {
+          stationSet[id] = true;
+          stations.push(id);
+        }
+      });
+    }
+
+    var machines = [];
+    var brandCounts = {};
+    if (Array.isArray(json.gymMachines)) {
+      for (var j = 0; j < json.gymMachines.length && machines.length < 80; j++) {
+        var slot = json.gymMachines[j];
+        if (!slot || typeof slot !== 'object') continue;
+        if (typeof slot.stationId !== 'string' || KNOWN_STATIONS.indexOf(slot.stationId) < 0) continue;
+        var b = (typeof slot.brand === 'string' && /^[a-z0-9][a-z0-9_]{1,31}$/.test(slot.brand))
+          ? slot.brand
+          : null;
+        var mName = typeof slot.name === 'string'
+          ? slot.name.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 40)
+          : '';
+        var qty = (typeof slot.quantity === 'number' && isFinite(slot.quantity) && slot.quantity >= 1)
+          ? Math.min(50, Math.floor(slot.quantity))
+          : 1;
+        if (!stationSet[slot.stationId]) {
+          stationSet[slot.stationId] = true;
+          stations.push(slot.stationId);
+        }
+        if (b) brandCounts[b] = (brandCounts[b] || 0) + qty;
+        machines.push({
+          stationId: slot.stationId,
+          brand: b,
+          name: mName,
+          quantity: qty
+        });
+      }
+    }
+
+    return {
+      status: 'ok',
+      code: 'FBGYM1.' + payload,
+      gym: {
+        name: name,
+        unit: unit,
+        barbell: barbell !== null ? barbell : (unit === 'lb' ? 45 : 20),
+        smithBar: smithBar !== null ? smithBar : (unit === 'lb' ? 35 : 15),
+        machineStep: machineStep !== null ? machineStep : (unit === 'lb' ? 10 : 5),
+        plates: plates,
+        stations: stations,
+        totalStations: KNOWN_STATIONS.length,
+        machines: machines,
+        brandCounts: brandCounts
+      }
+    };
+  }
+
+  var api = { decode: decode, KNOWN_STATIONS: KNOWN_STATIONS };
+  if (typeof module === 'object' && module.exports) module.exports = api;
+  return api;
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+  if (typeof document === 'undefined') return;
+
+  var rawCampaign = new URLSearchParams(location.search).get('c') || '';
+  var campaign = rawCampaign.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'gym-qr';
+  var STORE = {
+    apple: 'https://apps.apple.com/app/apple-store/id6805938033?pt=118731534&ct=' + campaign + '&mt=8',
+    google: 'https://play.google.com/store/apps/details?id=com.bbdyno.app.fitboost&referrer=' +
+      encodeURIComponent('utm_source=' + campaign + '&utm_medium=referral&utm_campaign=' + campaign)
+  };
+
+  var NAMES = { ko: '한국어', en: 'English', ja: '日本語', 'zh-hans': '简体中文', 'zh-hant': '繁體中文' };
+  var HTML_LANG = { ko: 'ko', en: 'en', ja: 'ja', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant' };
+  var BADGE = { ko: ['ko-kr', 'ko'], en: ['en-us', 'en'], ja: ['ja-jp', 'ja'], 'zh-hans': ['zh-cn', 'zh-cn'], 'zh-hant': ['zh-tw', 'zh-tw'] };
+
+  var BRAND_LABELS = {
+    newtech: ['뉴텍', 'Newtech'],
+    drax: ['디랙스', 'DRAX'],
+    lexco: ['렉스코', 'Lexco'],
+    strength_life: ['스트렝스라이프', 'Strength Life'],
+    hammer_strength: ['해머스트렝스', 'Hammer Strength'],
+    life_fitness: ['라이프피트니스', 'Life Fitness'],
+    technogym: ['테크노짐', 'Technogym'],
+    matrix: ['매트릭스', 'Matrix'],
+    cybex: ['싸이벡스', 'Cybex'],
+    panatta: ['파나타', 'Panatta'],
+    hoist: ['호이스트', 'Hoist'],
+    precor: ['프리코', 'Precor'],
+    nautilus: ['너틸러스', 'Nautilus'],
+    arsenal: ['아스널', 'Arsenal Strength'],
+    impulse: ['인펄스', 'Impulse'],
+    kaesun: ['개선스포츠', 'Kaesun Sports'],
+    jk_industrial: ['제이케이산업', 'JK Industrial'],
+    motus: ['모투스', 'Motus'],
+    prime: ['프라임', 'Prime Fitness'],
+    atlantis: ['아틀란티스', 'Atlantis'],
+    gym80: ['짐80', 'gym80'],
+    booty_builder: ['부티빌더', 'Booty Builder'],
+    concept2: ['컨셉2', 'Concept2'],
+    stairmaster: ['스테어마스터', 'StairMaster']
+  };
+
+  var STATION_EN = {
+    smith_machine: 'Smith machine', power_rack: 'Power rack', bench_press: 'Bench press',
+    adjustable_bench: 'Adjustable bench', pull_up_bar: 'Pull-up bar', landmine: 'Landmine',
+    rings_dip_bar: 'Rings & dip bars', cable_crossover: 'Cable crossover', lat_pulldown: 'Lat pulldown',
+    seated_cable_row: 'Seated row', chest_press_machine: 'Chest press', pec_deck_fly: 'Pec deck fly',
+    shoulder_press_machine: 'Shoulder press', lateral_raise_machine: 'Lateral raise',
+    rear_delt_machine: 'Rear delt', assisted_pull_dip: 'Assisted chin/dip', t_bar_row: 'T-bar row',
+    pullover_machine: 'Pullover', high_low_row: 'High/low row', leg_press: 'Leg press',
+    hack_squat: 'Hack squat', v_pendulum_squat: 'V / Pendulum squat', belt_squat: 'Belt squat',
+    leg_extension: 'Leg extension', leg_curl: 'Leg curl', seated_leg_curl: 'Seated leg curl',
+    hip_thrust_machine: 'Hip thrust', hip_abductor_adductor: 'Hip abductor/adductor',
+    calf_raise_machine: 'Calf raise', preacher_curl_machine: 'Preacher curl',
+    triceps_dip_machine: 'Tricep press', ab_crunch_machine: 'Ab crunch',
+    hyperextension_bench: 'Hyperextension', kettlebell_set: 'Kettlebells',
+    stepmill: 'Stepmill', incline_treadmill: 'Incline treadmill',
+    rowing_machine: 'Rowing machine', air_bike: 'Air bike'
+  };
+
+  var STATION_KO = {
+    smith_machine: '스미스머신', power_rack: '파워랙', bench_press: '벤치프레스 랙',
+    adjustable_bench: '각도 조절 벤치', pull_up_bar: '철봉·풀업바', landmine: '랜드마인',
+    rings_dip_bar: '링·딥스 바', cable_crossover: '케이블 크로스오버', lat_pulldown: '랫풀다운',
+    seated_cable_row: '시티드 로우', chest_press_machine: '체스트 프레스', pec_deck_fly: '펙덱 플라이',
+    shoulder_press_machine: '숄더 프레스', lateral_raise_machine: '레터럴 레이즈',
+    rear_delt_machine: '리어 델트', assisted_pull_dip: '어시스트 치닝디핑', t_bar_row: '티바 로우',
+    pullover_machine: '풀오버 머신', high_low_row: '하이·로우로우', leg_press: '레그프레스',
+    hack_squat: '핵스쿼트', v_pendulum_squat: '브이·펜듈럼 스쿼트', belt_squat: '벨트 스쿼트',
+    leg_extension: '레그 익스텐션', leg_curl: '레그컬', seated_leg_curl: '시티드 레그컬',
+    hip_thrust_machine: '힙 쓰러스트', hip_abductor_adductor: '힙 어브덕터·어덕터',
+    calf_raise_machine: '카프 레이즈', preacher_curl_machine: '프리처 컬',
+    triceps_dip_machine: '트라이셉 머신', ab_crunch_machine: '복근 머신',
+    hyperextension_bench: '백 익스텐션', kettlebell_set: '케틀벨',
+    stepmill: '천국의 계단(스텝밀)', incline_treadmill: '인클라인 트레드밀',
+    rowing_machine: '로잉머신', air_bike: '에어바이크'
+  };
+
+  var T = {
+    ko: {
+      kicker: 'FITBOOST · 공식 기구 라인업',
+      untitled: '공유된 헬스장 구성',
+      lead: '공유 코드를 복사한 뒤 FitBoost 앱의 [내 장비 → 공유 코드로 가져오기]에 붙여넣으면 봉·원판·보유 머신과 무게 규격이 한 번에 맞춰집니다.',
+      unit: '기본 단위', barbell: '바벨 봉', smith: '스미스 바', step: '핀 기본 간격', stations: '보유 스테이션',
+      brands: '보유 머신 브랜드', lineup: '등록된 머신 모델', stationList: '활성 스테이션 구성', plates: '보유 원판',
+      copy: '공유 코드 복사하기', copied: '공유 코드를 복사했어요! 앱에서 붙여넣어 주세요',
+      how: '앱이 이미 깔려 있다면 위 버튼으로 코드를 복사한 뒤 FitBoost → 내 장비 → 공유 코드로 가져오기를 눌러 주세요.',
+      get: 'FitBoost가 아직 없다면 스토어에서 무료로 받아 바로 시작하세요.',
+      privacy: '이 페이지는 주소의 # 뒤에 담긴 기구 구성을 이 브라우저 안에서만 풀어 보여 주며 서버로 1바이트도 보내지 않습니다. 의자 높이·개인 메모는 포함되지 않습니다.',
+      emptyTitle: '기구 구성 코드가 없는 링크입니다',
+      emptyBody: 'FitBoost 기구 공유 QR·링크는 주소 끝의 #FBGYM1. 뒤에 기구 구성이 담겨 있습니다. 링크 전체를 그대로 열었는지 확인해 주세요.',
+      brokenTitle: '기구 구성을 읽지 못했습니다',
+      brokenBody: '링크 끝이 잘렸거나 형식이 바뀌었을 수 있습니다. 공유한 분에게 코드를 다시 받아 주세요.',
+      newerTitle: '새 버전의 FitBoost에서 만든 코드입니다',
+      newerBody: '앱을 최신 버전으로 업데이트한 뒤 공유 코드를 붙여넣어 주세요.',
+      apple: 'App Store에서 다운로드', google: 'Google Play에서 받기'
+    },
+    en: {
+      kicker: 'FITBOOST · OFFICIAL LINEUP',
+      untitled: 'Shared gym setup',
+      lead: 'Copy the share code and paste it in FitBoost under [My equipment → Import from share code] to match bars, plates, stations, and machine specs in one tap.',
+      unit: 'Unit', barbell: 'Barbell', smith: 'Smith bar', step: 'Stack step', stations: 'Stations',
+      brands: 'Machine brands', lineup: 'Installed machine models', stationList: 'Active stations', plates: 'Plates',
+      copy: 'Copy share code', copied: 'Copied! Paste it inside FitBoost',
+      how: 'Already have FitBoost? Copy the code above, then open FitBoost → My equipment → Import from share code.',
+      get: "Don't have FitBoost yet? Download it free to get started.",
+      privacy: 'This page decodes the equipment setup after # locally inside your browser and sends zero bytes to any server. Private seat positions and notes are never included.',
+      emptyTitle: 'No equipment code in this link',
+      emptyBody: 'A FitBoost gym link carries its setup after #FBGYM1. at the end of the URL. Make sure you opened the complete link.',
+      brokenTitle: "Couldn't read this equipment code",
+      brokenBody: 'The link may have been truncated. Ask the sender for the full share code.',
+      newerTitle: 'Created with a newer version of FitBoost',
+      newerBody: 'Update FitBoost to the latest version and paste the code inside the app.',
+      apple: 'Download on the App Store', google: 'Get it on Google Play'
+    },
+    ja: {
+      kicker: 'FITBOOST · 公式マシン構成',
+      untitled: '共有されたジム構成',
+      lead: '共有コードをコピーし、FitBoostアプリの［マイ器具 → 共有コードから取り込む］に貼り付けると、バー・プレート・設置マシン仕様が一度に揃います。',
+      unit: '単位', barbell: 'バーベル', smith: 'スミスバー', step: 'ピン刻み', stations: '設置ステーション',
+      brands: '設置ブランド', lineup: '登録マシンモデル', stationList: '対応ステーション', plates: 'プレート構成',
+      copy: '共有コードをコピー', copied: 'コピーしました！アプリに貼り付けてください',
+      how: 'FitBoostをお持ちの方は上のボタンでコピーし、マイ器具 → 共有コードから取り込む を開いてください。',
+      get: 'FitBoostをまだお持ちでない場合は、ストアから無料で入手できます。',
+      privacy: 'このページはURLの#以降の器具構成をブラウザ内だけで解読し、サーバーへは1バイトも送信しません。シート位置や個人メモは含まれません。',
+      emptyTitle: '器具コードが含まれていないリンクです',
+      emptyBody: 'FitBoostの共有リンクはURL末尾の #FBGYM1. の後ろに構成が入っています。リンクが途切れていないか確認してください。',
+      brokenTitle: '器具構成を読み取れませんでした',
+      brokenBody: 'リンクの末尾が切れている可能性があります。送り主に再度共有してもらってください。',
+      newerTitle: '新しいバージョンのFitBoostで作られたコードです',
+      newerBody: 'アプリを最新バージョンに更新してから取り込んでください。',
+      apple: 'App Storeからダウンロード', google: 'Google Playで手に入れよう'
+    },
+    'zh-hans': {
+      kicker: 'FITBOOST · 官方器械阵容',
+      untitled: '分享的健身房配置',
+      lead: '复制分享码后，在 FitBoost 应用的［我的器械 → 用分享码导入］中粘贴，即可一键同步杠铃、配重片与器械品牌规格。',
+      unit: '单位', barbell: '标准杠铃', smith: '史密斯杆', step: '插销步进', stations: '可用工位',
+      brands: '馆内器械品牌', lineup: '已登记器械型号', stationList: '包含工位', plates: '杠铃片',
+      copy: '复制分享码', copied: '已复制！请打开 FitBoost 粘贴导入',
+      how: '如已安装 FitBoost，请点击上方复制按钮，进入 我的器械 → 用分享码导入。',
+      get: '还没有安装 FitBoost？前往应用商店免费下载。',
+      privacy: '本页面仅在浏览器本地解析地址 # 之后的器械配置，不向服务器发送任何数据，也不包含座椅高度或个人备注。',
+      emptyTitle: '链接中未包含器械分享码',
+      emptyBody: 'FitBoost 器械分享链接的数据位于网址末尾 #FBGYM1. 之后，请确认链接完整。',
+      brokenTitle: '无法读取器械配置',
+      brokenBody: '链接可能已被截断，请让分享者重新发送完整代码。',
+      newerTitle: '此分享码由新版 FitBoost 生成',
+      newerBody: '请先将 FitBoost 更新至最新版本后再导入。',
+      apple: '在 App Store 下载', google: '在 Google Play 下载'
+    },
+    'zh-hant': {
+      kicker: 'FITBOOST · 官方器材陣容',
+      untitled: '分享的健身房配置',
+      lead: '複製分享碼後，在 FitBoost App 的［我的器材 → 用分享碼匯入］貼上，即可一鍵同步槓鈴、槓片與器材品牌規格。',
+      unit: '單位', barbell: '標準槓鈴', smith: '史密斯桿', step: '插銷間距', stations: '可用站點',
+      brands: '館內器材品牌', lineup: '已登記器材型號', stationList: '包含站點', plates: '槓片',
+      copy: '複製分享碼', copied: '已複製！請開啟 FitBoost 貼上匯入',
+      how: '若已安裝 FitBoost，請點擊上方複製按鈕，前往 我的器材 → 用分享碼匯入。',
+      get: '還沒有安裝 FitBoost？前往商店免費下載。',
+      privacy: '本頁面僅在瀏覽器本機解析網址 # 之後的器材配置，不會向伺服器傳送任何資料，也不含座椅高度或個人備註。',
+      emptyTitle: '連結中未包含器材分享碼',
+      emptyBody: 'FitBoost 器材分享連結的資料位於網址結尾 #FBGYM1. 之後，請確認連結完整。',
+      brokenTitle: '無法讀取器材配置',
+      brokenBody: '連結可能遭截斷，請請分享者重新傳送完整代碼。',
+      newerTitle: '此分享碼由較新版本的 FitBoost 建立',
+      newerBody: '請先將 FitBoost 更新至最新版本後再匯入。',
+      apple: '在 App Store 下載', google: '在 Google Play 下載'
+    }
+  };
+
+  function pickLang() {
+    var saved = null;
+    try { saved = localStorage.getItem('fb-lang'); } catch (e) {}
+    if (saved && T[saved]) return saved;
+    var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+    if (!l || l.indexOf('ko') === 0) return 'ko';
+    if (l.indexOf('ja') === 0) return 'ja';
+    if (l.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(l) ? 'zh-hant' : 'zh-hans';
+    return 'en';
+  }
+
+  function brandName(lang, key) {
+    var pair = BRAND_LABELS[key];
+    if (pair) return lang === 'ko' ? pair[0] : pair[1];
+    return String(key || '').split('_').map(function (w) {
+      return w ? w.charAt(0).toUpperCase() + w.slice(1) : '';
+    }).join(' ');
+  }
+
+  function stationName(lang, id) {
+    return (lang === 'ko' ? STATION_KO[id] : STATION_EN[id]) || id;
+  }
+
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function render(lang) {
+    var t = T[lang];
+    document.documentElement.lang = HTML_LANG[lang];
+    var result = FBGymShare.decode(location.hash);
+
+    var kicker = document.getElementById('g-kicker');
+    var title = document.getElementById('g-title');
+    var lead = document.getElementById('g-lead');
+    var body = document.getElementById('g-body');
+    var privacy = document.getElementById('g-privacy');
+    body.textContent = '';
+    privacy.textContent = t.privacy;
+
+    if (result.status !== 'ok') {
+      kicker.textContent = t.kicker;
+      if (result.status === 'empty') {
+        title.textContent = t.emptyTitle;
+        lead.textContent = t.emptyBody;
+      } else if (result.status === 'newer') {
+        title.textContent = t.newerTitle;
+        lead.textContent = t.newerBody;
+      } else {
+        title.textContent = t.brokenTitle;
+        lead.textContent = t.brokenBody;
+      }
+      document.title = title.textContent + ' — FitBoost';
+    } else {
+      var g = result.gym;
+      kicker.textContent = t.kicker;
+      title.textContent = g.name || t.untitled;
+      lead.textContent = t.lead;
+      document.title = title.textContent + ' — FitBoost';
+
+      var card = el('section', { 'class': 'card' });
+      var specs = el('ul', { 'class': 'spec-grid' });
+      function addSpec(label, val) {
+        var li = el('li');
+        li.appendChild(el('b', null, label));
+        li.appendChild(el('span', null, val));
+        specs.appendChild(li);
+      }
+      addSpec(t.unit, g.unit.toUpperCase());
+      addSpec(t.barbell, g.barbell + g.unit);
+      addSpec(t.smith, g.smithBar + g.unit);
+      addSpec(t.step, g.machineStep + g.unit);
+      if (g.stations.length > 0) {
+        addSpec(t.stations, g.stations.length + ' / ' + g.totalStations);
+      }
+      card.appendChild(specs);
+
+      var brandKeys = Object.keys(g.brandCounts).sort(function (a, b) {
+        return g.brandCounts[b] - g.brandCounts[a];
+      });
+      if (brandKeys.length > 0) {
+        card.appendChild(el('p', { 'class': 'sec-title' }, t.brands));
+        var bList = el('ul', { 'class': 'chips' });
+        brandKeys.forEach(function (bk) {
+          bList.appendChild(el('li', { 'class': 'chip chip--brand' },
+            brandName(lang, bk) + ' ×' + g.brandCounts[bk]));
+        });
+        card.appendChild(bList);
+      }
+
+      if (g.machines.length > 0) {
+        card.appendChild(el('p', { 'class': 'sec-title' }, t.lineup));
+        var mList = el('ul', { 'class': 'chips' });
+        g.machines.forEach(function (m) {
+          var label = (m.brand ? brandName(lang, m.brand) + ' · ' : '') +
+            (m.name || stationName(lang, m.stationId)) +
+            (m.quantity > 1 ? ' ×' + m.quantity : '');
+          mList.appendChild(el('li', { 'class': 'chip' }, label));
+        });
+        card.appendChild(mList);
+      } else if (g.stations.length > 0) {
+        card.appendChild(el('p', { 'class': 'sec-title' }, t.stationList));
+        var sList = el('ul', { 'class': 'chips' });
+        g.stations.forEach(function (sid) {
+          sList.appendChild(el('li', { 'class': 'chip' }, stationName(lang, sid)));
+        });
+        card.appendChild(sList);
+      }
+
+      if (g.plates.length > 0) {
+        card.appendChild(el('p', { 'class': 'sec-title' }, t.plates));
+        var pList = el('ul', { 'class': 'chips' });
+        g.plates.forEach(function (p) {
+          var txt = p.weight + g.unit + (p.pairs ? ' ×' + p.pairs : '');
+          pList.appendChild(el('li', { 'class': 'chip' }, txt));
+        });
+        card.appendChild(pList);
+      }
+
+      var actions = el('div', { 'class': 'actions' });
+      var copyBtn = el('button', { type: 'button', 'class': 'btn-copy', id: 'g-copy-btn' }, t.copy);
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(result.code).then(function () {
+            copyBtn.textContent = t.copied;
+          }, function () {});
+        } else {
+          var ta = el('textarea');
+          ta.value = result.code;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); copyBtn.textContent = t.copied; } catch (e) {}
+          document.body.removeChild(ta);
+        }
+      });
+      actions.appendChild(copyBtn);
+      actions.appendChild(el('div', { 'class': 'code-box' }, result.code));
+      card.appendChild(actions);
+      card.appendChild(el('p', { 'class': 'how' }, t.how));
+      body.appendChild(card);
+    }
+
+    body.appendChild(el('p', { 'class': 'store-head' }, t.get));
+    var stores = el('div', { 'class': 'stores' });
+    var b = BADGE[lang];
+    var ap = el('a', { 'class': 'store store--apple', href: STORE.apple, rel: 'noopener noreferrer' });
+    ap.appendChild(el('img', {
+      src: 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/' + b[0],
+      alt: t.apple, height: '48', referrerpolicy: 'no-referrer'
+    }));
+    var gp = el('a', { 'class': 'store store--google', href: STORE.google, rel: 'noopener noreferrer' });
+    gp.appendChild(el('img', {
+      src: 'https://play.google.com/intl/en_us/badges/static/images/badges/' + b[1] + '_badge_web_generic.png',
+      alt: t.google, height: '70', referrerpolicy: 'no-referrer'
+    }));
+    stores.appendChild(ap);
+    stores.appendChild(gp);
+    body.appendChild(stores);
+
+    var langs = document.getElementById('g-langs');
+    langs.textContent = '';
+    Object.keys(T).forEach(function (code) {
+      var li = el('li');
+      var btn = el('button', { type: 'button', lang: HTML_LANG[code] }, NAMES[code]);
+      if (code === lang) btn.setAttribute('aria-current', 'true');
+      btn.addEventListener('click', function () {
+        try { localStorage.setItem('fb-lang', code); } catch (e) {}
+        render(code);
+      });
+      li.appendChild(btn);
+      langs.appendChild(li);
+    });
+  }
+
+  window.addEventListener('hashchange', function () { render(pickLang()); });
+  render(pickLang());
+})();
+</script>
+</body>
+</html>

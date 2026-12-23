@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "daegu",
+  "gyms": [
+    {
+      "id": "kr_daegu_healthboy_dongseongno",
+      "region": "daegu",
+      "name": "HealthBoy Gym Dongseong-ro",
+      "ko": "헬스보이짐 동성로점",
+      "district": "Jung-gu, Daegu",
+      "districtKo": "대구 중구 동성로",
+      "aliases": [
+        "중앙로역",
+        "반월당역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "panatta",
+        "hammer_strength"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_able_suseong",
+      "region": "daegu",
+      "name": "Able Gym Suseong Beomeo",
+      "ko": "에이블짐 수성범어점",
+      "district": "Suseong-gu, Daegu",
+      "districtKo": "대구 수성구 범어동",
+      "aliases": [
+        "범어역",
+        "수성구청"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_gymboxx_knu",
+      "region": "daegu",
+      "name": "Gymboxx KNU",
+      "ko": "짐박스 경북대점",
+      "district": "Buk-gu, Daegu",
+      "districtKo": "대구 북구 산격동",
+      "aliases": [
+        "경북대북문",
+        "산격"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_bodychannel_sangin",
+      "region": "daegu",
+      "name": "BodyChannel Sangin",
+      "ko": "바디채널 상인역점",
+      "district": "Dalseo-gu, Daegu",
+      "districtKo": "대구 달서구 상인동",
+      "aliases": [
+        "상인역",
+        "월배"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_duryu_public",
+      "region": "daegu",
+      "name": "Daegu Duryu National Sports Center",
+      "ko": "대구 두류국민체육센터",
+      "district": "Dalseo-gu, Daegu",
+      "districtKo": "대구 달서구 두류동",
+      "aliases": [
+        "두류역",
+        "두류공원"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_suseong_public",
+      "region": "daegu",
+      "name": "Suseong National Sports Center",
+      "ko": "수성국민체육센터",
+      "district": "Suseong-gu, Daegu",
+      "districtKo": "대구 수성구 범물동",
+      "aliases": [
+        "범물역",
+        "지산"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daegu_crossfit_beomeo",
+      "region": "daegu",
+      "name": "CrossFit Suseong",
+      "ko": "크로스핏 수성",
+      "district": "Suseong-gu, Daegu",
+      "districtKo": "대구 수성구 만촌동",
+      "aliases": [
+        "만촌역",
+        "범어"
+      ],
+      "preset": "crossfit_box",
+      "brands": [
+        "concept2",
+        "strength_life"
+      ],
+      "smithBarKg": 20,
+      "source": "public_directory"
+    }
+  ]
+}

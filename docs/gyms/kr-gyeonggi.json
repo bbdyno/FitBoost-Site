@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "gyeonggi",
+  "gyms": [
+    {
+      "id": "kr_gyeonggi_able_pangyo",
+      "region": "gyeonggi",
+      "name": "Able Gym Pangyo Station",
+      "ko": "에이블짐 판교역점",
+      "district": "Bundang-gu, Seongnam, Gyeonggi",
+      "districtKo": "경기 성남시 분당구 백현동",
+      "aliases": [
+        "판교역",
+        "테크노밸리"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_spoany_seohyeon",
+      "region": "gyeonggi",
+      "name": "SpoAny Seohyeon Station",
+      "ko": "스포애니 서현역점",
+      "district": "Bundang-gu, Seongnam, Gyeonggi",
+      "districtKo": "경기 성남시 분당구 서현동",
+      "aliases": [
+        "서현역",
+        "분당"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_gymboxx_suwon_ingye",
+      "region": "gyeonggi",
+      "name": "Gymboxx Suwon Ingye",
+      "ko": "짐박스 수원인계점",
+      "district": "Paldal-gu, Suwon, Gyeonggi",
+      "districtKo": "경기 수원시 팔달구 인계동",
+      "aliases": [
+        "수원시청역",
+        "인계동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_able_gwanggyo",
+      "region": "gyeonggi",
+      "name": "Able Gym Gwanggyo Central",
+      "ko": "에이블짐 광교중앙점",
+      "district": "Yeongtong-gu, Suwon, Gyeonggi",
+      "districtKo": "경기 수원시 영통구 이의동",
+      "aliases": [
+        "광교중앙역",
+        "아주대"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_bodychannel_ilsan",
+      "region": "gyeonggi",
+      "name": "BodyChannel Ilsan Lafesta",
+      "ko": "바디채널 일산라페스타점",
+      "district": "Ilsandong-gu, Goyang, Gyeonggi",
+      "districtKo": "경기 고양시 일산동구 장항동",
+      "aliases": [
+        "정발산역",
+        "일산호수공원"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_spoany_dongtan",
+      "region": "gyeonggi",
+      "name": "SpoAny Dongtan Station",
+      "ko": "스포애니 동탄역점",
+      "district": "Hwaseong, Gyeonggi",
+      "districtKo": "경기 화성시 오산동",
+      "aliases": [
+        "동탄역",
+        "화성"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_goto_anyang_pyeongchon",
+      "region": "gyeonggi",
+      "name": "GOTO Fitness Beomgye Pyeongchon",
+      "ko": "고투피트니스 범계평촌점",
+      "district": "Dongan-gu, Anyang, Gyeonggi",
+      "districtKo": "경기 안양시 동안구 호계동",
+      "aliases": [
+        "범계역",
+        "평촌역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hoist",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_bodychannel_bucheon",
+      "region": "gyeonggi",
+      "name": "BodyChannel Bucheon Jungdong",
+      "ko": "바디채널 중동점",
+      "district": "Wonmi-gu, Bucheon, Gyeonggi",
+      "districtKo": "경기 부천시 원미구 중동",
+      "aliases": [
+        "신중동역",
+        "부천시청"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_draxfit_gwacheon",
+      "region": "gyeonggi",
+      "name": "DRAX Fit Gwacheon",
+      "ko": "디랙스핏 과천점",
+      "district": "Gwacheon, Gyeonggi",
+      "districtKo": "경기 과천시 별양동",
+      "aliases": [
+        "정부과천청사역",
+        "과천"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_healthboy_uijeongbu",
+      "region": "gyeonggi",
+      "name": "HealthBoy Gym Uijeongbu",
+      "ko": "헬스보이짐 의정부역점",
+      "district": "Uijeongbu, Gyeonggi",
+      "districtKo": "경기 의정부시 의정부동",
+      "aliases": [
+        "의정부역",
+        "회룡"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_tancheon_public",
+      "region": "gyeonggi",
+      "name": "Seongnam Tancheon Sports Complex",
+      "ko": "성남 탄천종합운동장 국민체육센터",
+      "district": "Bundang-gu, Seongnam, Gyeonggi",
+      "districtKo": "경기 성남시 분당구 야탑동",
+      "aliases": [
+        "야탑역",
+        "탄천"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeonggi_goyang_public",
+      "region": "gyeonggi",
+      "name": "Goyang Gymnasium Sports Center",
+      "ko": "고양체육관 국민체육센터",
+      "district": "Ilsanseo-gu, Goyang, Gyeonggi",
+      "districtKo": "경기 고양시 일산서구 대화동",
+      "aliases": [
+        "대화역",
+        "킨텍스"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

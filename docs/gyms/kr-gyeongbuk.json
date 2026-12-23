@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "gyeongbuk",
+  "gyms": [
+    {
+      "id": "kr_gyeongbuk_healthboy_pohang",
+      "region": "gyeongbuk",
+      "name": "HealthBoy Gym Pohang Idong",
+      "ko": "헬스보이짐 포항이동점",
+      "district": "Nam-gu, Pohang, Gyeongbuk",
+      "districtKo": "경북 포항시 남구 이동",
+      "aliases": [
+        "포항시청",
+        "영일대"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongbuk_able_gumi",
+      "region": "gyeongbuk",
+      "name": "Able Gym Gumi Indong",
+      "ko": "에이블짐 구미인동점",
+      "district": "Gumi, Gyeongbuk",
+      "districtKo": "경북 구미시 황상동",
+      "aliases": [
+        "인동",
+        "구미역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongbuk_gyeongsan_ynu",
+      "region": "gyeongbuk",
+      "name": "Gymboxx Yeungnam Univ.",
+      "ko": "짐박스 영남대점",
+      "district": "Gyeongsan, Gyeongbuk",
+      "districtKo": "경북 경산시 대동",
+      "aliases": [
+        "영남대역",
+        "경산"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongbuk_pohang_public",
+      "region": "gyeongbuk",
+      "name": "Pohang Civic Sports Center",
+      "ko": "포항 시민체육관 국민체육센터",
+      "district": "Nam-gu, Pohang, Gyeongbuk",
+      "districtKo": "경북 포항시 남구 대도동",
+      "aliases": [
+        "포항종합운동장",
+        "남구"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongbuk_andong_public",
+      "region": "gyeongbuk",
+      "name": "Andong National Sports Center",
+      "ko": "안동 시민운동장 국민체육센터",
+      "district": "Andong, Gyeongbuk",
+      "districtKo": "경북 안동시 정하동",
+      "aliases": [
+        "안동역",
+        "옥동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

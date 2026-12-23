@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "daejeon",
+  "gyms": [
+    {
+      "id": "kr_daejeon_able_dunsan",
+      "region": "daejeon",
+      "name": "Able Gym Dunsan",
+      "ko": "에이블짐 둔산점",
+      "district": "Seo-gu, Daejeon",
+      "districtKo": "대전 서구 둔산동",
+      "aliases": [
+        "시청역",
+        "정부청사역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daejeon_gymboxx_gungdong",
+      "region": "daejeon",
+      "name": "Gymboxx CNU Yuseong",
+      "ko": "짐박스 충남대점",
+      "district": "Yuseong-gu, Daejeon",
+      "districtKo": "대전 유성구 궁동",
+      "aliases": [
+        "충남대",
+        "유성온천역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daejeon_healthboy_eunhaeng",
+      "region": "daejeon",
+      "name": "HealthBoy Gym Eunhaeng",
+      "ko": "헬스보이짐 은행동점",
+      "district": "Jung-gu, Daejeon",
+      "districtKo": "대전 중구 은행동",
+      "aliases": [
+        "중앙로역",
+        "대전역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daejeon_hanbat_public",
+      "region": "daejeon",
+      "name": "Daejeon Hanbat National Sports Center",
+      "ko": "대전 한밭국민체육센터",
+      "district": "Jung-gu, Daejeon",
+      "districtKo": "대전 중구 부사동",
+      "aliases": [
+        "한밭종합운동장",
+        "보문산"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_daejeon_yuseong_public",
+      "region": "daejeon",
+      "name": "Yuseong National Sports Center",
+      "ko": "유성구 국민체육센터",
+      "district": "Yuseong-gu, Daejeon",
+      "districtKo": "대전 유성구 신성동",
+      "aliases": [
+        "대덕연구단지",
+        "신성"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

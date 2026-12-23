@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "jeonbuk",
+  "gyms": [
+    {
+      "id": "kr_jeonbuk_healthboy_jeonju",
+      "region": "jeonbuk",
+      "name": "HealthBoy Gym Jeonju New Town",
+      "ko": "헬스보이짐 전주신시가지점",
+      "district": "Wansan-gu, Jeonju, Jeonbuk",
+      "districtKo": "전북 전주시 완산구 효자동",
+      "aliases": [
+        "전주신시가지",
+        "전북도청"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeonbuk_gymboxx_jbnu",
+      "region": "jeonbuk",
+      "name": "Gymboxx JBNU",
+      "ko": "짐박스 전북대점",
+      "district": "Deokjin-gu, Jeonju, Jeonbuk",
+      "districtKo": "전북 전주시 덕진구 덕진동",
+      "aliases": [
+        "전북대",
+        "덕진광장"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeonbuk_jeonju_public",
+      "region": "jeonbuk",
+      "name": "Jeonju Hwasan National Sports Center",
+      "ko": "전주 화산체육관 국민체육센터",
+      "district": "Wansan-gu, Jeonju, Jeonbuk",
+      "districtKo": "전북 전주시 완산구 중화산동",
+      "aliases": [
+        "중화산동",
+        "완산"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeonbuk_iksan_public",
+      "region": "jeonbuk",
+      "name": "Iksan National Sports Center",
+      "ko": "익산 국민생활관 체력단련실",
+      "district": "Iksan, Jeonbuk",
+      "districtKo": "전북 익산시 남중동",
+      "aliases": [
+        "익산역",
+        "원광대"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "total": 108,
+  "regions": {
+    "seoul": {
+      "file": "kr-seoul.json",
+      "count": 23,
+      "revision": 1
+    },
+    "busan": {
+      "file": "kr-busan.json",
+      "count": 10,
+      "revision": 1
+    },
+    "daegu": {
+      "file": "kr-daegu.json",
+      "count": 7,
+      "revision": 1
+    },
+    "incheon": {
+      "file": "kr-incheon.json",
+      "count": 6,
+      "revision": 1
+    },
+    "daejeon": {
+      "file": "kr-daejeon.json",
+      "count": 5,
+      "revision": 1
+    },
+    "ulsan": {
+      "file": "kr-ulsan.json",
+      "count": 4,
+      "revision": 1
+    },
+    "sejong": {
+      "file": "kr-sejong.json",
+      "count": 4,
+      "revision": 1
+    },
+    "gyeonggi": {
+      "file": "kr-gyeonggi.json",
+      "count": 12,
+      "revision": 1
+    },
+    "gangwon": {
+      "file": "kr-gangwon.json",
+      "count": 4,
+      "revision": 1
+    },
+    "chungbuk": {
+      "file": "kr-chungbuk.json",
+      "count": 4,
+      "revision": 1
+    },
+    "chungnam": {
+      "file": "kr-chungnam.json",
+      "count": 4,
+      "revision": 1
+    },
+    "jeonbuk": {
+      "file": "kr-jeonbuk.json",
+      "count": 4,
+      "revision": 1
+    },
+    "jeonnamGwangju": {
+      "file": "kr-jeonnamGwangju.json",
+      "count": 6,
+      "revision": 1
+    },
+    "gyeongbuk": {
+      "file": "kr-gyeongbuk.json",
+      "count": 5,
+      "revision": 1
+    },
+    "gyeongnam": {
+      "file": "kr-gyeongnam.json",
+      "count": 5,
+      "revision": 1
+    },
+    "jeju": {
+      "file": "kr-jeju.json",
+      "count": 5,
+      "revision": 1
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "sejong",
+  "gyms": [
+    {
+      "id": "kr_sejong_able_naseong",
+      "region": "sejong",
+      "name": "Able Gym Sejong Naseong",
+      "ko": "에이블짐 세종나성점",
+      "district": "Naseong-dong, Sejong",
+      "districtKo": "세종 나성동",
+      "aliases": [
+        "정부세종청사",
+        "나성로"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_sejong_healthboy_dodam",
+      "region": "sejong",
+      "name": "HealthBoy Gym Sejong Dodam",
+      "ko": "헬스보이짐 세종도담점",
+      "district": "Dodam-dong, Sejong",
+      "districtKo": "세종 도담동",
+      "aliases": [
+        "도담동",
+        "어진동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_sejong_citizen_public",
+      "region": "sejong",
+      "name": "Sejong Civic Gymnasium Fitness",
+      "ko": "세종시민체육관 체력단련실",
+      "district": "Jochiwon-eup, Sejong",
+      "districtKo": "세종 조치원읍",
+      "aliases": [
+        "조치원역",
+        "세종시"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_sejong_boram_public",
+      "region": "sejong",
+      "name": "Sejong Boram Public Sports Center",
+      "ko": "세종 보람복합커뮤니티 국민체육센터",
+      "district": "Boram-dong, Sejong",
+      "districtKo": "세종 보람동",
+      "aliases": [
+        "세종시청",
+        "보람동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "drax",
+        "kaesun"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

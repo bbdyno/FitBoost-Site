@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "incheon",
+  "gyms": [
+    {
+      "id": "kr_incheon_bodychannel_bupyeong",
+      "region": "incheon",
+      "name": "BodyChannel Bupyeong",
+      "ko": "바디채널 부평역점",
+      "district": "Bupyeong-gu, Incheon",
+      "districtKo": "인천 부평구 부평동",
+      "aliases": [
+        "부평역",
+        "부평시장"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_incheon_able_songdo",
+      "region": "incheon",
+      "name": "Able Gym Songdo",
+      "ko": "에이블짐 송도점",
+      "district": "Yeonsu-gu, Incheon",
+      "districtKo": "인천 연수구 송도동",
+      "aliases": [
+        "센트럴파크역",
+        "인천대입구"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_incheon_spoany_guwol",
+      "region": "incheon",
+      "name": "SpoAny Guwol Rodeo",
+      "ko": "스포애니 구월로데오점",
+      "district": "Namdong-gu, Incheon",
+      "districtKo": "인천 남동구 구월동",
+      "aliases": [
+        "인천시청역",
+        "예술회관역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_incheon_gymboxx_cheongna",
+      "region": "incheon",
+      "name": "Gymboxx Cheongna",
+      "ko": "짐박스 청라점",
+      "district": "Seo-gu, Incheon",
+      "districtKo": "인천 서구 청라동",
+      "aliases": [
+        "청라국제도시",
+        "커낼웨이"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_incheon_munhak_public",
+      "region": "incheon",
+      "name": "Incheon Munhak Sports Center",
+      "ko": "인천 문학박태환수영장 국민체육센터",
+      "district": "Michuhol-gu, Incheon",
+      "districtKo": "인천 미추홀구 문학동",
+      "aliases": [
+        "문학경기장역",
+        "미추홀"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_incheon_paradise_fitness",
+      "region": "incheon",
+      "name": "Paradise City Incheon Fitness",
+      "ko": "파라다이스시티 피트니스",
+      "district": "Jung-gu, Incheon",
+      "districtKo": "인천 중구 운서동",
+      "aliases": [
+        "영종도",
+        "인천공항"
+      ],
+      "preset": "hotel_gym",
+      "brands": [
+        "technogym",
+        "life_fitness"
+      ],
+      "smithBarKg": 10,
+      "source": "public_directory"
+    }
+  ]
+}

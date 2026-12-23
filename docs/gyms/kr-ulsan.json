@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "ulsan",
+  "gyms": [
+    {
+      "id": "kr_ulsan_healthboy_samsan",
+      "region": "ulsan",
+      "name": "HealthBoy Gym Ulsan Samsan",
+      "ko": "헬스보이짐 울산삼산점",
+      "district": "Nam-gu, Ulsan",
+      "districtKo": "울산 남구 삼산동",
+      "aliases": [
+        "삼산로",
+        "태화강역"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_ulsan_gymboxx_ugeo",
+      "region": "ulsan",
+      "name": "Gymboxx University of Ulsan",
+      "ko": "짐박스 울산대점",
+      "district": "Nam-gu, Ulsan",
+      "districtKo": "울산 남구 무거동",
+      "aliases": [
+        "울산대",
+        "무거동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_ulsan_munsu_public",
+      "region": "ulsan",
+      "name": "Ulsan Munsu National Sports Center",
+      "ko": "울산 문수실내수영장 국민체육센터",
+      "district": "Nam-gu, Ulsan",
+      "districtKo": "울산 남구 옥동",
+      "aliases": [
+        "문수체육공원",
+        "옥동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_ulsan_donggu_public",
+      "region": "ulsan",
+      "name": "Ulsan Dong-gu National Sports Center",
+      "ko": "울산 동구 국민체육센터",
+      "district": "Dong-gu, Ulsan",
+      "districtKo": "울산 동구 화정동",
+      "aliases": [
+        "일산해수욕장",
+        "방어진"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

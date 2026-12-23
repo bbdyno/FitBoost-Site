@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "jeju",
+  "gyms": [
+    {
+      "id": "kr_jeju_healthboy_nohyeong",
+      "region": "jeju",
+      "name": "HealthBoy Gym Jeju Nohyeong",
+      "ko": "헬스보이짐 제주노형점",
+      "district": "Jeju-si, Jeju",
+      "districtKo": "제주 제주시 노형동",
+      "aliases": [
+        "신제주",
+        "연동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeju_gymboxx_ido",
+      "region": "jeju",
+      "name": "Gymboxx Jeju City Hall",
+      "ko": "짐박스 제주시청점",
+      "district": "Jeju-si, Jeju",
+      "districtKo": "제주 제주시 이도이동",
+      "aliases": [
+        "제주시청",
+        "이도동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeju_sarabong_public",
+      "region": "jeju",
+      "name": "Jeju Sarabong National Sports Center",
+      "ko": "제주 사라봉다목적체육관 국민체육센터",
+      "district": "Jeju-si, Jeju",
+      "districtKo": "제주 제주시 건입동",
+      "aliases": [
+        "제주항",
+        "사라봉"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeju_seogwipo_public",
+      "region": "jeju",
+      "name": "Seogwipo National Sports Center",
+      "ko": "서귀포 국민체육센터",
+      "district": "Seogwipo-si, Jeju",
+      "districtKo": "제주 서귀포시 강창학로",
+      "aliases": [
+        "중문",
+        "서귀포월드컵경기장"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_jeju_shilla_fitness",
+      "region": "jeju",
+      "name": "The Shilla Jeju Fitness",
+      "ko": "제주신라호텔 피트니스",
+      "district": "Seogwipo-si, Jeju",
+      "districtKo": "제주 서귀포시 색달동",
+      "aliases": [
+        "중문관광단지",
+        "색달"
+      ],
+      "preset": "hotel_gym",
+      "brands": [
+        "technogym",
+        "life_fitness"
+      ],
+      "smithBarKg": 10,
+      "source": "public_directory"
+    }
+  ]
+}

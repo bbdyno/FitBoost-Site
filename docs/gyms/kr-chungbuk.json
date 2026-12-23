@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "chungbuk",
+  "gyms": [
+    {
+      "id": "kr_chungbuk_healthboy_cheongju",
+      "region": "chungbuk",
+      "name": "HealthBoy Gym Cheongju Seongan-gil",
+      "ko": "헬스보이짐 청주성안길점",
+      "district": "Sangdang-gu, Cheongju, Chungbuk",
+      "districtKo": "충북 청주시 상당구 북문로",
+      "aliases": [
+        "성안길",
+        "청주시청"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungbuk_gymboxx_cbnu",
+      "region": "chungbuk",
+      "name": "Gymboxx CBNU",
+      "ko": "짐박스 충북대점",
+      "district": "Seowon-gu, Cheongju, Chungbuk",
+      "districtKo": "충북 청주시 서원구 사창동",
+      "aliases": [
+        "충북대",
+        "사창사거리"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "life_fitness",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungbuk_cheongju_public",
+      "region": "chungbuk",
+      "name": "Cheongju Olympic Memorial Sports Center",
+      "ko": "청주 올림픽기념 국민생활관",
+      "district": "Seowon-gu, Cheongju, Chungbuk",
+      "districtKo": "충북 청주시 서원구 사직동",
+      "aliases": [
+        "청주종합운동장",
+        "사직동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_chungbuk_chungju_public",
+      "region": "chungbuk",
+      "name": "Chungju Hoam National Sports Center",
+      "ko": "충주 호암국민체육센터",
+      "district": "Chungju, Chungbuk",
+      "districtKo": "충북 충주시 호암동",
+      "aliases": [
+        "호암지",
+        "충주역"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

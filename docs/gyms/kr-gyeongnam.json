@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "gyeongnam",
+  "gyms": [
+    {
+      "id": "kr_gyeongnam_healthboy_changwon",
+      "region": "gyeongnam",
+      "name": "HealthBoy Gym Changwon Sangnam",
+      "ko": "헬스보이짐 창원상남점",
+      "district": "Seongsan-gu, Changwon, Gyeongnam",
+      "districtKo": "경남 창원시 성산구 상남동",
+      "aliases": [
+        "상남시장",
+        "창원시청"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "hammer_strength",
+        "panatta"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongnam_able_gimhae",
+      "region": "gyeongnam",
+      "name": "Able Gym Gimhae Naeoe",
+      "ko": "에이블짐 김해내외점",
+      "district": "Gimhae, Gyeongnam",
+      "districtKo": "경남 김해시 내동",
+      "aliases": [
+        "수로왕릉역",
+        "내외동"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "panatta",
+        "newtech"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongnam_spoany_yangsan",
+      "region": "gyeongnam",
+      "name": "SpoAny Yangsan Central",
+      "ko": "스포애니 양산중부점",
+      "district": "Yangsan, Gyeongnam",
+      "districtKo": "경남 양산시 중부동",
+      "aliases": [
+        "양산역",
+        "물금"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "newtech",
+        "life_fitness",
+        "matrix"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongnam_changwon_public",
+      "region": "gyeongnam",
+      "name": "Changwon Civic Sports Center",
+      "ko": "창원 시민생활체육관",
+      "district": "Seongsan-gu, Changwon, Gyeongnam",
+      "districtKo": "경남 창원시 성산구 중앙동",
+      "aliases": [
+        "성산구",
+        "마산"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gyeongnam_jinju_public",
+      "region": "gyeongnam",
+      "name": "Jinju National Sports Center",
+      "ko": "진주 실내체육관 국민체육센터",
+      "district": "Jinju, Gyeongnam",
+      "districtKo": "경남 진주시 초전동",
+      "aliases": [
+        "진주혁신도시",
+        "경상국립대"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}

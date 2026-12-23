@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "region": "gangwon",
+  "gyms": [
+    {
+      "id": "kr_gangwon_chuncheon_public",
+      "region": "gangwon",
+      "name": "Chuncheon National Sports Center",
+      "ko": "춘천 국민체육센터",
+      "district": "Chuncheon, Gangwon",
+      "districtKo": "강원 춘천시 석사동",
+      "aliases": [
+        "남춘천역",
+        "강원대"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gangwon_wonju_musil",
+      "region": "gangwon",
+      "name": "Able Gym Wonju Musil",
+      "ko": "에이블짐 원주무실점",
+      "district": "Wonju, Gangwon",
+      "districtKo": "강원 원주시 무실동",
+      "aliases": [
+        "원주시청",
+        "원주혁신도시"
+      ],
+      "preset": "commercial_full",
+      "brands": [
+        "hammer_strength",
+        "newtech",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gangwon_gangneung_public",
+      "region": "gangwon",
+      "name": "Gangneung Olympic Park Sports Center",
+      "ko": "강릉 올림픽파크 국민체육센터",
+      "district": "Gangneung, Gangwon",
+      "districtKo": "강원 강릉시 포남동",
+      "aliases": [
+        "강릉역",
+        "교동"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "drax"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    },
+    {
+      "id": "kr_gangwon_sokcho_fitness",
+      "region": "gangwon",
+      "name": "Sokcho National Sports Center",
+      "ko": "설악 워터피아·속초 국민체육센터",
+      "district": "Sokcho, Gangwon",
+      "districtKo": "강원 속초시 교동",
+      "aliases": [
+        "속초",
+        "청초호"
+      ],
+      "preset": "public_center",
+      "brands": [
+        "kaesun",
+        "lexco"
+      ],
+      "smithBarKg": 15,
+      "source": "public_directory"
+    }
+  ]
+}
