@@ -21,7 +21,9 @@
         "panatta"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "ulsan_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_ulsan_gymboxx_ugeo",

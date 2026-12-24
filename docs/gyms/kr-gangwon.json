@@ -21,7 +21,9 @@
         "lexco"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "gangwon_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_gangwon_wonju_musil",

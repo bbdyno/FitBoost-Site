@@ -21,7 +21,9 @@
         "newtech"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "daejeon_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_daejeon_gymboxx_gungdong",

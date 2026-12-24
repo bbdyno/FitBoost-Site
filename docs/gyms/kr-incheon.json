@@ -21,7 +21,9 @@
         "drax"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "incheon_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_incheon_able_songdo",

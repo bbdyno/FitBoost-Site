@@ -21,7 +21,9 @@
         "panatta"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "gyeongnam_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_gyeongnam_able_gimhae",

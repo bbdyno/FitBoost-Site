@@ -21,7 +21,9 @@
         "panatta"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "jeonnamgwangju_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_jngj_able_suwan",

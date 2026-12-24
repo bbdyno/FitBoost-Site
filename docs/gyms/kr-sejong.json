@@ -21,7 +21,9 @@
         "newtech"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "sejong_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_sejong_healthboy_dodam",

@@ -21,7 +21,9 @@
         "panatta"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "jeonbuk_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_jeonbuk_gymboxx_jbnu",

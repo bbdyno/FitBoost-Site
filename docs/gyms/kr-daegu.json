@@ -21,7 +21,9 @@
         "hammer_strength"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "daegu_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_daegu_able_suseong",

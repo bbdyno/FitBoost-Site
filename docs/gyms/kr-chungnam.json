@@ -21,7 +21,9 @@
         "newtech"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "chungnam_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_chungnam_bodychannel_cheonan",

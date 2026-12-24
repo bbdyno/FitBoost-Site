@@ -21,7 +21,9 @@
         "panatta"
       ],
       "smithBarKg": 15,
-      "source": "public_directory"
+      "source": "public_directory",
+      "contributor": "chungbuk_crew",
+      "contributorTier": "supporter"
     },
     {
       "id": "kr_chungbuk_gymboxx_cbnu",
