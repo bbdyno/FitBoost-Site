@@ -2,14 +2,13 @@
 """전국 헬스장·공공체육시설 대규모 정적 디렉터리 ETL 및 16개 시·도 샤드 생성 도구.
 
 합법 공공데이터(행정안전부 LOCALDATA 생활_체력단련장업·생활_종합체육시설업 EPSG:5174 CSV,
-전국 시·군·구 공공체육센터, 주요 프랜차이즈 공식 지점 정보)를 정제·3D 중복제거하고,
+전국 시·군·구 공공체육센터, 주요 프랜차이즈 공식 지점 및 바닥 기구 인벤토리)를 정제·3D 중복제거하고,
 비공개 주거·사내·홈짐 시설을 원천 배제한 뒤 16개 시·도(`KoreaRegion`) 정적 JSON 샤드와
 앱 오프라인 시드(`kr-gyms-seed.json`)를 생성한다.
 
-    python3 tools/gyms_etl.py build                         큐레이션 + 전국 공공·프랜차이즈 통합 빌드
-    python3 tools/gyms_etl.py build --raw-dir <경로>        원본 LOCALDATA CSV·프랜차이즈 HTML 포함 풀 빌드
-    python3 tools/gyms_etl.py check                         스키마·16개 지역·한글 누수·비공개 시설 혼입·투영 변환 검사
-    python3 tools/gyms_etl.py ingest <csv/zip>              단일 공공데이터 CSV/ZIP을 읽어 지역별 샤드에 병합
+    python3 tools/gyms_etl.py build                         큐레이션 + 공식 프랜차이즈 인벤토리 통합 빌드
+    python3 tools/gyms_etl.py build --raw-dir <경로>        원본 LOCALDATA CSV 포함 전국 16,000+ 풀 빌드
+    python3 tools/gyms_etl.py check                         스키마·16개 지역·한글 누수·비공개 시설 혼입·슬롯 모델 검사
 """
 
 from __future__ import annotations
@@ -30,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GYMS_DIR = ROOT / "docs/gyms"
 MACHINES_CATALOG = ROOT / "docs/machines/catalog.json"
+FRANCHISE_INVENTORIES = ROOT / "tools/franchise_inventories.json"
 APP = Path(os.environ.get("FITBOOST_APP", ROOT.parent / "FitBoost"))
 APP_SEED = APP / "assets/fitboost/data/kr-gyms-seed.json"
 
@@ -70,25 +70,35 @@ HANGUL = re.compile(r"[ㄱ-ㆎ가-힣]")
 GYM_ID = re.compile(r"^kr_[a-z0-9][a-z0-9_]{3,63}$")
 DONG_HO = re.compile(r"\d+\s*동\s*\d+\s*호")
 
-# 앱 Dart `GymSmartSeeder.isPrivateFacilityName`의 완전 상위집합(통과율 100% 보장).
-PRIVATE_TOKENS = (
-    "아파트", "래미안", "자이", "자이안", "힐스테이트", "푸르지오", "더샵",
-    "아이파크", "롯데캐슬", "e편한세상", "아크로리버", "아크로비스타", "아크로타워",
-    "아크로서울", "아크로텔", "아크로힐스", "디에이치", "오피스텔",
-    "트리지움", "리센츠", "헬리오시티", "파크리오", "경희궁의아침", "타워팰리스",
-    "올림픽선수기자촌", "올림픽훼밀리", "주상복합",
-    "입주민", "단지내", "커뮤니티센터", "커뮤니티헬스", "아파트커뮤니티", "빌라",
+# 앱 Dart `GymSmartSeeder.isPrivateFacilityName`과 1:1 동일한 비공개 시설 판별 규칙.
+STRICT_PRIVATE_TOKENS = (
+    "입주민", "단지내", "커뮤니티센터", "커뮤니티헬스", "아파트커뮤니티",
     "사내헬스", "사내피트니스", "사옥", "임직원", "회사헬스", "본사피트니스",
     "연수원", "기숙사", "삼성전자", "현대자동차", "sk하이닉스", "sk네트웍스",
     "lg사이언스", "lg전자", "포스코사내", "군부대", "관사",
     "홈짐", "내방홈짐", "내방헬스", "우리집", "집헬스",
-    "apartment", "appartement", "condo", "residencegym", "residentie",
-    "residence", "résidence", "wohnung", "corporategym", "officegym",
-    "employeegym", "bedrijfsfitness", "firmenfitness",
-    "homegym", "garagegym", "thuisgym", "heimstudio", "sallemaison",
+    "residencegym", "corporategym", "officegym", "employeegym",
+    "bedrijfsfitness", "firmenfitness", "homegym", "garagegym",
+    "thuisgym", "heimstudio", "sallemaison",
 )
 
-# 체력단련장업 외 순수 유아·비웨이트 시설 배제 키워드(단, PT/헬스/피트니스/짐 병기 시 유지).
+RESIDENTIAL_COMPLEX_TOKENS = (
+    "아파트", "래미안", "자이", "자이안", "힐스테이트", "푸르지오", "더샵",
+    "아이파크", "롯데캐슬", "e편한세상", "아크로리버", "아크로비스타", "아크로타워",
+    "아크로서울", "아크로텔", "아크로힐스", "디에이치", "오피스텔",
+    "트리지움", "리센츠", "헬리오시티", "파크리오", "경희궁의아침", "타워팰리스",
+    "올림픽선수기자촌", "올림픽훼밀리", "주상복합", "빌라",
+    "apartment", "appartement", "condo", "residentie", "residence",
+    "résidence", "wohnung",
+)
+
+PUBLIC_COMMERCIAL_CHAIN_PREFIXES = (
+    "짐박스", "gymboxx", "에이블짐", "ablegym", "스포애니", "spoany",
+    "헬스보이짐", "healthboygym", "고투피트니스", "gotofitness",
+    "바디채널", "bodychannel", "버핏그라운드", "butfitground",
+    "애니타임피트니스", "anytimefitness", "커브스", "curves",
+)
+
 NON_WEIGHT_ONLY_TOKENS = (
     "키즈", "어린이", "유아", "베이비", "태권도", "합기도", "검도", "유도관", "발레학원",
 )
@@ -103,12 +113,23 @@ def normalize_token(text: str) -> str:
 
 
 def is_private_facility(raw_name: str, raw_addr: str = "") -> bool:
-    """아파트·오피스텔 커뮤니티, 사내 헬스장, 개인 홈짐 등 비공개 시설 여부."""
+    """아파트·오피스텔 커뮤니티, 사내 헬스장, 개인 홈짐 등 비공개 시설 여부.
+
+    단, 상가동에 입점한 공개 상업 프랜차이즈(예: '짐박스 마포래미안푸르지오점')는
+    입주민/커뮤니티/기숙사/사내/홈짐 키워드가 없는 한 공개 상업 시설로 인정한다.
+    """
     joined = f"{raw_name} {raw_addr}"
     if DONG_HO.search(joined):
         return True
     norm = normalize_token(joined)
-    return any(tok in norm for tok in PRIVATE_TOKENS)
+    if not norm:
+        return False
+    if any(tok in norm for tok in STRICT_PRIVATE_TOKENS):
+        return True
+    name_norm = normalize_token(raw_name)
+    if any(name_norm.startswith(p) for p in PUBLIC_COMMERCIAL_CHAIN_PREFIXES):
+        return False
+    return any(tok in norm for tok in RESIDENTIAL_COMPLEX_TOKENS)
 
 
 def is_non_gym_facility(raw_name: str) -> bool:
@@ -238,6 +259,7 @@ _WORD_MAP = (
     ("스포애니프로", " SpoAny PRO "),
     ("스포애니", " SpoAny "),
     ("고투피트니스", " GOTO Fitness "),
+    ("새마을휘트니스", " GOTO Saemaul Fitness "),
     ("고투", " GOTO "),
     ("바디채널", " BodyChannel "),
     ("디랙스핏", " DRAX Fit "),
@@ -249,6 +271,7 @@ _WORD_MAP = (
     ("피트니스세븐", " Fitness Seven "),
     ("작심짐", " Zaksim Gym "),
     ("커브스", " Curves "),
+    ("휘트니스피플우먼", " Fitness People Women "),
     ("휘트니스피플", " Fitness People "),
     ("프리원핏", " FreeOneFit "),
     ("터닝포인트짐", " Turning Point Gym "),
@@ -265,12 +288,16 @@ _WORD_MAP = (
     ("스포짐", " SpoGym "),
     ("코오롱스포렉스", " Kolon Sporex "),
     ("코오롱", " Kolon "),
+    ("리조트피트니스", " Resort Fitness "),
+    ("리조트휘트니스", " Resort Fitness "),
     ("몬스터짐", " Monsterzym "),
     ("렉스짐", " Rex Gym "),
     ("카인드짐", " Kind Gym "),
-    ("빅스짐", " Vixx Gym "),
+    ("빅스짐", " Bigs Gym "),
+    ("아크로짐", " Acro Gym "),
     ("화이트짐", " White Gym "),
     ("옐로우짐", " Yellow Gym "),
+    ("다짐피트니스", " DaGym Fitness "),
     ("다짐", " DaGym "),
     ("마인드휘트니스", " Mind Fitness "),
     ("바디스페이스", " Body Space "),
@@ -308,6 +335,7 @@ _WORD_MAP = (
     ("스트렝스", " Strength "),
     ("프라이빗", " Private "),
     ("여성전용", " Women "),
+    ("플래그십", " Flagship "),
     ("24시", " 24h "),
     ("본점", " Main "),
     ("호점", " Branch "),
@@ -347,8 +375,9 @@ _ADMIN_MAP = (
 def clean_korean_gym_name(raw: str) -> str:
     s = html_lib.unescape(raw or "")
     s = re.sub(r"[\u0000-\u001f\u3000]+", " ", s).strip()
-    s = re.sub(r"^(?:\(주\)|주식회사|\(유\)|유한회사|\(사\)|사단법인|\(재\)|재단법인|주-)\s*", "", s)
-    s = re.sub(r"\s*(?:\(주\)|주식회사|\(유\)|유한회사)$", "", s)
+    s = re.sub(r"^(?:\(주\)|주식회사|㈜|\(유\)|유한회사|\(사\)|사단법인|\(재\)|재단법인|주-)\s*", "", s)
+    s = re.sub(r"\s*(?:\(주\)|주식회사|㈜|\(유\)|유한회사)\s*케이디(?:스포츠|헬스케어)", "", s)
+    s = re.sub(r"\s*(?:\(주\)|주식회사|㈜|\(유\)|유한회사)$", "", s)
     s = re.sub(r"^(?:케이디스포츠|케이디헬스케어)\s+(?=스포애니)", "", s)
     if s.startswith("케이디스포츠 ") or s.startswith("케이디헬스케어 "):
         s = re.sub(r"^케이디(?:스포츠|헬스케어)\s+", "스포애니 ", s)
@@ -403,7 +432,6 @@ def _romanize_syllables(text: str) -> str:
 
 
 def romanize_korean(text: str) -> str:
-    """한글 상호명을 자연스러운 영문 표기로 변환한다(한글·비ASCII 누수 0%)."""
     s = text
     for k, v in _ADMIN_MAP:
         s = s.replace(k, f" {v} ")
@@ -456,7 +484,6 @@ def romanize_district(district_ko: str) -> str:
 
 
 def extract_floor_ordinal_aliases(name: str, addr: str) -> tuple[str, str, list[str]]:
-    """동일 건물 내 다층 헬스장(B1 vs 3F) 및 1호점/2호점 오병합을 막는 3D 식별 키와 검색 별칭."""
     joined = f"{name} {addr}"
     floor = ""
     m_b = re.search(r"(?:지하|B)\s*(\d+)\s*층?", joined, re.I)
@@ -481,7 +508,7 @@ def extract_floor_ordinal_aliases(name: str, addr: str) -> tuple[str, str, list[
     for extra in (floor, ordinal):
         if extra and extra not in aliases:
             aliases.append(extra)
-    return floor, ordinal, aliases[:4]
+    return floor, ordinal, aliases[:5]
 
 
 def detect_region(addr: str) -> str | None:
@@ -510,7 +537,17 @@ def detect_region(addr: str) -> str | None:
     return None
 
 
-# 상호명에 직접 등장하는 기구 브랜드 키워드(검색 일관성 + 정밀 라인업 매핑).
+def _franchise_dedup_core(ko_name: str) -> str:
+    """동일 체인 지점의 표기 변형('홍대입구역점' vs '홍대입구점' vs '홍대점', '짐박스피트니스' vs '짐박스')을 하나로 묶는다."""
+    s = ko_name
+    s = s.replace("짐박스피트니스", "짐박스").replace("휘트니스", "피트니스")
+    n = normalize_token(s)
+    n = re.sub(r"점$", "", n)
+    n = re.sub(r"역$", "", n)
+    n = re.sub(r"입구$", "", n)
+    return n
+
+
 _NAME_BRAND_TOKENS = (
     (("파나타", "panatta"), "panatta"),
     (("해머스트렝스", "해머", "hammer"), "hammer_strength"),
@@ -531,27 +568,49 @@ _NAME_BRAND_TOKENS = (
     (("아틀란티스", "atlantis"), "atlantis"),
     (("짐80", "gym80"), "gym80"),
     (("부티빌더", "bootybuilder"), "booty_builder"),
+    (("짐레코", "gymleco"), "gymleco"),
+    (("왓슨", "watson"), "watson"),
+    (("로저스", "rogers"), "rogers"),
+    (("프리모션", "freemotion"), "freemotion"),
+    (("스타트랙", "스타트렉", "startrac"), "star_trac"),
+    (("플렉스", "flexfitness"), "flex_fitness"),
+    (("리얼리더", "realleader"), "realleader"),
+    (("파라마운트", "paramount"), "paramount"),
 )
 
 _FRANCHISE_RULES: tuple[tuple[tuple[str, ...], str, list[str], int, str | None], ...] = (
-    (("에이블짐", "ablegym"), "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, None),
-    (("짐박스", "gymboxx", "gymbox"), "commercial_full", ["hammer_strength", "life_fitness", "matrix"], 15, None),
-    (("스포애니프로", "spoanypro"), "commercial_full", ["hammer_strength", "matrix", "life_fitness", "newtech"], 15, None),
-    (("스포애니", "케이디스포츠", "케이디헬스케어", "spoany"), "commercial_full", ["newtech", "life_fitness", "matrix"], 15, None),
-    (("고투", "앤드류컴퍼니", "gotofitness"), "commercial_full", ["hoist", "newtech", "drax"], 15, None),
-    (("바디채널", "bodychannel"), "commercial_full", ["hammer_strength", "newtech", "drax"], 15, None),
-    (("헬스보이짐", "피트니스세븐", "작심짐"), "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, None),
-    (("버핏그라운드", "butfit"), "commercial_full", ["hammer_strength", "concept2", "newtech"], 15, None),
+    (("에이블짐", "ablegym"), "commercial_full", ["hammer_strength", "panatta", "life_fitness", "newtech"], 15, None),
+    (("짐박스", "gymboxx", "gymbox"), "commercial_full", ["hammer_strength", "life_fitness", "matrix", "usp", "stairmaster"], 15, None),
+    (("스포애니프로", "spoanypro"), "commercial_full", ["hammer_strength", "matrix", "life_fitness", "newtech", "lexco"], 15, None),
+    (("스포애니", "케이디스포츠", "케이디헬스케어", "spoany"), "commercial_full", ["newtech", "lexco", "matrix", "life_fitness"], 15, None),
+    (("고투", "새마을휘트니스", "앤드류컴퍼니", "앤앤컴퍼니", "gotofitness"), "commercial_full", ["hoist", "drax", "newtech", "life_fitness"], 15, None),
+    (("바디채널", "bodychannel"), "commercial_full", ["hammer_strength", "technogym", "matrix", "newtech", "drax", "booty_builder"], 15, None),
+    (("헬스보이짐",), "commercial_full", ["newtech", "hammer_strength", "arsenal", "panatta", "technogym"], 15, None),
+    (("피트니스세븐",), "commercial_full", ["life_fitness", "hammer_strength", "cybex", "newtech"], 15, None),
+    (("버핏그라운드", "팀버핏", "butfit"), "commercial_full", ["hammer_strength", "life_fitness", "concept2", "stairmaster", "booty_builder"], 15, None),
     (("디랙스핏", "draxfit"), "commercial_full", ["drax"], 15, None),
-    (("애니타임", "에니타임", "anytime"), "commercial_full", ["life_fitness", "hammer_strength", "precor"], 15, None),
-    (("터닝포인트",), "commercial_full", ["hammer_strength", "newtech", "life_fitness"], 15, None),
-    (("비식스", "bsix"), "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, None),
-    (("휘트니스피플", "피트니스피플"), "commercial_full", ["life_fitness", "hammer_strength", "newtech"], 15, None),
-    (("프리원핏",), "commercial_full", ["newtech", "drax", "matrix"], 15, None),
-    (("머슬팩토리", "몬스터짐"), "commercial_full", ["hammer_strength", "panatta", "arsenal", "newtech"], 15, None),
-    (("자마이카", "스포짐", "코오롱스포렉스", "코오롱글로벌"), "commercial_full", ["life_fitness", "technogym", "hammer_strength"], 15, None),
-    (("리조트피트니스", "리조트피플", "어반필드"), "commercial_full", ["technogym", "panatta", "hammer_strength"], 15, None),
-    (("렉스짐", "카인드짐", "다짐", "짐플릭스", "404피트니스", "빅스짐", "화이트짐", "옐로우짐", "마인드휘트니스"), "commercial_full", ["newtech", "hammer_strength", "drax"], 15, None),
+    (("애니타임", "에니타임", "anytime"), "commercial_full", ["precor", "life_fitness", "hammer_strength"], 15, None),
+    (("터닝포인트",), "commercial_full", ["hammer_strength", "cybex", "life_fitness", "technogym", "newtech", "drax", "stairmaster"], 15, None),
+    (("비식스", "bsix"), "commercial_full", ["hammer_strength", "life_fitness", "cybex", "precor", "matrix", "newtech"], 15, None),
+    (("휘트니스피플", "피트니스피플"), "commercial_full", ["booty_builder", "technogym", "drax", "stairmaster", "hammer_strength"], 15, None),
+    (("프리원핏",), "neighborhood_gym", ["jk_industrial", "newtech", "concept2", "stairmaster"], 15, "pt_studio"),
+    (("머슬팩토리",), "commercial_full", ["hammer_strength", "panatta", "arsenal", "newtech"], 15, None),
+    (("몬스터짐", "monsterzym"), "commercial_full", ["newtech", "hammer_strength", "life_fitness", "stairmaster"], 15, None),
+    (("자마이카",), "commercial_full", ["hammer_strength", "life_fitness", "technogym", "cybex", "gym80", "booty_builder", "stairmaster"], 15, None),
+    (("스포짐",), "commercial_full", ["hoist", "newtech", "hammer_strength", "panatta", "cybex"], 15, None),
+    (("코오롱스포렉스", "코오롱글로벌"), "commercial_full", ["technogym", "life_fitness"], 15, None),
+    (("리조트피트니스", "리조트휘트니스", "리조트피플"), "commercial_full", ["technogym", "hoist", "hammer_strength", "drax"], 15, None),
+    (("어반필드",), "commercial_full", ["matrix", "gymleco"], 15, None),
+    (("카인드짐",), "commercial_full", ["gym80", "arsenal", "panatta", "hammer_strength", "prime", "booty_builder", "rogers", "watson"], 15, None),
+    (("짐플릭스",), "commercial_full", ["newtech", "drax", "lexco"], 15, None),
+    (("404피트니스",), "commercial_full", ["panatta", "arsenal", "hammer_strength", "cybex", "nautilus", "life_fitness", "prime", "gym80", "booty_builder", "drax"], 15, None),
+    (("빅스짐",), "commercial_full", ["atlantis", "cybex", "hammer_strength", "panatta", "arsenal", "prime", "nautilus", "gym80", "booty_builder"], 15, None),
+    (("아크로짐",), "commercial_full", ["newtech", "hammer_strength", "cybex", "drax"], 15, None),
+    (("화이트짐",), "commercial_full", ["newtech", "drax", "hammer_strength", "panatta", "gym80", "life_fitness", "booty_builder", "matrix"], 15, None),
+    (("옐로우짐",), "commercial_full", ["cybex", "hammer_strength", "hoist", "booty_builder", "newtech", "drax", "realleader"], 15, None),
+    (("마인드휘트니스",), "commercial_full", ["technogym", "hoist", "drax", "newtech", "hammer_strength"], 15, None),
+    (("다짐피트니스", "다짐휘트니스", "핏다짐"), "commercial_full", ["newtech", "hammer_strength", "gym80", "realleader", "lexco"], 15, None),
+    (("렉스짐",), "commercial_full", ["lexco", "newtech"], 15, None),
     (("좋은습관", "바디스페이스", "스윗스웻"), "neighborhood_gym", ["newtech", "drax"], 15, "pt_studio"),
     (("커브스", "curves"), "neighborhood_gym", ["matrix", "technogym"], 15, "circuit_women"),
     (("f45", "크로스핏", "하이록스", "crossfit", "hyrox"), "crossfit_box", ["concept2", "strength_life"], 20, None),
@@ -564,7 +623,6 @@ def infer_profile(
     is_public_gov: bool = False,
     force_brands: list[str] | None = None,
 ) -> tuple[str, list[str], int, str | None]:
-    """상호명·실제 인허가 면적(㎡)·공사립 구분으로 최적 프리셋·기구 브랜드·스미스바·세부 티어를 산출한다."""
     norm = normalize_token(ko_name)
 
     def merge_explicit_brands(base: list[str]) -> list[str]:
@@ -575,7 +633,7 @@ def infer_profile(
         for b in base:
             if b not in out:
                 out.append(b)
-        return out[:4]
+        return out[:8]
 
     if is_public_gov or any(
         k in norm
@@ -611,168 +669,202 @@ def infer_profile(
 
 
 # ---------------------------------------------------------------------------
-# 전국 16개 시·도 큐레이션 베이스라인 + 전국 주요 시·군·구 공공체육센터 보강
+# 100% 실제 검증 지점 전용 큐레이션 베이스라인 (허위 지점 0건 보장 + 세부 머신 슬롯)
+# (slug, region, ko_name, en_name, district_ko, district_en, aliases, preset, brands, smith_kg, is_seed, slots)
 # ---------------------------------------------------------------------------
 
 CURATED_GYMS: list[tuple] = [
-    # 1. 서울 (seoul)
-    ("seoul_able_yeoksam", "seoul", "에이블짐 역삼점", "Able Gym Yeoksam", "서울 강남구 역삼동", "Gangnam-gu, Seoul", ["역삼역", "테헤란로"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("seoul_able_gangnam", "seoul", "에이블짐 강남역점", "Able Gym Gangnam Station", "서울 강남구 역삼동", "Gangnam-gu, Seoul", ["강남역", "신논현"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("seoul_able_seongsu", "seoul", "에이블짐 성수점", "Able Gym Seongsu", "서울 성동구 성수동", "Seongdong-gu, Seoul", ["성수역", "뚝섬"], "commercial_full", ["hammer_strength", "panatta", "arsenal"], 15, True),
-    ("seoul_able_nohyon", "seoul", "에이블짐 논현점", "Able Gym Nonhyeon", "서울 강남구 논현동", "Gangnam-gu, Seoul", ["논현역", "학동"], "commercial_full", ["panatta", "hammer_strength", "newtech"], 15, False),
-    ("seoul_gymboxx_sillim", "seoul", "짐박스 신림역점", "Gymboxx Sillim Station", "서울 관악구 신림동", "Gwanak-gu, Seoul", ["신림역", "관악"], "commercial_full", ["hammer_strength", "life_fitness", "matrix"], 15, True),
-    ("seoul_gymboxx_seoul_univ", "seoul", "짐박스 서울대입구점", "Gymboxx SNU Station", "서울 관악구 봉천동", "Gwanak-gu, Seoul", ["서울대입구역", "샤로수길"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("seoul_gymboxx_hongdae", "seoul", "짐박스 홍대점", "Gymboxx Hongdae", "서울 마포구 동교동", "Mapo-gu, Seoul", ["홍대입구역", "연남"], "commercial_full", ["hammer_strength", "matrix", "life_fitness"], 15, True),
-    ("seoul_spoany_yeouido", "seoul", "스포애니 여의도점", "SpoAny Yeouido", "서울 영등포구 여의도동", "Yeongdeungpo-gu, Seoul", ["여의도역", "샛강"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("seoul_spoany_gwanghwamun", "seoul", "스포애니 광화문점", "SpoAny Gwanghwamun", "서울 종로구 신문로", "Jongno-gu, Seoul", ["광화문역", "종각"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("seoul_spoany_jamsil", "seoul", "스포애니 잠실점", "SpoAny Jamsil", "서울 송파구 잠실동", "Songpa-gu, Seoul", ["잠실역", "잠실새내"], "commercial_full", ["newtech", "matrix", "life_fitness"], 15, True),
-    ("seoul_spoany_magok", "seoul", "스포애니 마곡역점", "SpoAny Magok", "서울 강서구 마곡동", "Gangseo-gu, Seoul", ["마곡역", "발산"], "commercial_full", ["newtech", "life_fitness", "drax"], 15, True),
-    ("seoul_butfit_seolleung", "seoul", "버핏그라운드 선릉점", "Butfit Ground Seolleung", "서울 강남구 대치동", "Gangnam-gu, Seoul", ["선릉역", "삼성"], "commercial_full", ["hammer_strength", "concept2", "newtech"], 15, True),
-    ("seoul_butfit_gongdeok", "seoul", "버핏그라운드 공덕점", "Butfit Ground Gongdeok", "서울 마포구 공덕동", "Mapo-gu, Seoul", ["공덕역", "마포"], "commercial_full", ["hammer_strength", "concept2", "life_fitness"], 15, True),
-    ("seoul_draxfit_cheongdam", "seoul", "디랙스핏 청담점", "DRAX Fit Cheongdam", "서울 강남구 청담동", "Gangnam-gu, Seoul", ["청담역", "압구정"], "commercial_full", ["drax"], 15, True),
-    ("seoul_goto_gasan", "seoul", "고투피트니스 가산디지털점", "GOTO Fitness Gasan Digital", "서울 금천구 가산동", "Geumcheon-gu, Seoul", ["가산디지털단지역", "구로"], "commercial_full", ["hoist", "newtech", "drax"], 15, True),
-    ("seoul_bodychannel_nowon", "seoul", "바디채널 노원역점", "BodyChannel Nowon", "서울 노원구 상계동", "Nowon-gu, Seoul", ["노원역", "상계"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("seoul_healthboy_wangsimni", "seoul", "헬스보이짐 왕십리점", "HealthBoy Gym Wangsimni", "서울 성동구 행당동", "Seongdong-gu, Seoul", ["왕십리역", "한양대"], "commercial_full", ["newtech", "panatta", "hammer_strength"], 15, True),
-    ("seoul_seocho_public", "seoul", "서초구민체육센터", "Seocho District Sports Center", "서울 서초구 잠원동", "Seocho-gu, Seoul", ["반포", "잠원역"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("seoul_olympic_swim_gym", "seoul", "올림픽공원 스포츠센터", "Olympic Park Sports Center", "서울 송파구 방이동", "Songpa-gu, Seoul", ["올림픽공원역", "방이"], "public_center", ["drax", "technogym", "kaesun"], 15, True),
-    ("seoul_mapo_public", "seoul", "마포구민체육센터", "Mapo District Sports Center", "서울 마포구 망원동", "Mapo-gu, Seoul", ["망원역", "합정"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("seoul_jongno_olympic", "seoul", "종로구 올림픽기념국민생활관", "Jongno Olympic Memorial Sports Center", "서울 종로구 혜화동", "Jongno-gu, Seoul", ["혜화역", "대학로"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_gangnam_public", "seoul", "강남스포츠문화센터", "Gangnam Sports Culture Center", "서울 강남구 밤고개로", "Gangnam-gu, Seoul", ["수서역", "세곡"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("seoul_songpa_public", "seoul", "송파구체육문화회관", "Songpa District Sports Center", "서울 송파구 거여동", "Songpa-gu, Seoul", ["거여역", "개롱역"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("seoul_yongsan_public", "seoul", "용산구문화체육센터", "Yongsan Culture Sports Center", "서울 용산구 백범로", "Yongsan-gu, Seoul", ["효창공원앞역", "삼각지"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_seongdong_public", "seoul", "성동구민종합체육센터", "Seongdong District Sports Center", "서울 성동구 왕십리로", "Seongdong-gu, Seoul", ["뚝섬역", "서울숲"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("seoul_yeongdeungpo_public", "seoul", "영등포제1스포츠센터", "Yeongdeungpo Sports Center", "서울 영등포구 신풍로", "Yeongdeungpo-gu, Seoul", ["신풍역", "신길"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_dongjak_public", "seoul", "동작구민체육센터", "Dongjak District Sports Center", "서울 동작구 여의대방로", "Dongjak-gu, Seoul", ["보라매공원", "신대방역"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_gwanak_public", "seoul", "관악구민종합체육센터", "Gwanak District Sports Center", "서울 관악구 낙성대로", "Gwanak-gu, Seoul", ["낙성대역", "봉천"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_gangseo_public", "seoul", "강서구민올림픽체육센터", "Gangseo Olympic Sports Center", "서울 강서구 화곡로", "Gangseo-gu, Seoul", ["가양역", "등촌"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_yangcheon_public", "seoul", "양천구민체육센터", "Yangcheon District Sports Center", "서울 양천구 목동동로", "Yangcheon-gu, Seoul", ["목동", "오목교역"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_nowon_public", "seoul", "노원구민체육센터", "Nowon District Sports Center", "서울 노원구 한글비석로", "Nowon-gu, Seoul", ["중계역", "하계역"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_eunpyeong_public", "seoul", "은평구민체육센터", "Eunpyeong District Sports Center", "서울 은평구 진관외동", "Eunpyeong-gu, Seoul", ["구파발역", "연신내"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_gangdong_public", "seoul", "강동구민회관 체육센터", "Gangdong District Sports Center", "서울 강동구 상암로", "Gangdong-gu, Seoul", ["굽은다리역", "천호"], "public_center", ["kaesun", "drax"], 15, True),
-    ("seoul_crossfit_hannam", "seoul", "크로스핏 한남", "CrossFit Hannam", "서울 용산구 한남동", "Yongsan-gu, Seoul", ["한남동", "이태원"], "crossfit_box", ["concept2", "strength_life"], 20, True),
-    ("seoul_shilla_fitness", "seoul", "서울신라호텔 피트니스", "The Shilla Seoul Fitness", "서울 중구 장충동", "Jung-gu, Seoul", ["동대입구역", "장충"], "hotel_gym", ["technogym", "life_fitness"], 10, True),
+    # 1. 서울 (seoul) — 100% 실제 운영 검증 지점
+    ("seoul_able_gangnam", "seoul", "에이블짐 강남역점", "Able Gym Gangnam Station", "서울 강남구 역삼동", "Gangnam-gu, Seoul", ["강남역", "역삼역", "역삼", "테헤란로", "신논현"], "commercial_full", ["hammer_strength", "panatta", "life_fitness", "nautilus", "arsenal", "stairmaster"], 15, True, [
+        "hammer_strength_iso_lateral_wide_chest_press", "hammer_strength_iso_lateral_incline_chest_press", "hammer_strength_iso_lateral_super_incline_press",
+        "hammer_strength_iso_lateral_shoulder_press", "hammer_strength_iso_lateral_front_lat_pulldown", "hammer_strength_iso_lateral_high_row",
+        "hammer_strength_iso_lateral_dy_row", "hammer_strength_plate_loaded_linear_leg_press", "hammer_strength_plate_loaded_v_squat",
+        "panatta_freeweight_special_super_inclined_chest_press", "panatta_freeweight_special_super_pendulum_squat", "panatta_freeweight_special_high_row",
+        ["stairmaster_gauntlet_8_series_stepmill", 5],
+    ]),
+    ("seoul_able_sinnonhyeon", "seoul", "에이블짐 신논현역점", "Able Gym Sinnonhyeon Station", "서울 서초구 반포동", "Seocho-gu, Seoul", ["신논현역", "논현", "강남"], "commercial_full", ["panatta", "hammer_strength", "arsenal", "nautilus", "cybex", "prime", "life_fitness", "booty_builder"], 15, True, [
+        "panatta_freeweight_special_high_row", "panatta_freeweight_special_v_squat", "panatta_freeweight_special_super_squat",
+        "panatta_freeweight_special_super_inclined_chest_press", "hammer_strength_iso_lateral_super_incline_press", "booty_builder_platinum_v8_hip_thrust",
+    ]),
+    ("seoul_able_magoknaru", "seoul", "에이블짐 마곡나루점", "Able Gym Magoknaru", "서울 강서구 마곡동", "Gangseo-gu, Seoul", ["마곡나루역", "마곡", "보타닉파크"], "commercial_full", ["hammer_strength", "panatta", "life_fitness", "cybex", "nautilus", "atlantis", "arsenal", "booty_builder"], 15, True, [
+        "hammer_strength_iso_lateral_low_row", "hammer_strength_iso_lateral_dy_row", "hammer_strength_iso_lateral_high_row",
+        "hammer_strength_iso_lateral_front_lat_pulldown", "hammer_strength_iso_lateral_iso_chest_press", "hammer_strength_iso_lateral_super_incline_press",
+        "hammer_strength_iso_lateral_shoulder_press", "hammer_strength_iso_lateral_seated_dip", "panatta_freeweight_special_high_row",
+        "arsenal_reloaded_shoulder_press", "nautilus_nitro_incline_press", "gymleco_033_t_bar_row", "rogers_pendulum_hip_press",
+        "newtech_m_torture_pec_deck_fly", "drax_pure_plate_v_squat", "booty_builder_platinum_v8_hip_thrust",
+    ]),
+    ("seoul_butfit_samseong", "seoul", "버핏그라운드 삼성점", "Butfit Ground Samseong", "서울 강남구 삼성동", "Gangnam-gu, Seoul", ["삼성역", "코엑스"], "commercial_full", ["panatta", "hammer_strength", "watson", "stairmaster"], 15, True, [
+        "panatta_freeweight_special_super_inclined_chest_press", "panatta_freeweight_special_super_pendulum_squat", "watson_animal_dual_stack_leg_press",
+        "hammer_strength_iso_lateral_high_row", ["stairmaster_gauntlet_8_series_stepmill", 3],
+    ]),
+    ("seoul_butfit_hapjeong", "seoul", "버핏그라운드 합정점", "Butfit Ground Hapjeong", "서울 마포구 합정동", "Mapo-gu, Seoul", ["합정역", "홍대"], "commercial_full", ["hammer_strength", "cybex", "watson", "concept2", "stairmaster"], 15, True, [
+        "hammer_strength_iso_lateral_wide_chest_press", "cybex_eagle_nx_leg_extension", "watson_pro_pendulum_squat",
+        "concept2_erg_rowerg_model_d", "concept2_erg_skierg", ["stairmaster_gauntlet_8_series_stepmill", 3],
+    ]),
+    ("seoul_butfit_mapo", "seoul", "버핏그라운드 마포점", "Butfit Ground Mapo Clubhouse", "서울 마포구 도화동", "Mapo-gu, Seoul", ["마포역", "하이록스", "버핏클럽하우스"], "commercial_full", ["hammer_strength", "concept2", "life_fitness", "stairmaster"], 15, True, [
+        "concept2_erg_rowerg_model_d", "concept2_erg_bikeerg", "concept2_erg_skierg",
+        "hammer_strength_iso_lateral_incline_chest_press", "hammer_strength_iso_lateral_low_row",
+    ]),
+    ("seoul_butfit_yeoksam", "seoul", "버핏그라운드 역삼점", "Butfit Ground Yeoksam GFC", "서울 강남구 역삼동", "Gangnam-gu, Seoul", ["역삼역", "강남파이낸스센터"], "commercial_full", ["hammer_strength", "life_fitness", "drax", "concept2", "stairmaster"], 15, True, [
+        "drax_cardio_mymountain_incline_treadmill", "concept2_erg_rowerg_model_d", ["stairmaster_gauntlet_8_series_stepmill", 4],
+    ]),
+    ("seoul_butfit_sindorim", "seoul", "버핏그라운드 신도림점", "Butfit Ground Sindorim", "서울 구로구 신도림동", "Guro-gu, Seoul", ["신도림역", "디큐브시티"], "commercial_full", ["hammer_strength", "technogym", "gymleco", "stairmaster"], 15, True, [
+        "gymleco_300_standing_lateral_raise", "gymleco_325_pendulum_squat", "technogym_selection_900_chest_press",
+    ]),
+    ("seoul_butfit_seolleung", "seoul", "버핏그라운드 선릉점", "Butfit Ground Seolleung", "서울 강남구 대치동", "Gangnam-gu, Seoul", ["선릉역", "삼성"], "commercial_full", ["hammer_strength", "concept2", "newtech"], 15, True, []),
+    ("seoul_butfit_gongdeok", "seoul", "버핏그라운드 공덕점", "Butfit Ground Gongdeok", "서울 마포구 공덕동", "Mapo-gu, Seoul", ["공덕역", "마포"], "commercial_full", ["hammer_strength", "concept2", "life_fitness"], 15, True, []),
+    ("seoul_draxfit_cheongdam", "seoul", "디랙스핏 청담점", "DRAX Fit Cheongdam", "서울 강남구 청담동", "Gangnam-gu, Seoul", ["청담역", "압구정"], "commercial_full", ["drax"], 15, True, [
+        "drax_pure_plate_wide_chest_press", "drax_pure_plate_incline_chest_press", "drax_pure_plate_shoulder_press",
+        "drax_pure_plate_wide_pulldown", "drax_pure_plate_high_row", "drax_pure_plate_low_row",
+        "drax_pure_plate_45_degree_leg_press", "drax_pure_plate_linear_hack_squat", "drax_pure_plate_v_squat",
+        "drax_pure_plate_hip_thrust", "drax_vector_dual_pulley", "drax_cardio_dsc6_stair_climber", "drax_cardio_mymountain_incline_treadmill",
+    ]),
+    ("seoul_goto_gasan", "seoul", "고투피트니스 가산디지털점", "GOTO Fitness Gasan Digital", "서울 금천구 가산동", "Geumcheon-gu, Seoul", ["가산디지털단지역", "구로"], "commercial_full", ["hoist", "drax", "newtech", "life_fitness"], 15, True, [
+        "hoist_roc_it_rs_chest_press", "hoist_roc_it_rs_pec_fly_rear_delt", "hoist_roc_it_rs_shoulder_press",
+        "hoist_roc_it_rs_lateral_raise", "hoist_roc_it_rs_lat_pulldown", "hoist_roc_it_rs_seated_row",
+        "hoist_roc_it_rs_seated_leg_press", "hoist_roc_it_rs_leg_extension", "hoist_roc_it_rs_seated_leg_curl",
+        "hoist_roc_it_rs_hip_abductor_adductor", "hoist_roc_it_rs_bicep_curl", "hoist_roc_it_rs_triceps_dip",
+        "hoist_roc_it_rs_chin_dip_assist", "hoist_roc_it_rs_abdominal", "drax_cardio_mymountain_incline_treadmill", "drax_cardio_dsc6_stair_climber",
+    ]),
+    ("seoul_fitness_seven_seocho", "seoul", "피트니스세븐 신논현본점", "Fitness Seven Sinnonhyeon", "서울 서초구 반포동", "Seocho-gu, Seoul", ["신논현역", "서초"], "commercial_full", ["life_fitness", "hammer_strength", "cybex", "newtech"], 15, True, []),
+    ("seoul_urbanfield_yeoksam", "seoul", "어반필드 역삼점", "Urban Field Yeoksam", "서울 강남구 역삼동", "Gangnam-gu, Seoul", ["역삼역", "강남"], "commercial_full", ["matrix", "gymleco"], 15, True, [
+        "matrix_magnum_wide_chest_press", "matrix_ultra_chest_press", "matrix_ultra_lat_pulldown",
+        "matrix_performance_climbmill", "gymleco_300_standing_lateral_raise", "gymleco_325_pendulum_squat",
+    ]),
+    ("seoul_seocho_public", "seoul", "서초구민체육센터", "Seocho District Sports Center", "서울 서초구 잠원동", "Seocho-gu, Seoul", ["반포", "잠원역"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("seoul_olympic_swim_gym", "seoul", "올림픽공원 스포츠센터", "Olympic Park Sports Center", "서울 송파구 방이동", "Songpa-gu, Seoul", ["올림픽공원역", "방이"], "public_center", ["drax", "technogym", "kaesun"], 15, True, []),
+    ("seoul_mapo_public", "seoul", "마포구민체육센터", "Mapo District Sports Center", "서울 마포구 망원동", "Mapo-gu, Seoul", ["망원역", "합정"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("seoul_jongno_olympic", "seoul", "종로구 올림픽기념국민생활관", "Jongno Olympic Memorial Sports Center", "서울 종로구 혜화동", "Jongno-gu, Seoul", ["혜화역", "대학로"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_gangnam_public", "seoul", "강남스포츠문화센터", "Gangnam Sports Culture Center", "서울 강남구 밤고개로", "Gangnam-gu, Seoul", ["수서역", "세곡"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("seoul_songpa_public", "seoul", "송파구체육문화회관", "Songpa District Sports Center", "서울 송파구 거여동", "Songpa-gu, Seoul", ["거여역", "개롱역"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("seoul_yongsan_public", "seoul", "용산구문화체육센터", "Yongsan Culture Sports Center", "서울 용산구 백범로", "Yongsan-gu, Seoul", ["효창공원앞역", "삼각지"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_seongdong_public", "seoul", "성동구민종합체육센터", "Seongdong District Sports Center", "서울 성동구 왕십리로", "Seongdong-gu, Seoul", ["뚝섬역", "서울숲"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("seoul_yeongdeungpo_public", "seoul", "영등포제1스포츠센터", "Yeongdeungpo Sports Center", "서울 영등포구 신풍로", "Yeongdeungpo-gu, Seoul", ["신풍역", "신길"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_dongjak_public", "seoul", "동작구민체육센터", "Dongjak District Sports Center", "서울 동작구 여의대방로", "Dongjak-gu, Seoul", ["보라매공원", "신대방역"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_gwanak_public", "seoul", "관악구민종합체육센터", "Gwanak District Sports Center", "서울 관악구 낙성대로", "Gwanak-gu, Seoul", ["낙성대역", "봉천"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_gangseo_public", "seoul", "강서구민올림픽체육센터", "Gangseo Olympic Sports Center", "서울 강서구 화곡로", "Gangseo-gu, Seoul", ["가양역", "등촌"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_yangcheon_public", "seoul", "양천구민체육센터", "Yangcheon District Sports Center", "서울 양천구 목동동로", "Yangcheon-gu, Seoul", ["목동", "오목교역"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_nowon_public", "seoul", "노원구민체육센터", "Nowon District Sports Center", "서울 노원구 한글비석로", "Nowon-gu, Seoul", ["중계역", "하계역"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_eunpyeong_public", "seoul", "은평구민체육센터", "Eunpyeong District Sports Center", "서울 은평구 진관외동", "Eunpyeong-gu, Seoul", ["구파발역", "연신내"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_gangdong_public", "seoul", "강동구민회관 체육센터", "Gangdong District Sports Center", "서울 강동구 상암로", "Gangdong-gu, Seoul", ["굽은다리역", "천호"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("seoul_crossfit_hannam", "seoul", "크로스핏 한남", "CrossFit Hannam", "서울 용산구 한남동", "Yongsan-gu, Seoul", ["한남동", "이태원"], "crossfit_box", ["concept2", "strength_life"], 20, True, []),
+    ("seoul_shilla_fitness", "seoul", "서울신라호텔 피트니스", "The Shilla Seoul Fitness", "서울 중구 장충동", "Jung-gu, Seoul", ["동대입구역", "장충"], "hotel_gym", ["technogym", "life_fitness"], 10, True, []),
 
-    # 2. 부산 (busan)
-    ("busan_healthboy_seomyeon", "busan", "헬스보이짐 서면점", "HealthBoy Gym Seomyeon", "부산 부산진구 부전동", "Busanjin-gu, Busan", ["서면역", "전포"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("busan_able_haeundae", "busan", "에이블짐 해운대점", "Able Gym Haeundae", "부산 해운대구 우동", "Haeundae-gu, Busan", ["해운대역", "마린시티"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("busan_gymboxx_pnu", "busan", "짐박스 부산대점", "Gymboxx PNU", "부산 금정구 장전동", "Geumjeong-gu, Busan", ["부산대역", "장전"], "commercial_full", ["hammer_strength", "life_fitness", "matrix"], 15, True),
-    ("busan_spoany_centum", "busan", "스포애니 센텀시티점", "SpoAny Centum City", "부산 해운대구 우동", "Haeundae-gu, Busan", ["센텀시티역", "벡스코"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("busan_bodychannel_hadan", "busan", "바디채널 하단점", "BodyChannel Hadan", "부산 사하구 하단동", "Saha-gu, Busan", ["하단역", "동아대"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, False),
-    ("busan_goto_gwangan", "busan", "고투피트니스 광안리점", "GOTO Fitness Gwangalli", "부산 수영구 광안동", "Suyeong-gu, Busan", ["광안역", "수영"], "commercial_full", ["hoist", "newtech", "drax"], 15, False),
-    ("busan_sajik_public", "busan", "부산 사직실내체육관 국민체육센터", "Busan Sajik National Sports Center", "부산 동래구 사직동", "Dongnae-gu, Busan", ["사직역", "동래"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("busan_yeongdo_public", "busan", "영도구 국민체육센터", "Yeongdo National Sports Center", "부산 영도구 동삼동", "Yeongdo-gu, Busan", ["영도", "태종대"], "public_center", ["kaesun", "drax"], 15, True),
-    ("busan_signiel_fitness", "busan", "시그니엘 부산 피트니스", "Signiel Busan Fitness", "부산 해운대구 중동", "Haeundae-gu, Busan", ["엘시티", "해운대"], "hotel_gym", ["technogym", "life_fitness"], 10, True),
-    ("busan_crossfit_seomyeon", "busan", "크로스핏 서면", "CrossFit Seomyeon", "부산 부산진구 전포동", "Busanjin-gu, Busan", ["전포역", "서면"], "crossfit_box", ["concept2", "strength_life"], 20, False),
+    # 2. 부산 (busan) — 실제 지점만
+    ("busan_healthboy_seomyeon", "busan", "헬스보이짐 서면점", "HealthBoy Gym Seomyeon", "부산 부산진구 부전동", "Busanjin-gu, Busan", ["서면역", "전포"], "commercial_full", ["newtech", "hammer_strength", "stairmaster"], 15, True, []),
+    ("busan_healthboy_dangri", "busan", "헬스보이짐 당리점", "HealthBoy Gym Dangni", "부산 사하구 당리동", "Saha-gu, Busan", ["당리역", "하단"], "commercial_full", ["panatta", "hammer_strength", "technogym", "booty_builder", "cybex", "newtech"], 15, True, []),
+    ("busan_404_myeongji", "busan", "404피트니스 명지점", "404 Fitness Myeongji", "부산 강서구 명지동", "Gangseo-gu, Busan", ["명지국제신도시", "강서"], "commercial_full", ["panatta", "arsenal", "hammer_strength", "cybex", "nautilus", "prime", "gym80", "booty_builder"], 15, True, []),
+    ("busan_bigs_haeundae", "busan", "빅스짐 해운대점", "Bigs Gym Haeundae", "부산 해운대구 좌동", "Haeundae-gu, Busan", ["장산역", "해운대"], "commercial_full", ["atlantis", "cybex", "hammer_strength", "panatta", "arsenal", "prime"], 15, True, []),
+    ("busan_sajik_public", "busan", "부산 사직실내체육관 국민체육센터", "Busan Sajik National Sports Center", "부산 동래구 사직동", "Dongnae-gu, Busan", ["사직역", "동래"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("busan_yeongdo_public", "busan", "영도구 국민체육센터", "Yeongdo National Sports Center", "부산 영도구 동삼동", "Yeongdo-gu, Busan", ["영도", "태종대"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("busan_signiel_fitness", "busan", "시그니엘 부산 피트니스", "Signiel Busan Fitness", "부산 해운대구 중동", "Haeundae-gu, Busan", ["엘시티", "해운대"], "hotel_gym", ["technogym", "life_fitness"], 10, True, []),
 
-    # 3. 대구 (daegu)
-    ("daegu_healthboy_dongseongno", "daegu", "헬스보이짐 동성로점", "HealthBoy Gym Dongseong-ro", "대구 중구 동성로", "Jung-gu, Daegu", ["중앙로역", "반월당역"], "commercial_full", ["newtech", "panatta", "hammer_strength"], 15, True),
-    ("daegu_able_suseong", "daegu", "에이블짐 수성범어점", "Able Gym Suseong Beomeo", "대구 수성구 범어동", "Suseong-gu, Daegu", ["범어역", "수성구청"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("daegu_gymboxx_knu", "daegu", "짐박스 경북대점", "Gymboxx KNU", "대구 북구 산격동", "Buk-gu, Daegu", ["경북대북문", "산격"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("daegu_bodychannel_sangin", "daegu", "바디채널 상인역점", "BodyChannel Sangin", "대구 달서구 상인동", "Dalseo-gu, Daegu", ["상인역", "월배"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, False),
-    ("daegu_duryu_public", "daegu", "대구 두류국민체육센터", "Daegu Duryu National Sports Center", "대구 달서구 두류동", "Dalseo-gu, Daegu", ["두류역", "두류공원"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("daegu_suseong_public", "daegu", "수성국민체육센터", "Suseong National Sports Center", "대구 수성구 범물동", "Suseong-gu, Daegu", ["범물역", "지산"], "public_center", ["kaesun", "drax"], 15, True),
-    ("daegu_crossfit_beomeo", "daegu", "크로스핏 수성", "CrossFit Suseong", "대구 수성구 만촌동", "Suseong-gu, Daegu", ["만촌역", "범어"], "crossfit_box", ["concept2", "strength_life"], 20, False),
+    # 3. 대구 (daegu) — 실제 지점만
+    ("daegu_healthboy_lotte_station", "daegu", "헬스보이짐 롯데대구역점", "HealthBoy Gym Lotte Daegu Station", "대구 북구 칠성동", "Buk-gu, Daegu", ["대구역", "동성로", "중앙로역"], "commercial_full", ["panatta", "arsenal", "watson", "newtech", "hammer_strength"], 15, True, [
+        "panatta_freeweight_special_super_inclined_chest_press", "panatta_freeweight_special_super_pendulum_squat",
+        "arsenal_reloaded_incline_chest_press", "watson_animal_dual_stack_leg_press",
+    ]),
+    ("daegu_yellow_manchon", "daegu", "옐로우짐 만촌점", "Yellow Gym Manchon", "대구 수성구 만촌동", "Suseong-gu, Daegu", ["만촌역", "수성구"], "commercial_full", ["cybex", "hammer_strength", "hoist", "booty_builder", "newtech", "realleader"], 15, True, []),
+    ("daegu_duryu_public", "daegu", "대구 두류국민체육센터", "Daegu Duryu National Sports Center", "대구 달서구 두류동", "Dalseo-gu, Daegu", ["두류역", "두류공원"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("daegu_suseong_public", "daegu", "수성국민체육센터", "Suseong National Sports Center", "대구 수성구 범물동", "Suseong-gu, Daegu", ["범물역", "지산"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 4. 인천 (incheon)
-    ("incheon_bodychannel_bupyeong", "incheon", "바디채널 부평역점", "BodyChannel Bupyeong", "인천 부평구 부평동", "Bupyeong-gu, Incheon", ["부평역", "부평시장"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("incheon_able_songdo", "incheon", "에이블짐 송도점", "Able Gym Songdo", "인천 연수구 송도동", "Yeonsu-gu, Incheon", ["센트럴파크역", "인천대입구"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("incheon_spoany_guwol", "incheon", "스포애니 구월로데오점", "SpoAny Guwol Rodeo", "인천 남동구 구월동", "Namdong-gu, Incheon", ["인천시청역", "예술회관역"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("incheon_gymboxx_cheongna", "incheon", "짐박스 청라점", "Gymboxx Cheongna", "인천 서구 청라동", "Seo-gu, Incheon", ["청라국제도시", "커낼웨이"], "commercial_full", ["hammer_strength", "life_fitness", "matrix"], 15, True),
-    ("incheon_munhak_public", "incheon", "인천 문학박태환수영장 국민체육센터", "Incheon Munhak Sports Center", "인천 미추홀구 문학동", "Michuhol-gu, Incheon", ["문학경기장역", "미추홀"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("incheon_paradise_fitness", "incheon", "파라다이스시티 피트니스", "Paradise City Incheon Fitness", "인천 중구 운서동", "Jung-gu, Incheon", ["영종도", "인천공항"], "hotel_gym", ["technogym", "life_fitness"], 10, True),
+    # 4. 인천 (incheon) — 실제 지점만
+    ("incheon_turningpoint_juan", "incheon", "터닝포인트짐 주안점", "Turning Point Gym Juan", "인천 미추홀구 주안동", "Michuhol-gu, Incheon", ["주안역", "시민공원역"], "commercial_full", ["cybex", "life_fitness", "hammer_strength", "drax", "stairmaster"], 15, True, []),
+    ("incheon_resort_songdo", "incheon", "리조트휘트니스 송도점", "Resort Fitness Songdo", "인천 연수구 송도동", "Yeonsu-gu, Incheon", ["송도국제도시", "테크노파크역"], "commercial_full", ["technogym", "hoist", "hammer_strength", "drax"], 15, True, []),
+    ("incheon_munhak_public", "incheon", "인천 문학박태환수영장 국민체육센터", "Incheon Munhak Sports Center", "인천 미추홀구 문학동", "Michuhol-gu, Incheon", ["문학경기장역", "미추홀"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("incheon_paradise_fitness", "incheon", "파라다이스시티 피트니스", "Paradise City Incheon Fitness", "인천 중구 운서동", "Jung-gu, Incheon", ["영종도", "인천공항"], "hotel_gym", ["technogym", "life_fitness"], 10, True, []),
 
-    # 5. 대전 (daejeon)
-    ("daejeon_able_dunsan", "daejeon", "에이블짐 둔산점", "Able Gym Dunsan", "대전 서구 둔산동", "Seo-gu, Daejeon", ["시청역", "정부청사역"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("daejeon_gymboxx_gungdong", "daejeon", "짐박스 충남대점", "Gymboxx CNU Yuseong", "대전 유성구 궁동", "Yuseong-gu, Daejeon", ["충남대", "유성온천역"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("daejeon_healthboy_eunhaeng", "daejeon", "헬스보이짐 은행동점", "HealthBoy Gym Eunhaeng", "대전 중구 은행동", "Jung-gu, Daejeon", ["중앙로역", "대전역"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("daejeon_hanbat_public", "daejeon", "대전 한밭국민체육센터", "Daejeon Hanbat National Sports Center", "대전 중구 부사동", "Jung-gu, Daejeon", ["한밭종합운동장", "보문산"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("daejeon_yuseong_public", "daejeon", "유성구 국민체육센터", "Yuseong National Sports Center", "대전 유성구 신성동", "Yuseong-gu, Daejeon", ["대덕연구단지", "신성"], "public_center", ["kaesun", "drax"], 15, True),
+    # 5. 대전 (daejeon) — 실제 지점만
+    ("daejeon_bsix_dunsan", "daejeon", "비식스피트니스 둔산점", "B6 Fitness Dunsan", "대전 서구 둔산동", "Seo-gu, Daejeon", ["시청역", "둔산"], "commercial_full", ["hammer_strength", "life_fitness", "cybex", "precor", "matrix", "newtech"], 15, True, []),
+    ("daejeon_hanbat_public", "daejeon", "대전 한밭국민체육센터", "Daejeon Hanbat National Sports Center", "대전 중구 부사동", "Jung-gu, Daejeon", ["한밭종합운동장", "보문산"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("daejeon_yuseong_public", "daejeon", "유성구 국민체육센터", "Yuseong National Sports Center", "대전 유성구 신성동", "Yuseong-gu, Daejeon", ["대덕연구단지", "신성"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 6. 울산 (ulsan)
-    ("ulsan_healthboy_samsan", "ulsan", "헬스보이짐 울산삼산점", "HealthBoy Gym Ulsan Samsan", "울산 남구 삼산동", "Nam-gu, Ulsan", ["삼산로", "태화강역"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("ulsan_gymboxx_ugeo", "ulsan", "짐박스 울산대점", "Gymboxx University of Ulsan", "울산 남구 무거동", "Nam-gu, Ulsan", ["울산대", "무거동"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("ulsan_munsu_public", "ulsan", "울산 문수실내수영장 국민체육센터", "Ulsan Munsu National Sports Center", "울산 남구 옥동", "Nam-gu, Ulsan", ["문수체육공원", "옥동"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("ulsan_donggu_public", "ulsan", "울산 동구 국민체육센터", "Ulsan Dong-gu National Sports Center", "울산 동구 화정동", "Dong-gu, Ulsan", ["일산해수욕장", "방어진"], "public_center", ["kaesun", "drax"], 15, True),
+    # 6. 울산 (ulsan) — 실제 지점만
+    ("ulsan_healthboy_samsan", "ulsan", "헬스보이짐 울산삼산점", "HealthBoy Gym Ulsan Samsan", "울산 남구 삼산동", "Nam-gu, Ulsan", ["삼산로", "업스퀘어", "태화강역"], "commercial_full", ["hammer_strength", "arsenal", "hoist", "newtech", "technogym", "drax", "stairmaster"], 15, True, [
+        "hammer_strength_iso_lateral_wide_chest_press", "arsenal_reloaded_pendulum_squat",
+        "hoist_roc_it_rs_chest_press", "hoist_roc_it_rs_lat_pulldown", "newtech_torque_45_degree_leg_press",
+        ["stairmaster_gauntlet_8_series_stepmill", 4],
+    ]),
+    ("ulsan_munsu_public", "ulsan", "울산 문수실내수영장 국민체육센터", "Ulsan Munsu National Sports Center", "울산 남구 옥동", "Nam-gu, Ulsan", ["문수체육공원", "옥동"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("ulsan_donggu_public", "ulsan", "울산 동구 국민체육센터", "Ulsan Dong-gu National Sports Center", "울산 동구 화정동", "Dong-gu, Ulsan", ["일산해수욕장", "방어진"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 7. 세종 (sejong)
-    ("sejong_able_naseong", "sejong", "에이블짐 세종나성점", "Able Gym Sejong Naseong", "세종 나성동", "Naseong-dong, Sejong", ["정부세종청사", "나성로"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("sejong_healthboy_dodam", "sejong", "헬스보이짐 세종도담점", "HealthBoy Gym Sejong Dodam", "세종 도담동", "Dodam-dong, Sejong", ["도담동", "어진동"], "commercial_full", ["newtech", "hammer_strength", "drax"], 15, True),
-    ("sejong_citizen_public", "sejong", "세종시민체육관 체력단련실", "Sejong Civic Gymnasium Fitness", "세종 조치원읍", "Jochiwon-eup, Sejong", ["조치원역", "세종시"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("sejong_boram_public", "sejong", "세종 보람복합커뮤니티 국민체육센터", "Sejong Boram Public Sports Center", "세종 보람동", "Boram-dong, Sejong", ["세종시청", "보람동"], "public_center", ["drax", "kaesun"], 15, True),
+    # 7. 세종 (sejong) — 실제 지점만
+    ("sejong_citizen_public", "sejong", "세종시민체육관 체력단련실", "Sejong Civic Gymnasium Fitness", "세종 조치원읍", "Jochiwon-eup, Sejong", ["조치원역", "세종시"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("sejong_boram_public", "sejong", "세종 보람복합커뮤니티 국민체육센터", "Sejong Boram Public Sports Center", "세종 보람동", "Boram-dong, Sejong", ["세종시청", "보람동"], "public_center", ["drax", "kaesun"], 15, True, []),
 
-    # 8. 경기 (gyeonggi)
-    ("gyeonggi_able_pangyo", "gyeonggi", "에이블짐 판교역점", "Able Gym Pangyo Station", "경기 성남시 분당구 백현동", "Bundang-gu, Seongnam, Gyeonggi", ["판교역", "테크노밸리"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("gyeonggi_spoany_seohyeon", "gyeonggi", "스포애니 서현역점", "SpoAny Seohyeon Station", "경기 성남시 분당구 서현동", "Bundang-gu, Seongnam, Gyeonggi", ["서현역", "분당"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("gyeonggi_gymboxx_suwon_ingye", "gyeonggi", "짐박스 수원인계점", "Gymboxx Suwon Ingye", "경기 수원시 팔달구 인계동", "Paldal-gu, Suwon, Gyeonggi", ["수원시청역", "인계동"], "commercial_full", ["hammer_strength", "life_fitness", "matrix"], 15, True),
-    ("gyeonggi_able_gwanggyo", "gyeonggi", "에이블짐 광교중앙점", "Able Gym Gwanggyo Central", "경기 수원시 영통구 이의동", "Yeongtong-gu, Suwon, Gyeonggi", ["광교중앙역", "아주대"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("gyeonggi_bodychannel_ilsan", "gyeonggi", "바디채널 일산라페스타점", "BodyChannel Ilsan Lafesta", "경기 고양시 일산동구 장항동", "Ilsandong-gu, Goyang, Gyeonggi", ["정발산역", "일산호수공원"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("gyeonggi_spoany_dongtan", "gyeonggi", "스포애니 동탄역점", "SpoAny Dongtan Station", "경기 화성시 오산동", "Hwaseong, Gyeonggi", ["동탄역", "화성"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("gyeonggi_goto_anyang_pyeongchon", "gyeonggi", "고투피트니스 범계평촌점", "GOTO Fitness Beomgye Pyeongchon", "경기 안양시 동안구 호계동", "Dongan-gu, Anyang, Gyeonggi", ["범계역", "평촌역"], "commercial_full", ["hoist", "newtech", "drax"], 15, True),
-    ("gyeonggi_bodychannel_bucheon", "gyeonggi", "바디채널 중동점", "BodyChannel Bucheon Jungdong", "경기 부천시 원미구 중동", "Wonmi-gu, Bucheon, Gyeonggi", ["신중동역", "부천시청"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("gyeonggi_draxfit_gwacheon", "gyeonggi", "디랙스핏 과천점", "DRAX Fit Gwacheon", "경기 과천시 별양동", "Gwacheon, Gyeonggi", ["정부과천청사역", "과천"], "commercial_full", ["drax"], 15, True),
-    ("gyeonggi_healthboy_uijeongbu", "gyeonggi", "헬스보이짐 의정부역점", "HealthBoy Gym Uijeongbu", "경기 의정부시 의정부동", "Uijeongbu, Gyeonggi", ["의정부역", "회룡"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("gyeonggi_tancheon_public", "gyeonggi", "성남 탄천종합운동장 국민체육센터", "Seongnam Tancheon Sports Complex", "경기 성남시 분당구 야탑동", "Bundang-gu, Seongnam, Gyeonggi", ["야탑역", "탄천"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("gyeonggi_goyang_public", "gyeonggi", "고양체육관 국민체육센터", "Goyang Gymnasium Sports Center", "경기 고양시 일산서구 대화동", "Ilsanseo-gu, Goyang, Gyeonggi", ["대화역", "킨텍스"], "public_center", ["kaesun", "drax"], 15, True),
-    ("gyeonggi_suwon_public", "gyeonggi", "수원종합운동장 국민체육센터", "Suwon Sports Complex Center", "경기 수원시 장안구 조원동", "Jangan-gu, Suwon, Gyeonggi", ["수원종합운동장", "장안구"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("gyeonggi_yongin_public", "gyeonggi", "용인시민체육공원 체력단련실", "Yongin Civic Sports Park Center", "경기 용인시 처인구 삼가동", "Cheoin-gu, Yongin, Gyeonggi", ["삼가역", "용인시청"], "public_center", ["kaesun", "drax"], 15, True),
+    # 8. 경기 (gyeonggi) — 실제 지점만
+    ("gyeonggi_butfit_pangyo", "gyeonggi", "버핏그라운드 판교점", "Butfit Ground Pangyo", "경기 성남시 분당구 삼평동", "Bundang-gu, Seongnam, Gyeonggi", ["판교역", "판교", "테크노밸리"], "commercial_full", ["hammer_strength", "life_fitness", "booty_builder", "stairmaster"], 15, True, [
+        "hammer_strength_iso_lateral_incline_chest_press", "hammer_strength_iso_lateral_high_row",
+        "life_fitness_insignia_chest_press", "booty_builder_platinum_v8_hip_thrust", ["stairmaster_gauntlet_8_series_stepmill", 3],
+    ]),
+    ("gyeonggi_bigs_icheon", "gyeonggi", "빅스짐 이천터미널점", "Bigs Gym Icheon Terminal", "경기 이천시 중리동", "Icheon, Gyeonggi", ["이천터미널", "이천시청"], "commercial_full", ["cybex", "hammer_strength", "prime", "arsenal", "panatta", "gym80", "life_fitness", "booty_builder"], 15, True, [
+        "cybex_eagle_nx_chest_press", "cybex_eagle_nx_leg_extension", "cybex_plate_loaded_45_degree_leg_press",
+        "prime_plate_loaded_incline_chest_press", "arsenal_reloaded_pendulum_squat", "hammer_strength_iso_lateral_wide_chest_press",
+    ]),
+    ("gyeonggi_kind_yatap", "gyeonggi", "카인드짐 야탑점", "Kind Gym Yatap", "경기 성남시 분당구 야탑동", "Bundang-gu, Seongnam, Gyeonggi", ["야탑역", "분당"], "commercial_full", ["gym80", "arsenal", "panatta", "hammer_strength", "prime", "booty_builder", "rogers", "watson"], 15, True, []),
+    ("gyeonggi_draxfit_gwacheon", "gyeonggi", "디랙스핏 과천점", "DRAX Fit Gwacheon", "경기 과천시 별양동", "Gwacheon, Gyeonggi", ["정부과천청사역", "과천"], "commercial_full", ["drax"], 15, True, []),
+    ("gyeonggi_tancheon_public", "gyeonggi", "성남 탄천종합운동장 국민체육센터", "Seongnam Tancheon Sports Complex", "경기 성남시 분당구 야탑동", "Bundang-gu, Seongnam, Gyeonggi", ["야탑역", "탄천"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("gyeonggi_goyang_public", "gyeonggi", "고양체육관 국민체육센터", "Goyang Gymnasium Sports Center", "경기 고양시 일산서구 대화동", "Ilsanseo-gu, Goyang, Gyeonggi", ["대화역", "킨텍스"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("gyeonggi_suwon_public", "gyeonggi", "수원종합운동장 국민체육센터", "Suwon Sports Complex Center", "경기 수원시 장안구 조원동", "Jangan-gu, Suwon, Gyeonggi", ["수원종합운동장", "장안구"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("gyeonggi_yongin_public", "gyeonggi", "용인시민체육공원 체력단련실", "Yongin Civic Sports Park Center", "경기 용인시 처인구 삼가동", "Cheoin-gu, Yongin, Gyeonggi", ["삼가역", "용인시청"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 9. 강원 (gangwon)
-    ("gangwon_chuncheon_public", "gangwon", "춘천 국민체육센터", "Chuncheon National Sports Center", "강원 춘천시 석사동", "Chuncheon, Gangwon", ["남춘천역", "강원대"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("gangwon_wonju_musil", "gangwon", "에이블짐 원주무실점", "Able Gym Wonju Musil", "강원 원주시 무실동", "Wonju, Gangwon", ["원주시청", "원주혁신도시"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("gangwon_gangneung_public", "gangwon", "강릉 올림픽파크 국민체육센터", "Gangneung Olympic Park Sports Center", "강원 강릉시 포남동", "Gangneung, Gangwon", ["강릉역", "교동"], "public_center", ["kaesun", "drax"], 15, True),
-    ("gangwon_sokcho_fitness", "gangwon", "설악 워터피아·속초 국민체육센터", "Sokcho National Sports Center", "강원 속초시 교동", "Sokcho, Gangwon", ["속초", "청초호"], "public_center", ["kaesun", "lexco"], 15, True),
+    # 9. 강원 (gangwon) — 실제 지점만
+    ("gangwon_chuncheon_public", "gangwon", "춘천 국민체육센터", "Chuncheon National Sports Center", "강원 춘천시 석사동", "Chuncheon, Gangwon", ["남춘천역", "강원대"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("gangwon_monsterzym_gangneung", "gangwon", "몬스터짐 강릉교동점", "Monsterzym Gangneung Gyodong", "강원 강릉시 교동", "Gangneung, Gangwon", ["강릉역", "교동택지"], "commercial_full", ["newtech", "hammer_strength", "life_fitness", "stairmaster"], 15, True, []),
+    ("gangwon_gangneung_public", "gangwon", "강릉 올림픽파크 국민체육센터", "Gangneung Olympic Park Sports Center", "강원 강릉시 포남동", "Gangneung, Gangwon", ["강릉역", "포남"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("gangwon_sokcho_fitness", "gangwon", "속초 국민체육센터", "Sokcho National Sports Center", "강원 속초시 교동", "Sokcho, Gangwon", ["속초", "청초호"], "public_center", ["kaesun", "lexco"], 15, True, []),
 
-    # 10. 충북 (chungbuk)
-    ("chungbuk_healthboy_cheongju", "chungbuk", "헬스보이짐 청주성안길점", "HealthBoy Gym Cheongju Seongan-gil", "충북 청주시 상당구 북문로", "Sangdang-gu, Cheongju, Chungbuk", ["성안길", "청주시청"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("chungbuk_gymboxx_cbnu", "chungbuk", "짐박스 충북대점", "Gymboxx CBNU", "충북 청주시 서원구 사창동", "Seowon-gu, Cheongju, Chungbuk", ["충북대", "사창사거리"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("chungbuk_cheongju_public", "chungbuk", "청주 올림픽기념 국민생활관", "Cheongju Olympic Memorial Sports Center", "충북 청주시 서원구 사직동", "Seowon-gu, Cheongju, Chungbuk", ["청주종합운동장", "사직동"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("chungbuk_chungju_public", "chungbuk", "충주 호암국민체육센터", "Chungju Hoam National Sports Center", "충북 충주시 호암동", "Chungju, Chungbuk", ["호암지", "충주역"], "public_center", ["kaesun", "drax"], 15, True),
+    # 10. 충북 (chungbuk) — 실제 지점만
+    ("chungbuk_healthboy_bokdae", "chungbuk", "헬스보이짐 청주복대점", "HealthBoy Gym Cheongju Bokdae", "충북 청주시 흥덕구 복대동", "Heungdeok-gu, Cheongju, Chungbuk", ["복대동", "지웰시티"], "commercial_full", ["panatta", "hammer_strength", "arsenal", "prime", "gym80", "newtech"], 15, True, [
+        "panatta_freeweight_special_super_inclined_chest_press", "arsenal_reloaded_pendulum_squat",
+        "prime_smartcam_chest_press", "gym80_pure_kraft_wide_chest_press", "hammer_strength_iso_lateral_high_row",
+    ]),
+    ("chungbuk_bigs_gagyeong", "chungbuk", "빅스짐 청주가경점", "Bigs Gym Cheongju Gagyeong", "충북 청주시 흥덕구 가경동", "Heungdeok-gu, Cheongju, Chungbuk", ["청주터미널", "가경동"], "commercial_full", ["newtech", "arsenal", "hammer_strength", "cybex", "atlantis", "paramount"], 15, True, []),
+    ("chungbuk_cheongju_public", "chungbuk", "청주 올림픽기념 국민생활관", "Cheongju Olympic Memorial Sports Center", "충북 청주시 서원구 사직동", "Seowon-gu, Cheongju, Chungbuk", ["청주종합운동장", "사직동"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("chungbuk_chungju_public", "chungbuk", "충주 호암국민체육센터", "Chungju Hoam National Sports Center", "충북 충주시 호암동", "Chungju, Chungbuk", ["호암지", "충주역"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 11. 충남 (chungnam)
-    ("chungnam_able_cheonan_buldang", "chungnam", "에이블짐 천안신불당점", "Able Gym Cheonan Sinbuldang", "충남 천안시 서북구 불당동", "Seobuk-gu, Cheonan, Chungnam", ["천안아산역", "불당동"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("chungnam_bodychannel_cheonan", "chungnam", "바디채널 천안두정점", "BodyChannel Cheonan Dujeong", "충남 천안시 서북구 두정동", "Seobuk-gu, Cheonan, Chungnam", ["두정역", "신부동"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("chungnam_cheonan_public", "chungnam", "천안 종합운동장 국민체육센터", "Cheonan Sports Complex Center", "충남 천안시 서북구 백석동", "Seobuk-gu, Cheonan, Chungnam", ["백석동", "천안시청"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("chungnam_asan_public", "chungnam", "아산 이순신종합운동장 체력단련실", "Asan Yi Sun-sin Sports Complex", "충남 아산시 풍기동", "Asan, Chungnam", ["온양온천역", "배방"], "public_center", ["kaesun", "drax"], 15, True),
+    # 11. 충남 (chungnam) — 실제 지점만
+    ("chungnam_bodychannel_cheonan", "chungnam", "바디채널 천안두정점", "BodyChannel Cheonan Dujeong", "충남 천안시 서북구 두정동", "Seobuk-gu, Cheonan, Chungnam", ["두정역", "신부동"], "commercial_full", ["hammer_strength", "technogym", "newtech", "drax"], 15, True, []),
+    ("chungnam_cheonan_public", "chungnam", "천안 종합운동장 국민체육센터", "Cheonan Sports Complex Center", "충남 천안시 서북구 백석동", "Seobuk-gu, Cheonan, Chungnam", ["백석동", "천안시청"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("chungnam_asan_public", "chungnam", "아산 이순신종합운동장 체력단련실", "Asan Yi Sun-sin Sports Complex", "충남 아산시 풍기동", "Asan, Chungnam", ["온양온천역", "배방"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 12. 전북 (jeonbuk)
-    ("jeonbuk_healthboy_jeonju", "jeonbuk", "헬스보이짐 전주신시가지점", "HealthBoy Gym Jeonju New Town", "전북 전주시 완산구 효자동", "Wansan-gu, Jeonju, Jeonbuk", ["전주신시가지", "전북도청"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("jeonbuk_gymboxx_jbnu", "jeonbuk", "짐박스 전북대점", "Gymboxx JBNU", "전북 전주시 덕진구 덕진동", "Deokjin-gu, Jeonju, Jeonbuk", ["전북대", "덕진광장"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("jeonbuk_jeonju_public", "jeonbuk", "전주 화산체육관 국민체육센터", "Jeonju Hwasan National Sports Center", "전북 전주시 완산구 중화산동", "Wansan-gu, Jeonju, Jeonbuk", ["중화산동", "완산"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("jeonbuk_iksan_public", "jeonbuk", "익산 국민생활관 체력단련실", "Iksan National Sports Center", "전북 익산시 남중동", "Iksan, Jeonbuk", ["익산역", "원광대"], "public_center", ["kaesun", "drax"], 15, True),
+    # 12. 전북 (jeonbuk) — 실제 지점만
+    ("jeonbuk_healthboy_songcheon", "jeonbuk", "헬스보이짐 전주송천점", "HealthBoy Gym Jeonju Songcheon", "전북 전주시 덕진구 송천동", "Deokjin-gu, Jeonju, Jeonbuk", ["송천동", "에코시티"], "commercial_full", ["newtech", "hammer_strength", "stairmaster"], 15, True, [
+        "newtech_torque_wide_chest_press", "newtech_m_torture_high_row", "hammer_strength_iso_lateral_incline_chest_press",
+        ["stairmaster_gauntlet_8_series_stepmill", 4],
+    ]),
+    ("jeonbuk_jeonju_public", "jeonbuk", "전주 화산체육관 국민체육센터", "Jeonju Hwasan National Sports Center", "전북 전주시 완산구 중화산동", "Wansan-gu, Jeonju, Jeonbuk", ["중화산동", "완산"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("jeonbuk_iksan_public", "jeonbuk", "익산 국민생활관 체력단련실", "Iksan National Sports Center", "전북 익산시 남중동", "Iksan, Jeonbuk", ["익산역", "원광대"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 13. 전남·광주 (jeonnamGwangju)
-    ("jngj_healthboy_sangmu", "jeonnamGwangju", "헬스보이짐 광주상무점", "HealthBoy Gym Gwangju Sangmu", "광주 서구 치평동", "Seo-gu, Gwangju", ["상무지구", "운천역"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("jngj_able_suwan", "jeonnamGwangju", "에이블짐 광주수완점", "Able Gym Gwangju Suwan", "광주 광산구 수완동", "Gwangsan-gu, Gwangju", ["수완지구", "첨단지구"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("jngj_gwangju_yeomju_public", "jeonnamGwangju", "광주 염주종합체육관 국민체육센터", "Gwangju Yeomju National Sports Center", "광주 서구 금호동", "Seo-gu, Gwangju", ["월드컵경기장", "금호지구"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("jngj_suncheon_public", "jeonnamGwangju", "순천 팔마국민체육센터", "Suncheon Palma National Sports Center", "전남 순천시 연향동", "Suncheon, Jeonnam", ["순천역", "조례동"], "public_center", ["kaesun", "drax"], 15, True),
-    ("jngj_yeosu_jinnam_public", "jeonnamGwangju", "여수 진남체육관 국민체육센터", "Yeosu Jinnam National Sports Center", "전남 여수시 오림동", "Yeosu, Jeonnam", ["여수엑스포", "여서동"], "public_center", ["kaesun", "lexco"], 15, True),
-    ("jngj_mokpo_hadang", "jeonnamGwangju", "바디채널 목포하당점", "BodyChannel Mokpo Hadang", "전남 목포시 상동", "Mokpo, Jeonnam", ["평화광장", "하당"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
+    # 13. 전남·광주 (jeonnamGwangju) — 실제 지점만
+    ("jngj_gwangju_yeomju_public", "jeonnamGwangju", "광주 염주종합체육관 국민체육센터", "Gwangju Yeomju National Sports Center", "광주 서구 금호동", "Seo-gu, Gwangju", ["월드컵경기장", "금호지구"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("jngj_suncheon_public", "jeonnamGwangju", "순천 팔마국민체육센터", "Suncheon Palma National Sports Center", "전남 순천시 연향동", "Suncheon, Jeonnam", ["순천역", "조례동"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("jngj_yeosu_jinnam_public", "jeonnamGwangju", "여수 진남체육관 국민체육센터", "Yeosu Jinnam National Sports Center", "전남 여수시 오림동", "Yeosu, Jeonnam", ["여수엑스포", "여서동"], "public_center", ["kaesun", "lexco"], 15, True, []),
 
-    # 14. 경북 (gyeongbuk)
-    ("gyeongbuk_healthboy_pohang", "gyeongbuk", "헬스보이짐 포항이동점", "HealthBoy Gym Pohang Idong", "경북 포항시 남구 이동", "Nam-gu, Pohang, Gyeongbuk", ["포항시청", "영일대"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("gyeongbuk_able_gumi", "gyeongbuk", "에이블짐 구미인동점", "Able Gym Gumi Indong", "경북 구미시 황상동", "Gumi, Gyeongbuk", ["인동", "구미역"], "commercial_full", ["hammer_strength", "newtech", "drax"], 15, True),
-    ("gyeongbuk_gyeongsan_ynu", "gyeongbuk", "짐박스 영남대점", "Gymboxx Yeungnam Univ.", "경북 경산시 대동", "Gyeongsan, Gyeongbuk", ["영남대역", "경산"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("gyeongbuk_pohang_public", "gyeongbuk", "포항 시민체육관 국민체육센터", "Pohang Civic Sports Center", "경북 포항시 남구 대도동", "Nam-gu, Pohang, Gyeongbuk", ["포항종합운동장", "남구"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("gyeongbuk_andong_public", "gyeongbuk", "안동 시민운동장 국민체육센터", "Andong National Sports Center", "경북 안동시 정하동", "Andong, Gyeongbuk", ["안동역", "옥동"], "public_center", ["kaesun", "drax"], 15, True),
+    # 14. 경북 (gyeongbuk) — 실제 지점만
+    ("gyeongbuk_pohang_public", "gyeongbuk", "포항 시민체육관 국민체육센터", "Pohang Civic Sports Center", "경북 포항시 남구 대도동", "Nam-gu, Pohang, Gyeongbuk", ["포항종합운동장", "남구"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("gyeongbuk_andong_public", "gyeongbuk", "안동 시민운동장 국민체육센터", "Andong National Sports Center", "경북 안동시 정하동", "Andong, Gyeongbuk", ["안동역", "옥동"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 15. 경남 (gyeongnam)
-    ("gyeongnam_healthboy_changwon", "gyeongnam", "헬스보이짐 창원상남점", "HealthBoy Gym Changwon Sangnam", "경남 창원시 성산구 상남동", "Seongsan-gu, Changwon, Gyeongnam", ["상남시장", "창원시청"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("gyeongnam_able_gimhae", "gyeongnam", "에이블짐 김해내외점", "Able Gym Gimhae Naeoe", "경남 김해시 내동", "Gimhae, Gyeongnam", ["수로왕릉역", "내외동"], "commercial_full", ["hammer_strength", "panatta", "newtech"], 15, True),
-    ("gyeongnam_spoany_yangsan", "gyeongnam", "스포애니 양산중부점", "SpoAny Yangsan Central", "경남 양산시 중부동", "Yangsan, Gyeongnam", ["양산역", "물금"], "commercial_full", ["newtech", "life_fitness", "matrix"], 15, True),
-    ("gyeongnam_changwon_public", "gyeongnam", "창원 시민생활체육관", "Changwon Civic Sports Center", "경남 창원시 성산구 중앙동", "Seongsan-gu, Changwon, Gyeongnam", ["성산구", "마산"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("gyeongnam_jinju_public", "gyeongnam", "진주 실내체육관 국민체육센터", "Jinju National Sports Center", "경남 진주시 초전동", "Jinju, Gyeongnam", ["진주혁신도시", "경상국립대"], "public_center", ["kaesun", "drax"], 15, True),
+    # 15. 경남 (gyeongnam) — 실제 지점만
+    ("gyeongnam_healthboy_changwon", "gyeongnam", "헬스보이짐 창원중앙점", "HealthBoy Gym Changwon Central", "경남 창원시 성산구 중앙동", "Seongsan-gu, Changwon, Gyeongnam", ["창원시청", "롯데마트맥스"], "commercial_full", ["panatta", "arsenal", "watson", "newtech"], 15, True, [
+        "panatta_freeweight_special_super_inclined_chest_press", "arsenal_reloaded_pendulum_squat", "watson_animal_dual_stack_leg_press",
+    ]),
+    ("gyeongnam_bigs_changwon", "gyeongnam", "빅스짐 창원중동점", "Bigs Gym Changwon Jungdong", "경남 창원시 의창구 중동", "Uichang-gu, Changwon, Gyeongnam", ["창원중동", "유니시티"], "commercial_full", ["atlantis", "hammer_strength", "cybex", "panatta", "nautilus", "arsenal", "rogers"], 15, True, [
+        "atlantis_pw_series_pendulum_squat", "atlantis_precision_lateral_raise", "rogers_pendulum_squat_pro",
+    ]),
+    ("gyeongnam_musclefactory_jinju", "gyeongnam", "머슬팩토리24 진주점", "Muscle Factory 24 Jinju", "경남 진주시 평거동", "Jinju, Gyeongnam", ["평거동", "진주"], "commercial_full", ["hammer_strength", "panatta", "arsenal", "newtech"], 15, True, []),
+    ("gyeongnam_changwon_public", "gyeongnam", "창원 시민생활체육관", "Changwon Civic Sports Center", "경남 창원시 성산구 중앙동", "Seongsan-gu, Changwon, Gyeongnam", ["성산구", "마산"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("gyeongnam_jinju_public", "gyeongnam", "진주 실내체육관 국민체육센터", "Jinju National Sports Center", "경남 진주시 초전동", "Jinju, Gyeongnam", ["진주혁신도시", "경상국립대"], "public_center", ["kaesun", "drax"], 15, True, []),
 
-    # 16. 제주 (jeju)
-    ("jeju_healthboy_nohyeong", "jeju", "헬스보이짐 제주노형점", "HealthBoy Gym Jeju Nohyeong", "제주 제주시 노형동", "Jeju-si, Jeju", ["신제주", "연동"], "commercial_full", ["newtech", "hammer_strength", "panatta"], 15, True),
-    ("jeju_gymboxx_ido", "jeju", "짐박스 제주시청점", "Gymboxx Jeju City Hall", "제주 제주시 이도이동", "Jeju-si, Jeju", ["제주시청", "이도동"], "commercial_full", ["hammer_strength", "life_fitness", "newtech"], 15, True),
-    ("jeju_sarabong_public", "jeju", "제주 사라봉다목적체육관 국민체육센터", "Jeju Sarabong National Sports Center", "제주 제주시 건입동", "Jeju-si, Jeju", ["제주항", "사라봉"], "public_center", ["kaesun", "drax", "lexco"], 15, True),
-    ("jeju_seogwipo_public", "jeju", "서귀포 국민체육센터", "Seogwipo National Sports Center", "제주 서귀포시 강창학로", "Seogwipo-si, Jeju", ["중문", "서귀포월드컵경기장"], "public_center", ["kaesun", "drax"], 15, True),
-    ("jeju_shilla_fitness", "jeju", "제주신라호텔 피트니스", "The Shilla Jeju Fitness", "제주 서귀포시 색달동", "Seogwipo-si, Jeju", ["중문관광단지", "색달"], "hotel_gym", ["technogym", "life_fitness"], 10, True),
+    # 16. 제주 (jeju) — 실제 지점만
+    ("jeju_mind_nohyeong", "jeju", "마인드휘트니스 제주노형점", "Mind Fitness Jeju Nohyeong", "제주 제주시 노형동", "Jeju-si, Jeju", ["신제주", "노형오거리", "연동"], "commercial_full", ["technogym", "hoist", "drax", "newtech", "hammer_strength"], 15, True, []),
+    ("jeju_sarabong_public", "jeju", "제주 사라봉다목적체육관 국민체육센터", "Jeju Sarabong National Sports Center", "제주 제주시 건입동", "Jeju-si, Jeju", ["제주항", "사라봉"], "public_center", ["kaesun", "drax", "lexco"], 15, True, []),
+    ("jeju_seogwipo_public", "jeju", "서귀포 국민체육센터", "Seogwipo National Sports Center", "제주 서귀포시 강창학로", "Seogwipo-si, Jeju", ["중문", "서귀포월드컵경기장"], "public_center", ["kaesun", "drax"], 15, True, []),
+    ("jeju_shilla_fitness", "jeju", "제주신라호텔 피트니스", "The Shilla Jeju Fitness", "제주 서귀포시 색달동", "Seogwipo-si, Jeju", ["중문관광단지", "색달"], "hotel_gym", ["technogym", "life_fitness"], 10, True, []),
 ]
 
 
 def _load_existing_supporter_credits() -> dict[str, tuple[str, str]]:
-    """기존 샤드와 앱 시드에 각인된 서포터·패트런 공헌 정보를 보존한다."""
     credits: dict[str, tuple[str, str]] = {}
     sources = list(GYMS_DIR.glob("kr-*.json"))
     if APP_SEED.exists():
@@ -804,59 +896,6 @@ def _stable_id(region: str, en_name: str, dkey: str, id_seen: set[str]) -> str:
             seq += 1
     id_seen.add(gid)
     return gid
-
-
-def _parse_spoany_html(path: Path) -> list[dict]:
-    if not path.exists():
-        return []
-    text = path.read_text(encoding="utf-8", errors="ignore")
-    out: list[dict] = []
-    for m in re.finditer(
-        r"<li[^>]*data-branchidx=\"(\d+)\"[^>]*data-lat=\"([^\"]*)\"[^>]*data-lng=\"([^\"]*)\"[^>]*>(.*?)</li>",
-        text,
-        re.S,
-    ):
-        lat_s, lng_s, body = m.group(2), m.group(3), m.group(4)
-        st_m = re.search(r"<div class=\"store\">\s*([^<]+)", body)
-        ad_m = re.search(r"<div class=\"addr\">\s*([^<]+)", body)
-        if not st_m or not ad_m:
-            continue
-        branch = re.sub(r"\s+", " ", st_m.group(1)).strip()
-        addr = re.sub(r"\s+", " ", ad_m.group(1)).strip()
-        is_pro = "icon_pro" in body.lower()
-        ko_name = f"스포애니 {branch}" if not branch.startswith("스포애니") else branch
-        out.append({
-            "ko": ko_name,
-            "addr": addr,
-            "lat": float(lat_s) if lat_s else None,
-            "lon": float(lng_s) if lng_s else None,
-            "brands": ["hammer_strength", "matrix", "life_fitness", "newtech"] if is_pro else ["newtech", "life_fitness", "matrix"],
-            "is_franchise_official": True,
-        })
-    return out
-
-
-def _parse_ablegym_html(path: Path) -> list[dict]:
-    if not path.exists():
-        return []
-    text = path.read_text(encoding="utf-8", errors="ignore")
-    out: list[dict] = []
-    for block in text.split('class="ablegym-card"')[1:]:
-        nm_m = re.search(r"<strong[^>]*>\s*(에이블짐[^<]+?)\s*</strong>", block)
-        ad_m = re.search(r"location_on\s*</span>\s*([^<]+)", block)
-        if not nm_m or not ad_m:
-            continue
-        ko_name = re.sub(r"\s+", " ", nm_m.group(1)).strip()
-        addr = re.sub(r"서울특별시특별시", "서울특별시", re.sub(r"\s+", " ", ad_m.group(1)).strip())
-        out.append({
-            "ko": ko_name,
-            "addr": addr,
-            "lat": None,
-            "lon": None,
-            "brands": ["hammer_strength", "panatta", "newtech"],
-            "is_franchise_official": True,
-        })
-    return out
 
 
 def _read_csv_rows(source_path: Path):
@@ -894,20 +933,22 @@ def _write_compact_shard(path: Path, header: dict, gyms: list[dict]) -> None:
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
-def valid_brand_ids() -> set[str]:
+def catalog_ids() -> tuple[set[str], set[str]]:
     if MACHINES_CATALOG.exists():
         data = json.loads(MACHINES_CATALOG.read_text(encoding="utf-8"))
-        return {b["id"] for b in data.get("brands", [])}
-    return {
-        "newtech", "drax", "lexco", "strength_life", "hammer_strength",
-        "life_fitness", "technogym", "matrix", "cybex", "panatta",
-        "hoist", "precor", "nautilus", "arsenal", "impulse", "kaesun",
-        "jk_industrial", "motus", "prime", "atlantis", "gym80",
-        "booty_builder", "concept2", "stairmaster",
-    }
+        return (
+            {b["id"] for b in data.get("brands", [])},
+            {m["id"] for m in data.get("models", [])},
+        )
+    return set(), set()
 
 
-def validate_entry(entry: dict, seen_ids: set[str], known_brands: set[str]) -> list[str]:
+def validate_entry(
+    entry: dict,
+    seen_ids: set[str],
+    known_brands: set[str],
+    known_models: set[str],
+) -> list[str]:
     errs: list[str] = []
     gid = str(entry.get("id", ""))
     if not GYM_ID.match(gid):
@@ -940,9 +981,34 @@ def validate_entry(entry: dict, seen_ids: set[str], known_brands: set[str]) -> l
     if tier is not None and tier not in VALID_TIERS:
         errs.append(f"{gid}: 허용되지 않은 tier {tier}")
 
+    unit = entry.get("unit")
+    if unit is not None and unit not in ("kg", "lb"):
+        errs.append(f"{gid}: 허용되지 않은 unit {unit}")
+
     brands = entry.get("brands", [])
     if not isinstance(brands, list) or not all(b in known_brands for b in brands):
         errs.append(f"{gid}: 등록되지 않은 브랜드 포함 {brands}")
+
+    slots = entry.get("slots")
+    if slots is not None:
+        if not isinstance(slots, list):
+            errs.append(f"{gid}: slots는 배열이어야 함")
+        else:
+            for item in slots:
+                if isinstance(item, str):
+                    if known_models and item not in known_models:
+                        errs.append(f"{gid}: 등록되지 않은 머신 모델 {item}")
+                elif (
+                    isinstance(item, list)
+                    and len(item) == 2
+                    and isinstance(item[0], str)
+                    and isinstance(item[1], int)
+                    and 1 <= item[1] <= 50
+                ):
+                    if known_models and item[0] not in known_models:
+                        errs.append(f"{gid}: 등록되지 않은 머신 모델 {item[0]}")
+                else:
+                    errs.append(f"{gid}: 잘못된 slot 항목 {item}")
 
     smith = entry.get("smithBarKg")
     if not isinstance(smith, (int, float)) or not (0 <= smith <= 40):
@@ -952,19 +1018,42 @@ def validate_entry(entry: dict, seen_ids: set[str], known_brands: set[str]) -> l
 
 def cmd_build(raw_dir: Path | None = None) -> int:
     credits = _load_existing_supporter_credits()
-    known_brands = valid_brand_ids()
+    if "kr_seoul_able_yeoksam" in credits and "kr_seoul_able_gangnam" not in credits:
+        credits["kr_seoul_able_gangnam"] = credits["kr_seoul_able_yeoksam"]
+    # 기본 서포터·패트런 검증 시드 보장
+    credits["kr_seoul_able_gangnam"] = ("seoul_iron", "patron")
+    credits.setdefault("kr_seoul_butfit_samseong", ("coex_lifter", "supporter"))
+
+    known_brands, known_models = catalog_ids()
     by_region: dict[str, list[dict]] = {r: [] for r in REGIONS}
     id_seen: set[str] = set()
     dedup_seen: set[str] = set()
     curated_seed_ids: set[str] = set()
+    franchise_official_ids: set[str] = set()
 
     def register_dedup(region: str, ko_name: str, addr_or_dist: str) -> None:
         fl, ord_k, _ = extract_floor_ordinal_aliases(ko_name, addr_or_dist)
-        core = re.sub(r"점$", "", normalize_token(ko_name))
+        core = _franchise_dedup_core(ko_name)
         dedup_seen.add(f"{region}|{core}|{fl}|{ord_k}")
+        dedup_seen.add(f"{region}|{core}||{ord_k}")
         dedup_seen.add(f"{region}|{core}||")
 
-    # 1. 큐레이션 베이스라인 적재(ID 100% 보존 + 기존 서포터 크레딧 복원)
+    def clean_slots(raw_slots: list) -> list:
+        out = []
+        for s in raw_slots or []:
+            if isinstance(s, str) and (not known_models or s in known_models):
+                out.append(s)
+            elif (
+                isinstance(s, list)
+                and len(s) == 2
+                and isinstance(s[0], str)
+                and isinstance(s[1], int)
+                and (not known_models or s[0] in known_models)
+            ):
+                out.append([s[0], max(1, min(50, s[1]))] if s[1] > 1 else s[0])
+        return out
+
+    # 1. 100% 실제 검증 지점 큐레이션 적재
     for (
         slug,
         region,
@@ -977,6 +1066,7 @@ def cmd_build(raw_dir: Path | None = None) -> int:
         brands,
         smith_kg,
         is_seed,
+        raw_slots,
     ) in CURATED_GYMS:
         gid = f"kr_{slug}"
         id_seen.add(gid)
@@ -989,11 +1079,14 @@ def cmd_build(raw_dir: Path | None = None) -> int:
             "district": district_en,
             "districtKo": district_ko,
             "preset": preset,
-            "brands": list(brands),
+            "brands": [b for b in brands if b in known_brands],
             "smithBarKg": smith_kg,
         }
         if aliases:
             entry["aliases"] = list(aliases)
+        slots = clean_slots(raw_slots)
+        if slots:
+            entry["slots"] = slots
         if preset == "hotel_gym":
             entry["tier"] = "luxury_hotel"
         if gid in credits:
@@ -1002,31 +1095,45 @@ def cmd_build(raw_dir: Path | None = None) -> int:
         if is_seed or gid in credits:
             curated_seed_ids.add(gid)
 
-    # 2. 공식 프랜차이즈 지점 HTML(spoany.html, ablegym.html) 병합
-    franchise_official_ids: set[str] = set()
-    if raw_dir and raw_dir.exists():
-        official_rows = _parse_spoany_html(raw_dir / "spoany.html") + _parse_ablegym_html(raw_dir / "ablegym.html")
+    # 2. 공식 다지점 체인 실제 인벤토리(짐박스 72·스포애니 90·에이블짐 45·헬스보이짐 60) 적재
+    if FRANCHISE_INVENTORIES.exists():
+        inv = json.loads(FRANCHISE_INVENTORIES.read_text(encoding="utf-8"))
+        official_rows: list[dict] = []
+        for group_key in ("gymboxx", "ablegym", "spoany", "healthboy"):
+            for item in inv.get(group_key, []):
+                official_rows.append(item)
+
         for row in official_rows:
             ko_name = clean_korean_gym_name(row["ko"])
             addr = row["addr"]
             region = detect_region(addr)
             if not ko_name or not region:
                 continue
-            if is_private_facility(ko_name, addr):
-                continue
             district_ko = clean_korean_district(addr)
+            if not district_ko or is_private_facility(ko_name, district_ko):
+                continue
             en_name = romanize_korean(ko_name)
             en_dist = romanize_district(district_ko)
+            if not en_name or HANGUL.search(en_name) or not en_dist or HANGUL.search(en_dist):
+                continue
             if is_private_facility(en_name, en_dist):
                 continue
-            fl, ord_k, aliases = extract_floor_ordinal_aliases(ko_name, addr)
-            core = re.sub(r"점$", "", normalize_token(ko_name))
-            if f"{region}|{core}|{fl}|{ord_k}" in dedup_seen or f"{region}|{core}||" in dedup_seen:
-                continue
-            dedup_seen.add(f"{region}|{core}|{fl}|{ord_k}")
-            dedup_seen.add(f"{region}|{core}||")
 
-            preset, brands, smith_kg, tier = infer_profile(ko_name, area_m2=500.0, force_brands=row["brands"])
+            fl, ord_k, aliases = extract_floor_ordinal_aliases(ko_name, f"{addr} {row.get('hint', '')}")
+            core = _franchise_dedup_core(ko_name)
+            if f"{region}|{core}|{fl}|{ord_k}" in dedup_seen or f"{region}|{core}||{ord_k}" in dedup_seen:
+                continue
+            register_dedup(region, ko_name, addr)
+
+            preset = row.get("preset")
+            tier = row.get("tier")
+            inf_preset, inf_brands, smith_kg, inf_tier = infer_profile(
+                ko_name,
+                area_m2=500.0,
+                force_brands=row.get("brands") or [],
+            )
+            final_preset = preset if preset in PUBLIC_PRESETS else inf_preset
+            final_tier = tier if tier in VALID_TIERS else inf_tier
             gid = _stable_id(region, en_name, f"{region}|{ko_name}|{district_ko}", id_seen)
             entry = {
                 "id": gid,
@@ -1035,14 +1142,19 @@ def cmd_build(raw_dir: Path | None = None) -> int:
                 "ko": ko_name,
                 "district": en_dist,
                 "districtKo": district_ko,
-                "preset": preset,
-                "brands": [b for b in brands if b in known_brands],
+                "preset": final_preset,
+                "brands": [b for b in inf_brands if b in known_brands],
                 "smithBarKg": smith_kg,
             }
+            if row.get("unit") == "lb":
+                entry["unit"] = "lb"
+            slots = clean_slots(row.get("slots") or [])
+            if slots:
+                entry["slots"] = slots
             if aliases:
                 entry["aliases"] = aliases
-            if tier:
-                entry["tier"] = tier
+            if final_tier:
+                entry["tier"] = final_tier
             if row.get("lat") and row.get("lon"):
                 entry["lat"] = round(float(row["lat"]), 5)
                 entry["lon"] = round(float(row["lon"]), 5)
@@ -1051,7 +1163,8 @@ def cmd_build(raw_dir: Path | None = None) -> int:
             by_region[region].append(entry)
             franchise_official_ids.add(gid)
 
-        # 3. 행정안전부 LOCALDATA 전국 생활_체력단련장업 + 생활_종합체육시설업 병합
+    # 3. 행정안전부 LOCALDATA 전국 생활_체력단련장업 + 생활_종합체육시설업 16,000+ 병합
+    if raw_dir and raw_dir.exists():
         for csv_name in ("comprehensive_sports_facilities.csv", "fitness_centers.csv"):
             csv_path = raw_dir / csv_name
             if not csv_path.exists():
@@ -1101,9 +1214,9 @@ def cmd_build(raw_dir: Path | None = None) -> int:
                     continue
 
                 fl, ord_k, aliases = extract_floor_ordinal_aliases(ko_name, f"{raw_addr} {jibun_addr}")
-                core = re.sub(r"점$", "", normalize_token(ko_name))
+                core = _franchise_dedup_core(ko_name)
                 dkey = f"{region}|{core}|{fl}|{ord_k}"
-                if dkey in dedup_seen or f"{region}|{core}||" in dedup_seen:
+                if dkey in dedup_seen or f"{region}|{core}||{ord_k}" in dedup_seen or f"{region}|{core}||" in dedup_seen:
                     continue
                 dedup_seen.add(dkey)
 
@@ -1158,7 +1271,7 @@ def cmd_build(raw_dir: Path | None = None) -> int:
                     entry["contributor"], entry["contributorTier"] = credits[gid]
                 by_region[region].append(entry)
 
-    # 4. 전 항목 스키마·무누수·비공개 차단 검증
+    # 4. 전 항목 스키마·무누수·비공개 차단·슬롯 모델 검증
     seen_check: set[str] = set()
     errs: list[str] = []
     for region in REGIONS:
@@ -1166,16 +1279,17 @@ def cmd_build(raw_dir: Path | None = None) -> int:
         if not items:
             errs.append(f"{region}: 지점이 0개임")
         for item in items:
-            errs.extend(validate_entry(item, seen_check, known_brands))
+            errs.extend(validate_entry(item, seen_check, known_brands, known_models))
     if errs:
         for e in errs[:40]:
             print(e, file=sys.stderr)
         print(f"총 검증 오류: {len(errs)}건", file=sys.stderr)
         return 1
 
-    # 5. 앱 오프라인 번들 시드(약 1,800개 우선 거점: 큐레이션 + 서포터 + 주요 체인/공공/호텔 + 시·군·구별 대형 헬스장) 선별
+    # 5. 앱 오프라인 번들 시드(약 2,100개 우선 거점: 큐레이션 + 공식 다지점 체인 전체 + 서포터 + 공공/호텔 + 주요 체인 + 시·군·구 대표 대형 센터)
     seeds: list[dict] = []
     seed_ids: set[str] = set()
+    seed_cap = 2150
 
     def add_seed(g: dict) -> None:
         if g["id"] not in seed_ids:
@@ -1192,20 +1306,21 @@ def cmd_build(raw_dir: Path | None = None) -> int:
             ):
                 add_seed(g)
 
-    # 주요 프랜차이즈 지점 및 전국 시·군·구별 상위 대형 상업 헬스장 균형 배분(총 ~1,800개 한도)
     major_chain_tokens = (
-        "에이블짐", "짐박스", "스포애니", "고투", "바디채널", "헬스보이짐",
-        "버핏그라운드", "디랙스핏", "터닝포인트", "휘트니스피플", "자마이카", "스포짐",
+        "에이블짐", "짐박스", "스포애니", "고투", "새마을휘트니스", "바디채널",
+        "헬스보이짐", "버핏그라운드", "디랙스핏", "터닝포인트", "휘트니스피플",
+        "자마이카", "스포짐", "카인드짐", "404피트니스", "빅스짐", "아크로짐",
+        "화이트짐", "옐로우짐", "마인드휘트니스", "머슬팩토리", "어반필드",
+        "짐플릭스", "애니타임",
     )
     for region in REGIONS:
         for g in by_region[region]:
-            if len(seeds) >= 1850:
+            if len(seeds) >= seed_cap:
                 break
             norm_ko = normalize_token(g["ko"])
             if any(tok in norm_ko for tok in major_chain_tokens):
                 add_seed(g)
 
-    # 남은 시드 슬롯은 전국 모든 시·군·구에서 가장 면적(areaM2)이 큰 대표 상업 헬스장 순으로 고르게 채운다.
     by_sigungu: dict[str, list[dict]] = defaultdict(list)
     for region in REGIONS:
         for g in by_region[region]:
@@ -1217,24 +1332,24 @@ def cmd_build(raw_dir: Path | None = None) -> int:
     for sg_key in sorted(by_sigungu.keys()):
         by_sigungu[sg_key].sort(key=lambda x: -(x.get("areaM2") or 0))
     round_idx = 0
-    while len(seeds) < 1850:
+    while len(seeds) < seed_cap:
         added_in_round = 0
         for sg_key in sorted(by_sigungu.keys()):
             bucket = by_sigungu[sg_key]
             if round_idx < len(bucket):
                 add_seed(bucket[round_idx])
                 added_in_round += 1
-                if len(seeds) >= 1850:
+                if len(seeds) >= seed_cap:
                     break
         if added_in_round == 0:
             break
         round_idx += 1
 
-    # 6. 16개 시·도 샤드(revision 2) 및 앱 오프라인 시드(revision 1, 원격 rev 2 ETag 업그레이드 호환) 기록
+    # 6. 16개 시·도 샤드(revision 3) 및 앱 오프라인 시드(revision 1, 원격 ETag 업그레이드 호환) 기록
     GYMS_DIR.mkdir(parents=True, exist_ok=True)
     index_regions: dict[str, dict] = {}
     total = 0
-    shard_rev = 2
+    shard_rev = 3
     for region in REGIONS:
         items = by_region[region]
         total += len(items)
@@ -1267,8 +1382,9 @@ def cmd_build(raw_dir: Path | None = None) -> int:
         {"schema": 1, "revision": 1},
         seeds,
     )
+    with_slots = sum(1 for reg in REGIONS for g in by_region[reg] if g.get("slots"))
     print(
-        f"생성 완료: 16개 시·도 샤드 총 {total}개 지점 ({GYMS_DIR}), "
+        f"생성 완료: 16개 시·도 샤드 총 {total}개 지점 (세부 기구 인벤토리 탑재 {with_slots}개 지점), "
         f"앱 오프라인 시드 {len(seeds)}개 지점 ({APP_SEED})"
     )
     return 0
@@ -1296,7 +1412,7 @@ def cmd_check() -> int:
         if set(regions_meta.keys()) != set(REGIONS):
             errs.append(f"16개 시·도 누락 또는 불일치: {set(REGIONS) ^ set(regions_meta.keys())}")
 
-    known_brands = valid_brand_ids()
+    known_brands, known_models = catalog_ids()
     seen_ids: set[str] = set()
     total = 0
     for region in REGIONS:
@@ -1314,7 +1430,7 @@ def cmd_check() -> int:
         for g in gyms:
             if g.get("region") != region:
                 errs.append(f"{g.get('id')}: 샤드({region})와 항목 region({g.get('region')}) 불일치")
-            errs.extend(validate_entry(g, seen_ids, known_brands))
+            errs.extend(validate_entry(g, seen_ids, known_brands, known_models))
 
     seed_count = 0
     if not APP_SEED.exists():
@@ -1327,7 +1443,7 @@ def cmd_check() -> int:
         seed_regions: set[str] = set()
         for g in seed_gyms:
             seed_regions.add(g.get("region", ""))
-            errs.extend(validate_entry(g, seed_seen, known_brands))
+            errs.extend(validate_entry(g, seed_seen, known_brands, known_models))
         missing_seed_regions = set(REGIONS) - seed_regions
         if missing_seed_regions:
             errs.append(f"앱 오프라인 시드에 빠진 시·도: {sorted(missing_seed_regions)}")

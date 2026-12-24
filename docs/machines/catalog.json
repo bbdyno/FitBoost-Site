@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "aliases": {},
   "brands": [
     {
@@ -271,6 +271,112 @@
         "GAUNTLET",
         "천국의 계단",
         "천국의계단"
+      ]
+    },
+    {
+      "id": "usp",
+      "name": "USP",
+      "ko": "유에스피",
+      "country": "KR",
+      "aliases": [
+        "USP FITNESS",
+        "USP LEVERAGE",
+        "유에스피 레버리지"
+      ]
+    },
+    {
+      "id": "star_trac",
+      "name": "Star Trac",
+      "ko": "스타트랙",
+      "country": "US",
+      "aliases": [
+        "STARTRAC",
+        "스타트렉",
+        "INSTINCT",
+        "MAX RACK"
+      ]
+    },
+    {
+      "id": "flex_fitness",
+      "name": "Flex Fitness",
+      "ko": "플렉스피트니스",
+      "country": "US",
+      "aliases": [
+        "FLEX",
+        "플렉스",
+        "FLEX LEVERAGE"
+      ]
+    },
+    {
+      "id": "gymleco",
+      "name": "Gymleco",
+      "ko": "짐레코",
+      "country": "SE",
+      "aliases": [
+        "GYMRECO",
+        "짐레코 스웨덴"
+      ]
+    },
+    {
+      "id": "freemotion",
+      "name": "Freemotion",
+      "ko": "프리모션",
+      "country": "US",
+      "aliases": [
+        "FREE MOTION",
+        "프리모션 케이블",
+        "GENESIS"
+      ]
+    },
+    {
+      "id": "watson",
+      "name": "Watson",
+      "ko": "왓슨",
+      "country": "GB",
+      "aliases": [
+        "WATSON GYM",
+        "왓슨짐"
+      ]
+    },
+    {
+      "id": "rogers",
+      "name": "Rogers Athletic",
+      "ko": "로저스",
+      "country": "US",
+      "aliases": [
+        "ROGERS",
+        "로저스 펜듈럼",
+        "PENDULUM PRO"
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "ko": "포커스",
+      "country": "KR",
+      "aliases": [
+        "FOCUS FITNESS",
+        "포커스 머신"
+      ]
+    },
+    {
+      "id": "realleader",
+      "name": "RealLeader",
+      "ko": "리얼리더",
+      "country": "US",
+      "aliases": [
+        "REALLEADER USA",
+        "리얼리더USA"
+      ]
+    },
+    {
+      "id": "paramount",
+      "name": "Paramount",
+      "ko": "파라마운트",
+      "country": "US",
+      "aliases": [
+        "PARAMOUNT FITNESS",
+        "파라마운트 피트니스"
       ]
     }
   ],
@@ -8845,6 +8951,1179 @@
       "korean": [
         "컨셉2 바이크에르그"
       ]
+    },
+    {
+      "id": "hammer_strength_iso_lateral_bench_press",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Iso-Lateral Bench Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 아이소레터럴 벤치 프레스",
+        "해머 플랫 벤치프레스 머신"
+      ],
+      "sledTareKg": 7.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_iso_lateral_super_incline_press",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Iso-Lateral Super Incline Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "super_incline_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 슈퍼 인클라인 프레스",
+        "해머 슈퍼인클라인"
+      ],
+      "sledTareKg": 6.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_iso_lateral_row",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Iso-Lateral Row",
+      "stationId": "high_low_row",
+      "archetypeId": "horizontal_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 아이소레터럴 로우",
+        "해머 시티드 로우"
+      ],
+      "sledTareKg": 8.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_iso_lateral_seated_dip",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Plate-Loaded Seated Dip",
+      "stationId": "triceps_dip_machine",
+      "archetypeId": "seated_dip",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 시티드 딥",
+        "해머 딥스 머신"
+      ],
+      "sledTareKg": 9.0,
+      "perArmLoad": false
+    },
+    {
+      "id": "hammer_strength_plate_loaded_linear_leg_press",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Linear Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 리니어 레그프레스",
+        "해머 45도 레그프레스"
+      ],
+      "sledTareKg": 53.5,
+      "perArmLoad": false
+    },
+    {
+      "id": "hammer_strength_plate_loaded_v_squat",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "V-Squat",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "v_squat_power_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 브이스쿼트",
+        "해머 V스쿼트"
+      ],
+      "sledTareKg": 24.5,
+      "perArmLoad": false
+    },
+    {
+      "id": "hammer_strength_plate_loaded_leg_extension",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Iso-Lateral Leg Extension",
+      "stationId": "leg_extension",
+      "archetypeId": "leg_extension",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 아이소레터럴 레그익스텐션"
+      ],
+      "sledTareKg": 5.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_plate_loaded_kneeling_leg_curl",
+      "brand": "hammer_strength",
+      "line": "Plate-Loaded",
+      "model": "Iso-Lateral Kneeling Leg Curl",
+      "stationId": "leg_curl",
+      "archetypeId": "kneeling_leg_curl",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 닐링 레그컬",
+        "해머 원레그 컬"
+      ],
+      "sledTareKg": 4.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_incline_press",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral Incline Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "incline_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 인클라인 프레스"
+      ],
+      "stackStepKg": 5.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_decline_press",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral Decline Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "decline_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 디클라인 프레스"
+      ],
+      "stackStepKg": 5.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_high_row",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral High Row",
+      "stationId": "high_low_row",
+      "archetypeId": "high_row",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 하이로우"
+      ],
+      "stackStepKg": 5.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_biceps_curl",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral Biceps Curl",
+      "stationId": "preacher_curl_machine",
+      "archetypeId": "bicep_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 바이셉스 컬"
+      ],
+      "stackStepKg": 4.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_triceps_extension",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral Triceps Extension",
+      "stationId": "triceps_dip_machine",
+      "archetypeId": "tricep_extension",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 트라이셉스 익스텐션"
+      ],
+      "stackStepKg": 4.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_mts_kneeling_leg_curl",
+      "brand": "hammer_strength",
+      "line": "MTS",
+      "model": "Iso-Lateral Kneeling Leg Curl",
+      "stationId": "leg_curl",
+      "archetypeId": "kneeling_leg_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 MTS 닐링 레그컬"
+      ],
+      "stackStepKg": 4.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "hammer_strength_select_bicep_curl",
+      "brand": "hammer_strength",
+      "line": "Select",
+      "model": "Biceps Curl",
+      "stationId": "preacher_curl_machine",
+      "archetypeId": "bicep_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 셀렉트 바이셉스 컬"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "hammer_strength_select_tricep_extension",
+      "brand": "hammer_strength",
+      "line": "Select",
+      "model": "Triceps Extension",
+      "stationId": "triceps_dip_machine",
+      "archetypeId": "tricep_extension",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "해머스트렝스 셀렉트 트라이셉스 익스텐션"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "life_fitness_signature_chest_press",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 체스트 프레스"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_shoulder_press",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Shoulder Press",
+      "stationId": "shoulder_press_machine",
+      "archetypeId": "shoulder_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 숄더 프레스"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_pulldown",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Pulldown",
+      "stationId": "lat_pulldown",
+      "archetypeId": "lat_pulldown",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 랫풀다운"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_seated_row",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Seated Row",
+      "stationId": "seated_cable_row",
+      "archetypeId": "seated_row",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 시티드 로우"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_leg_press",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Seated Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "seated_leg_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 시티드 레그프레스"
+      ],
+      "stackStepKg": 7.5,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_leg_extension",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Leg Extension",
+      "stationId": "leg_extension",
+      "archetypeId": "leg_extension",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 레그익스텐션"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_seated_leg_curl",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Seated Leg Curl",
+      "stationId": "seated_leg_curl",
+      "archetypeId": "seated_leg_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 시티드 레그컬"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "life_fitness_signature_pec_fly_rear_delt",
+      "brand": "life_fitness",
+      "line": "Signature",
+      "model": "Pec Fly / Rear Delt",
+      "stationId": "pec_deck_fly",
+      "archetypeId": "pec_fly_rear_delt",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "라이프피트니스 시그니처 펙덱 플라이"
+      ],
+      "stackStepKg": 5.0,
+      "microAddOnKg": 2.5
+    },
+    {
+      "id": "matrix_endurance_climbmill_c3x",
+      "brand": "matrix",
+      "line": "ClimbMill",
+      "model": "ClimbMill C3x / Endurance",
+      "stationId": "stepmill",
+      "archetypeId": "stepmill",
+      "loadType": "cardio_erg",
+      "catalogEquipment": "유산소",
+      "korean": [
+        "매트릭스 클라임밀 C3x",
+        "매트릭스 천국의 계단"
+      ]
+    },
+    {
+      "id": "drax_pure_plate_v_squat",
+      "brand": "drax",
+      "line": "Pure Plate",
+      "model": "V-Squat",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "v_squat_power_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "디랙스 퓨어플레이트 브이스쿼트",
+        "디랙스 V스쿼트"
+      ],
+      "sledTareKg": 26.0
+    },
+    {
+      "id": "newtech_m_torture_pec_deck_fly",
+      "brand": "newtech",
+      "line": "M-Torture",
+      "model": "Pec Deck Fly",
+      "stationId": "pec_deck_fly",
+      "archetypeId": "pec_fly_rear_delt",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "뉴텍 엠토처 펙덱 플라이"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "newtech_advance_bentover_lateral_raise",
+      "brand": "newtech",
+      "line": "Advance",
+      "model": "Bentover Rear Delt Raise",
+      "stationId": "rear_delt_machine",
+      "archetypeId": "rear_delt_fly",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "뉴텍 어드밴스 벤트오버 레터럴 레이즈",
+        "뉴텍 리어델트 머신"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "panatta_freeweight_special_viking_press",
+      "brand": "panatta",
+      "line": "FreeWeight Special",
+      "model": "Viking Press",
+      "stationId": "shoulder_press_machine",
+      "archetypeId": "shoulder_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파나타 바이킹 프레스"
+      ],
+      "sledTareKg": 12.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "panatta_freeweight_special_standing_abductor",
+      "brand": "panatta",
+      "line": "FreeWeight Special",
+      "model": "Standing Multi Abductor",
+      "stationId": "hip_abductor_adductor",
+      "archetypeId": "standing_abductor",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파나타 스탠딩 어브덕터",
+        "파나타 스탠딩 힙 어브덕션"
+      ],
+      "sledTareKg": 10.0
+    },
+    {
+      "id": "panatta_freeweight_special_circular_lat_pulldown",
+      "brand": "panatta",
+      "line": "FreeWeight Special",
+      "model": "Circular Lat Pulldown",
+      "stationId": "lat_pulldown",
+      "archetypeId": "wide_pulldown",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파나타 서큘러 랫풀다운"
+      ],
+      "sledTareKg": 7.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "panatta_freeweight_special_super_squat",
+      "brand": "panatta",
+      "line": "FreeWeight Special",
+      "model": "Super Squat Machine",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "v_squat_power_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파나타 슈퍼 스쿼트"
+      ],
+      "sledTareKg": 30.0
+    },
+    {
+      "id": "nautilus_nitro_incline_press",
+      "brand": "nautilus",
+      "line": "Nitro Plus",
+      "model": "Incline Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "incline_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "너틸러스 나이트로 인클라인 프레스"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "nautilus_nitro_pullover",
+      "brand": "nautilus",
+      "line": "Nitro Plus",
+      "model": "Super Pullover",
+      "stationId": "pullover_machine",
+      "archetypeId": "pullover",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "너틸러스 나이트로 풀오버",
+        "너틸러스 슈퍼 풀오버"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "nautilus_nitro_bicep_curl",
+      "brand": "nautilus",
+      "line": "Nitro Plus",
+      "model": "Bicep Curl",
+      "stationId": "preacher_curl_machine",
+      "archetypeId": "bicep_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "너틸러스 나이트로 바이셉 컬"
+      ],
+      "stackStepKg": 4.5
+    },
+    {
+      "id": "nautilus_plate_loaded_angled_leg_press",
+      "brand": "nautilus",
+      "line": "Plate-Loaded",
+      "model": "Angled Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "너틸러스 45도 앵글드 레그프레스"
+      ],
+      "sledTareKg": 50.0
+    },
+    {
+      "id": "nautilus_leverage_chest_press",
+      "brand": "nautilus",
+      "line": "Leverage",
+      "model": "Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "너틸러스 레버리지 체스트 프레스"
+      ],
+      "sledTareKg": 7.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "booty_builder_standing_hip_thrust",
+      "brand": "booty_builder",
+      "line": "Standing",
+      "model": "Standing Hip Thrust",
+      "stationId": "hip_thrust_machine",
+      "archetypeId": "hip_thrust",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "부티빌더 스탠딩 힙쓰러스트"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "concept2_erg_skierg",
+      "brand": "concept2",
+      "line": "Erg",
+      "model": "SkiErg",
+      "stationId": "rowing_machine",
+      "archetypeId": "ski_erg",
+      "loadType": "cardio_erg",
+      "catalogEquipment": "유산소",
+      "korean": [
+        "컨셉2 스키에르그",
+        "스키머신"
+      ]
+    },
+    {
+      "id": "hoist_roc_it_rs_lateral_raise",
+      "brand": "hoist",
+      "line": "ROC-IT RS",
+      "model": "RS-1502 Lateral Raise",
+      "stationId": "lateral_raise_machine",
+      "archetypeId": "lateral_raise",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "호이스트 록잇 레터럴 레이즈"
+      ],
+      "stackStepKg": 4.5
+    },
+    {
+      "id": "hoist_roc_it_rs_triceps_dip",
+      "brand": "hoist",
+      "line": "ROC-IT RS",
+      "model": "RS-1101 Seated Dip",
+      "stationId": "triceps_dip_machine",
+      "archetypeId": "seated_dip",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "호이스트 록잇 시티드 딥"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "hoist_roc_it_rs_chin_dip_assist",
+      "brand": "hoist",
+      "line": "ROC-IT RS",
+      "model": "RS-1700 Chin / Dip Assist",
+      "stationId": "assisted_pull_dip",
+      "archetypeId": "assisted_chin_dip",
+      "loadType": "bodyweight_assisted",
+      "catalogEquipment": "머신",
+      "korean": [
+        "호이스트 록잇 어시스트 치닝디핑"
+      ],
+      "stackStepKg": 6.8,
+      "isAssistive": true
+    },
+    {
+      "id": "hoist_roc_it_rs_abdominal",
+      "brand": "hoist",
+      "line": "ROC-IT RS",
+      "model": "RS-1601 Abdominal",
+      "stationId": "ab_crunch_machine",
+      "archetypeId": "ab_crunch",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "호이스트 록잇 복근 크런치"
+      ],
+      "stackStepKg": 4.5
+    },
+    {
+      "id": "usp_leverage_chest_press",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 체스트 프레스"
+      ],
+      "sledTareKg": 7.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "usp_leverage_incline_chest_press",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Incline Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "incline_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 인클라인 체스트 프레스"
+      ],
+      "sledTareKg": 7.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "usp_leverage_shoulder_press",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Shoulder Press",
+      "stationId": "shoulder_press_machine",
+      "archetypeId": "shoulder_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 숄더 프레스"
+      ],
+      "sledTareKg": 6.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "usp_leverage_lat_pulldown",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Lat Pulldown",
+      "stationId": "lat_pulldown",
+      "archetypeId": "wide_pulldown",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 랫풀다운"
+      ],
+      "sledTareKg": 7.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "usp_leverage_low_row",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Low Row",
+      "stationId": "high_low_row",
+      "archetypeId": "low_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 로우로우"
+      ],
+      "sledTareKg": 7.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "usp_leverage_t_bar_row",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "T-Bar Row",
+      "stationId": "t_bar_row",
+      "archetypeId": "chest_supported_t_bar_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 티바로우"
+      ],
+      "sledTareKg": 12.0
+    },
+    {
+      "id": "usp_leverage_bicep_curl",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "Bicep Curl",
+      "stationId": "preacher_curl_machine",
+      "archetypeId": "bicep_curl",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 레버리지 바이셉 컬"
+      ],
+      "sledTareKg": 4.0
+    },
+    {
+      "id": "usp_leverage_angled_leg_press",
+      "brand": "usp",
+      "line": "Leverage",
+      "model": "45-Degree Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "USP 45도 레그프레스"
+      ],
+      "sledTareKg": 50.0
+    },
+    {
+      "id": "star_trac_smith_machine",
+      "brand": "star_trac",
+      "line": "Max Rack",
+      "model": "Counterbalanced Smith Machine",
+      "stationId": "smith_machine",
+      "archetypeId": "smith_machine",
+      "loadType": "smith",
+      "catalogEquipment": "스미스머신",
+      "korean": [
+        "스타트랙 스미스머신"
+      ],
+      "sledTareKg": 11.3
+    },
+    {
+      "id": "star_trac_instinct_chest_press",
+      "brand": "star_trac",
+      "line": "Instinct",
+      "model": "Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "스타트랙 인스팅트 체스트 프레스"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "star_trac_instinct_lat_pulldown",
+      "brand": "star_trac",
+      "line": "Instinct",
+      "model": "Lat Pulldown",
+      "stationId": "lat_pulldown",
+      "archetypeId": "lat_pulldown",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "스타트랙 인스팅트 랫풀다운"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "star_trac_instinct_leg_extension",
+      "brand": "star_trac",
+      "line": "Instinct",
+      "model": "Leg Extension",
+      "stationId": "leg_extension",
+      "archetypeId": "leg_extension",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "스타트랙 인스팅트 레그익스텐션"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "star_trac_instinct_seated_leg_curl",
+      "brand": "star_trac",
+      "line": "Instinct",
+      "model": "Seated Leg Curl",
+      "stationId": "seated_leg_curl",
+      "archetypeId": "seated_leg_curl",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "스타트랙 인스팅트 시티드 레그컬"
+      ],
+      "stackStepKg": 6.8
+    },
+    {
+      "id": "flex_fitness_angled_leg_press",
+      "brand": "flex_fitness",
+      "line": "Plate-Loaded",
+      "model": "Angled Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "플렉스 45도 앵글드 레그프레스"
+      ],
+      "sledTareKg": 52.0
+    },
+    {
+      "id": "flex_fitness_leverage_chest_press",
+      "brand": "flex_fitness",
+      "line": "Leverage",
+      "model": "Leverage Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "플렉스 레버리지 체스트 프레스"
+      ],
+      "sledTareKg": 7.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "flex_fitness_leverage_high_row",
+      "brand": "flex_fitness",
+      "line": "Leverage",
+      "model": "Leverage High Row",
+      "stationId": "high_low_row",
+      "archetypeId": "high_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "플렉스 레버리지 하이로우"
+      ],
+      "sledTareKg": 8.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "flex_fitness_kneeling_leg_curl",
+      "brand": "flex_fitness",
+      "line": "Leverage",
+      "model": "Kneeling Leg Curl",
+      "stationId": "leg_curl",
+      "archetypeId": "kneeling_leg_curl",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "플렉스 닐링 레그컬"
+      ],
+      "sledTareKg": 4.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "gymleco_300_standing_lateral_raise",
+      "brand": "gymleco",
+      "line": "300 Series",
+      "model": "Standing Side Lateral Raise",
+      "stationId": "lateral_raise_machine",
+      "archetypeId": "standing_lateral_raise",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "짐레코 스탠딩 사이드 레터럴 레이즈",
+        "짐레코 사레레 머신"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "gymleco_033_t_bar_row",
+      "brand": "gymleco",
+      "line": "Plate-Loaded",
+      "model": "Chest Supported T-Bar Row",
+      "stationId": "t_bar_row",
+      "archetypeId": "chest_supported_t_bar_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "짐레코 체스트 서포티드 티바로우"
+      ],
+      "sledTareKg": 11.0
+    },
+    {
+      "id": "gymleco_325_pendulum_squat",
+      "brand": "gymleco",
+      "line": "300 Series",
+      "model": "Pendulum Squat",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "pendulum_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "짐레코 펜듈럼 스쿼트"
+      ],
+      "sledTareKg": 22.0
+    },
+    {
+      "id": "gymleco_324_hack_squat",
+      "brand": "gymleco",
+      "line": "300 Series",
+      "model": "Hack Squat",
+      "stationId": "hack_squat",
+      "archetypeId": "linear_hack_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "짐레코 핵스쿼트"
+      ],
+      "sledTareKg": 28.0
+    },
+    {
+      "id": "gymleco_312_chest_press",
+      "brand": "gymleco",
+      "line": "300 Series",
+      "model": "Iso Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "짐레코 체스트 프레스"
+      ],
+      "sledTareKg": 6.5,
+      "perArmLoad": true
+    },
+    {
+      "id": "freemotion_genesis_dual_cable_cross",
+      "brand": "freemotion",
+      "line": "Genesis",
+      "model": "Dual Cable Cross",
+      "stationId": "cable_crossover",
+      "archetypeId": "dual_adjustable_pulley",
+      "loadType": "cable",
+      "catalogEquipment": "케이블",
+      "korean": [
+        "프리모션 듀얼 케이블 크로스",
+        "프리모션 제네시스 케이블"
+      ],
+      "stackStepKg": 4.5,
+      "pulleyRatio": 0.25
+    },
+    {
+      "id": "freemotion_epic_chest_press",
+      "brand": "freemotion",
+      "line": "Epic",
+      "model": "Chest Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "flat_chest_press",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "프리모션 에픽 체스트 프레스"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "freemotion_epic_lat_pulldown",
+      "brand": "freemotion",
+      "line": "Epic",
+      "model": "Lat Pulldown",
+      "stationId": "lat_pulldown",
+      "archetypeId": "lat_pulldown",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "프리모션 에픽 랫풀다운"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "watson_animal_dual_stack_leg_press",
+      "brand": "watson",
+      "line": "Pro",
+      "model": "Dual Stack Plate-Loaded Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "왓슨 듀얼 레그프레스",
+        "왓슨 애니멀 레그프레스"
+      ],
+      "sledTareKg": 58.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "watson_pro_pendulum_squat",
+      "brand": "watson",
+      "line": "Pro",
+      "model": "Pendulum Squat",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "pendulum_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "왓슨 펜듈럼 스쿼트"
+      ],
+      "sledTareKg": 26.0
+    },
+    {
+      "id": "watson_pro_standing_lateral_raise",
+      "brand": "watson",
+      "line": "Pro",
+      "model": "Standing Lateral Raise",
+      "stationId": "lateral_raise_machine",
+      "archetypeId": "standing_lateral_raise",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "왓슨 스탠딩 사이드 레터럴"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "rogers_pendulum_squat_pro",
+      "brand": "rogers",
+      "line": "Pendulum",
+      "model": "Squat Pro",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "pendulum_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "로저스 펜듈럼 스쿼트 프로"
+      ],
+      "sledTareKg": 25.0
+    },
+    {
+      "id": "rogers_pendulum_hip_press",
+      "brand": "rogers",
+      "line": "Pendulum",
+      "model": "Hip Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "로저스 펜듈럼 힙 프레스"
+      ],
+      "sledTareKg": 42.0
+    },
+    {
+      "id": "rogers_pendulum_3_way_row",
+      "brand": "rogers",
+      "line": "Pendulum",
+      "model": "3-Way Row",
+      "stationId": "high_low_row",
+      "archetypeId": "horizontal_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "로저스 펜듈럼 3웨이 로우"
+      ],
+      "sledTareKg": 12.0
+    },
+    {
+      "id": "focus_pendulum_squat",
+      "brand": "focus",
+      "line": "Custom",
+      "model": "Pendulum Squat",
+      "stationId": "v_pendulum_squat",
+      "archetypeId": "pendulum_squat",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "포커스 펜듈럼 스쿼트"
+      ],
+      "sledTareKg": 24.0
+    },
+    {
+      "id": "focus_leverage_low_row",
+      "brand": "focus",
+      "line": "Custom",
+      "model": "Leverage Low Row",
+      "stationId": "high_low_row",
+      "archetypeId": "low_row",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "포커스 로우로우"
+      ],
+      "sledTareKg": 8.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "realleader_m2_super_incline_press",
+      "brand": "realleader",
+      "line": "M2",
+      "model": "Super Incline Press",
+      "stationId": "chest_press_machine",
+      "archetypeId": "super_incline_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "리얼리더 슈퍼 인클라인 프레스"
+      ],
+      "sledTareKg": 7.0,
+      "perArmLoad": true
+    },
+    {
+      "id": "realleader_hs_angled_leg_press",
+      "brand": "realleader",
+      "line": "HS",
+      "model": "45-Degree Angled Leg Press",
+      "stationId": "leg_press",
+      "archetypeId": "angled_45_leg_press",
+      "loadType": "plate_loaded",
+      "catalogEquipment": "머신",
+      "korean": [
+        "리얼리더 45도 레그프레스"
+      ],
+      "sledTareKg": 48.0
+    },
+    {
+      "id": "paramount_sp_pec_fly_rear_delt",
+      "brand": "paramount",
+      "line": "SP",
+      "model": "Rotary Rear Delt / Pec Fly",
+      "stationId": "pec_deck_fly",
+      "archetypeId": "pec_fly_rear_delt",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파라마운트 펙덱 플라이 리어델트"
+      ],
+      "stackStepKg": 5.0
+    },
+    {
+      "id": "paramount_sp_ab_crunch",
+      "brand": "paramount",
+      "line": "SP",
+      "model": "Abdominal Crunch",
+      "stationId": "ab_crunch_machine",
+      "archetypeId": "ab_crunch",
+      "loadType": "selectorized",
+      "catalogEquipment": "머신",
+      "korean": [
+        "파라마운트 복근 크런치"
+      ],
+      "stackStepKg": 4.5
     }
   ]
 }

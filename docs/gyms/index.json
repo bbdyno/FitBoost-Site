@@ -1,87 +1,87 @@
 {
   "schema": 1,
-  "revision": 2,
-  "total": 16267,
+  "revision": 3,
+  "total": 16280,
   "regions": {
     "seoul": {
       "file": "kr-seoul.json",
-      "count": 4290,
-      "revision": 2
+      "count": 4314,
+      "revision": 3
     },
     "busan": {
       "file": "kr-busan.json",
-      "count": 1095,
-      "revision": 2
+      "count": 1091,
+      "revision": 3
     },
     "daegu": {
       "file": "kr-daegu.json",
-      "count": 720,
-      "revision": 2
+      "count": 716,
+      "revision": 3
     },
     "incheon": {
       "file": "kr-incheon.json",
-      "count": 854,
-      "revision": 2
+      "count": 853,
+      "revision": 3
     },
     "daejeon": {
       "file": "kr-daejeon.json",
-      "count": 475,
-      "revision": 2
+      "count": 480,
+      "revision": 3
     },
     "ulsan": {
       "file": "kr-ulsan.json",
       "count": 306,
-      "revision": 2
+      "revision": 3
     },
     "sejong": {
       "file": "kr-sejong.json",
-      "count": 113,
-      "revision": 2
+      "count": 111,
+      "revision": 3
     },
     "gyeonggi": {
       "file": "kr-gyeonggi.json",
-      "count": 4063,
-      "revision": 2
+      "count": 4070,
+      "revision": 3
     },
     "gangwon": {
       "file": "kr-gangwon.json",
-      "count": 392,
-      "revision": 2
+      "count": 391,
+      "revision": 3
     },
     "chungbuk": {
       "file": "kr-chungbuk.json",
-      "count": 448,
-      "revision": 2
+      "count": 446,
+      "revision": 3
     },
     "chungnam": {
       "file": "kr-chungnam.json",
-      "count": 517,
-      "revision": 2
+      "count": 516,
+      "revision": 3
     },
     "jeonbuk": {
       "file": "kr-jeonbuk.json",
       "count": 418,
-      "revision": 2
+      "revision": 3
     },
     "jeonnamGwangju": {
       "file": "kr-jeonnamGwangju.json",
-      "count": 850,
-      "revision": 2
+      "count": 845,
+      "revision": 3
     },
     "gyeongbuk": {
       "file": "kr-gyeongbuk.json",
-      "count": 636,
-      "revision": 2
+      "count": 633,
+      "revision": 3
     },
     "gyeongnam": {
       "file": "kr-gyeongnam.json",
-      "count": 843,
-      "revision": 2
+      "count": 844,
+      "revision": 3
     },
     "jeju": {
       "file": "kr-jeju.json",
-      "count": 247,
-      "revision": 2
+      "count": 246,
+      "revision": 3
     }
   }
 }
