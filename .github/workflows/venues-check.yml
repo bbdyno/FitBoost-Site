@@ -1,0 +1,17 @@
+name: 대회장 카탈로그 검사
+
+on:
+  push:
+    paths: ["docs/venues/**", "tools/venues.py"]
+  pull_request:
+    paths: ["docs/venues/**", "tools/venues.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/venues.py check

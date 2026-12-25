@@ -74,3 +74,13 @@ python3 tools/build.py
 푸시하면 잘못 적은 것이 있는지 자동으로 검사합니다(`python3 tools/shoes.py check`). 앱은 잘못
 적은 항목만 건너뛰고, 목록이 절반 아래로 줄면 받지 않습니다. 앱을 낼 때는
 `python3 tools/shoes.py export`로 앱에 넣는 사본을 새로 씁니다.
+
+## 대회장 목록 (HYROX)
+
+앱의 HYROX 대회장 공식 도면·회차·`IN Arch` 진입 규칙 원본은 `docs/venues/hyrox-catalog.json`(Schema v2)입니다.
+앱은 시작할 때와 아레나 시뮬레이터·대회 탭을 열 때 `ETag`(`If-None-Match`) 조건부 요청으로 변경 여부를 확인하고,
+`revision`이 올라가 있으면 앱 업데이트 없이 로컬 디스크 캐시와 화면을 즉시 갱신합니다.
+
+- 주최 측 공식 코스 맵이 확인된 경기장만 `officialMeasured`(2D/3D 도면 포함)로 싣고, 공식 맵 공개 전인 경기장은 가상 도면(`hallStandard`) 없이 `pendingOfficialMap`(홀·일정·직전 회차 참고 진입 횟수만 포함)으로 싣습니다.
+- 새 공식 맵이 발표되면 앱 저장소에서 `python3 tooling/hyrox_courses/build.py`를 실행해 `revision`을 올리고 이 파일을 갱신해 푸시합니다.
+- 푸시·PR 시 GitHub Actions(`python3 tools/venues.py check`)가 Schema v2 무결성, 트랙 둘레-`lapMeters` 정합성, 8개 스테이션 순서, 비한국어 한글 혼입 0건, 별칭·폐기 ID 충돌 여부를 자동 검사합니다.
