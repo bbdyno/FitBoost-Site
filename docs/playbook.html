@@ -195,12 +195,12 @@
       </table>
 
       <div class="pb-actions no-print">
-        <a class="pb-btn pb-btn--lime" id="btn-open-app" href="go.html?c=tt-playbook">Get FitBoost (free)</a>
+        <a class="pb-btn pb-btn--lime" id="btn-open-app" href="go.html?c=tt-playbook&amp;feature=coach">Start Free PRO Coach Trial</a>
+        <a class="pb-btn pb-btn--ghost" id="btn-deep-pro" href="fitboost://open/pro?c=tt-playbook&amp;feature=coach">Open PRO in App</a>
         <a class="pb-btn pb-btn--ghost" href="fitboost://open/routine">Open routines</a>
-        <a class="pb-btn pb-btn--ghost" href="fitboost://open/recovery">Recovery map</a>
         <button type="button" class="pb-btn pb-btn--ghost" id="btn-print">Print / save PDF</button>
       </div>
-      <p class="pb-note">In the app, workout records stay free with no cap. PRO adjusts next week's weights from what you actually lifted.</p>
+      <p class="pb-note">Core workout &amp; GPS run logging is free forever. PRO unlocks in-workout RIR load adjustments, 3-min Lock Screen Live Activity timers, and structured pace blocks.</p>
     </div>
   </section>
 
@@ -265,12 +265,34 @@
     formEndpoint: ''
   };
 
-  var rawC = new URLSearchParams(location.search).get('c') || 'tt-playbook';
+  var sp = new URLSearchParams(location.search);
+  var rawC = sp.get('c') || 'tt-playbook';
   var campaign = rawC.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'tt-playbook';
-  var storeHref = 'go.html?c=' + encodeURIComponent(campaign);
+  var preset = (sp.get('preset') || '').toLowerCase().replace(/[^a-z0-9_]/g, '');
+  var presetFeatureMap = {
+    bar_speed: { feature: 'bar_speed', tier: 'pro', goal: 'hypertrophy' },
+    vbt: { feature: 'bar_speed', tier: 'pro', goal: 'hypertrophy' },
+    coach: { feature: 'coach', tier: 'pro', goal: 'hypertrophy' },
+    live_activity: { feature: 'live_activity', tier: 'pro', goal: 'hypertrophy' },
+    goal_pace: { feature: 'goal_pace', tier: 'pro', goal: 'hybrid' },
+    hyrox: { feature: 'hybrid_plan', tier: 'proPlus', goal: 'hyrox' },
+    hybrid_plan: { feature: 'hybrid_plan', tier: 'proPlus', goal: 'hybrid' }
+  };
+  var activePreset = presetFeatureMap[preset] || { feature: 'coach', tier: 'pro', goal: '' };
+  var storeHref = 'go.html?c=' + encodeURIComponent(campaign) +
+    '&feature=' + encodeURIComponent(activePreset.feature) +
+    '&tier=' + encodeURIComponent(activePreset.tier);
+  var deepProHref = 'fitboost://open/pro?c=' + encodeURIComponent(campaign) +
+    '&feature=' + encodeURIComponent(activePreset.feature) +
+    '&tier=' + encodeURIComponent(activePreset.tier);
   document.getElementById('top-store-cta').href = storeHref;
   document.getElementById('btn-open-app').href = storeHref;
+  var deepBtn = document.getElementById('btn-deep-pro');
+  if (deepBtn) deepBtn.href = deepProHref;
   document.getElementById('checkout-link').href = CONFIG.checkoutUrl || storeHref;
+  if (activePreset.goal) {
+    document.getElementById('in-goal').value = activePreset.goal;
+  }
 
   var unit = 'lb';
   var fullUnlocked = false;

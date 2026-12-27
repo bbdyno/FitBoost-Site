@@ -3,25 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FitBoost 받기</title>
-<meta name="description" content="세트를 끝내고 강도를 남기면 다음 세트 무게와 그만할 때를 알려 주는 운동 기록 앱. 운동 기록은 무료로 무제한입니다.">
+<title>FitBoost - PRO 코치 시작하기</title>
+<meta name="description" content="세트를 끝내고 강도를 남기면 다음 세트 무게와 오늘 러닝 페이스를 계산하는 운동 코치 앱. PRO 무료 체험을 바로 시작할 수 있습니다.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#08080A">
+<meta name="theme-color" content="#0F100D">
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FitBoost — 다음 세트 무게까지 계산하는 운동 기록">
-<meta property="og:description" content="세트를 끝내고 강도를 남기면 다음 세트 무게를 알려 주는 운동 기록 앱. 운동 기록은 무료로 무제한, iPhone과 Android에서 받을 수 있습니다.">
+<meta property="og:title" content="FitBoost - 논문 기반 중량·페이스 자동 조절 코치">
+<meta property="og:description" content="RIR 기반 다음 세트 무게 추천, 바 속도 컷오프, 러닝·웨이트 피로 통합 조절을 무료 체험으로 바로 켜 보세요.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://bbdyno.github.io/FitBoost-Site/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script>
-// 공유한 링크 하나로 기기에 맞는 스토어에 보낸다. 누가 공유한 링크인지는
-// ?c= 값으로 받아 스토어 쪽 유입 통계(App Store 캠페인, Play 리퍼러)에 넘긴다.
-// 이 페이지 자체는 아무것도 저장하거나 보내지 않는다.
 (function () {
-  var raw = new URLSearchParams(location.search).get('c') || '';
-  // App Store 캠페인 이름은 30자까지다. 주소에 그대로 들어가므로 안전한 글자만 남긴다.
+  var params = new URLSearchParams(location.search);
+  var raw = params.get('c') || '';
   var campaign = raw.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'site';
+  var feature = (params.get('feature') || '').toLowerCase().replace(/[^a-z0-9_]/g, '');
+  var tier = (params.get('tier') || '').trim();
+  var focus = (params.get('focus') || '').toLowerCase().replace(/[^a-z]/g, '');
+  var langParam = (params.get('lang') || '').toLowerCase();
+  var hyrox = params.get('hyrox') === '1' || feature === 'race_day' || feature === 'hybrid_plan';
 
   var appStore = 'https://apps.apple.com/app/apple-store/id6805938033?pt=118731534&ct=' +
     campaign + '&mt=8';
@@ -29,50 +32,249 @@
   var play = 'https://play.google.com/store/apps/details?id=com.bbdyno.app.fitboost&referrer=' +
     encodeURIComponent(referrer);
 
-  window.fitboostStoreLinks = { appStore: appStore, play: play };
+  var dlQuery = ['c=' + encodeURIComponent(campaign)];
+  if (tier) dlQuery.push('tier=' + encodeURIComponent(tier));
+  if (focus) dlQuery.push('focus=' + encodeURIComponent(focus));
+  if (feature) dlQuery.push('feature=' + encodeURIComponent(feature));
+  var deepLink = 'fitboost://open/pro?' + dlQuery.join('&');
 
   var ua = navigator.userAgent || '';
-  // iPadOS는 데스크톱 Safari인 척하므로 터치 지점 수로 가려낸다.
   var isApple = /iPhone|iPad|iPod/.test(ua) ||
     (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-  if (isApple) location.replace(appStore);
-  else if (/Android/.test(ua)) location.replace(play);
+  var isAndroid = /Android/.test(ua);
+
+  window.fitboostBridge = {
+    campaign: campaign,
+    feature: feature,
+    tier: tier,
+    focus: focus,
+    langParam: langParam,
+    hyrox: hyrox,
+    appStore: appStore,
+    play: play,
+    deepLink: deepLink,
+    isApple: isApple,
+    isAndroid: isAndroid
+  };
+
+  // 기능·티어 지정이 없는 기존 단순 스토어 링크(go.html?c=site 등)는 즉시 스토어로 보낸다.
+  var isContextual = Boolean(feature || tier || params.get('bridge') === '1');
+  if (!isContextual) {
+    if (isApple) location.replace(appStore);
+    else if (isAndroid) location.replace(play);
+  }
 })();
 </script>
-<link rel="stylesheet" href="assets/site.css">
+<style>
+:root {
+  --bg: #0F100D;
+  --card: #181915;
+  --cell: #22241E;
+  --line: #2E3129;
+  --hi: #F4F5F0;
+  --mid: #A8ABA0;
+  --lime: #C5F04A;
+  --ink: #10120E;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg); color: var(--hi);
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+.brand-row {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 28px;
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  color: var(--hi); text-decoration: none; font-weight: 800; font-size: 19px; letter-spacing: -0.02em;
+}
+.brand img { border-radius: 8px; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(197, 240, 74, 0.14); color: var(--lime);
+  border: 1px solid rgba(197, 240, 74, 0.36);
+  padding: 5px 12px; border-radius: 99px; font-size: 13px; font-weight: 800; letter-spacing: 0.02em;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  padding: 28px 24px;
+}
+h1 {
+  font-size: clamp(26px, 6.2vw, 34px);
+  line-height: 1.18; letter-spacing: -0.03em;
+  margin: 14px 0 12px;
+}
+.lead {
+  color: var(--mid); font-size: 16px; line-height: 1.6; margin: 0 0 22px;
+}
+.checks {
+  list-style: none; padding: 0; margin: 0 0 24px;
+  display: grid; gap: 10px;
+}
+.checks li {
+  background: var(--cell); border-radius: 14px; padding: 12px 14px;
+  font-size: 14.5px; font-weight: 600; line-height: 1.45;
+  display: flex; align-items: flex-start; gap: 10px;
+}
+.checks li b { color: var(--lime); font-weight: 800; flex-shrink: 0; }
+.btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; text-decoration: none; border-radius: 16px;
+  padding: 16px 20px; font-size: 16.5px; font-weight: 800;
+  letter-spacing: -0.015em; cursor: pointer; border: 0;
+  transition: transform 0.12s ease;
+}
+.btn:active { transform: scale(0.985); }
+.btn-lime { background: var(--lime); color: var(--ink); }
+.btn-ghost {
+  margin-top: 10px;
+  background: transparent; color: var(--hi);
+  border: 1px solid var(--line); font-size: 15px; font-weight: 700;
+}
+.trial-note {
+  text-align: center; color: var(--mid); font-size: 13px;
+  margin: 14px 0 0; line-height: 1.5;
+}
+.store-row {
+  display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+  margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line);
+}
+.store-link {
+  color: var(--mid); font-size: 13.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px;
+}
+.hyrox-box {
+  margin-top: 16px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 20px; padding: 18px 20px;
+  display: none; align-items: center; justify-content: space-between; gap: 14px;
+}
+.hyrox-box p { margin: 4px 0 0; font-size: 13.5px; color: var(--mid); }
+.hyrox-box a {
+  flex-shrink: 0; background: var(--cell); color: var(--hi); border: 1px solid var(--line);
+  text-decoration: none; padding: 10px 14px; border-radius: 12px; font-size: 13.5px; font-weight: 700;
+}
+</style>
 </head>
 <body>
-<header class="nav">
-  <div class="wrap nav__in">
+<main class="wrap">
+  <div class="brand-row">
     <a class="brand" href="./" aria-label="FitBoost">
-      <img src="assets/icon.webp" alt="" width="30" height="30">
+      <img src="assets/icon.webp" alt="" width="32" height="32">
       <span>FitBoost</span>
     </a>
+    <span class="pill" id="tier-pill">FITBOOST PRO</span>
   </div>
-</header>
 
-<!-- 휴대폰에서는 위 스크립트가 바로 스토어로 넘긴다. 아래는 컴퓨터로 열었거나
-     자동으로 넘어가지 않았을 때 보이는 화면이다. -->
-<main class="doc wrap">
-  <h1>FitBoost 받기</h1>
-  <p>쓰는 기기에 맞는 스토어를 골라 주세요.</p>
-  <div class="badges">
-    <a class="badge" id="go-appstore"
-       href="https://apps.apple.com/app/apple-store/id6805938033?pt=118731534&ct=site&mt=8">
-      <img src="assets/badges/appstore-ko.svg" alt="App Store에서 다운로드" height="54">
-    </a>
-    <a class="badge" id="go-play"
-       href="https://play.google.com/store/apps/details?id=com.bbdyno.app.fitboost&referrer=utm_source%3Dsite%26utm_medium%3Dreferral%26utm_campaign%3Dsite">
-      <img src="assets/badges/googleplay-ko.png" alt="Google Play에서 받기" height="54">
-    </a>
-  </div>
+  <section class="card">
+    <div class="pill" id="feat-kicker">EVIDENCE PROTOCOL</div>
+    <h1 id="hero-title">논문 기반 중량·페이스 코치를 내 루틴에 바로 켜기</h1>
+    <p class="lead" id="hero-lead">세트 직후 체감 강도(RIR) 한 번으로 다음 무게를 계산하고, 어제 러닝 피로까지 반영해 오늘 훈련을 조정합니다.</p>
+
+    <ul class="checks" id="hero-checks">
+      <li><b>✓</b><span>오늘 0원 - 모든 PRO 코치 기능 즉시 해금</span></li>
+      <li><b>✓</b><span>체험 종료 이틀 전 미리 알림 발송 (언제든 원탭 해지)</span></li>
+      <li><b>✓</b><span>기본 운동·러닝 기록은 평생 무료 무제한 유지</span></li>
+    </ul>
+
+    <a class="btn btn-lime" id="primary-cta" href="https://apps.apple.com/app/apple-store/id6805938033?pt=118731534&ct=site&mt=8">앱 다운로드 + PRO 무료 체험 시작</a>
+    <a class="btn btn-ghost" id="open-app-cta" href="fitboost://open/pro">이미 설치됨 · 앱에서 PRO 바로 열기</a>
+    <p class="trial-note" id="trial-note">iPhone · Android · Apple Watch · Galaxy Watch · Garmin 지원</p>
+
+    <div class="store-row">
+      <a class="store-link" id="go-appstore" href="https://apps.apple.com/app/apple-store/id6805938033?pt=118731534&ct=site&mt=8">iOS App Store</a>
+      <a class="store-link" id="go-play" href="https://play.google.com/store/apps/details?id=com.bbdyno.app.fitboost">Google Play</a>
+      <a class="store-link" id="go-playbook" href="playbook.html">12-Week Web Calculator</a>
+    </div>
+  </section>
+
+  <aside class="hyrox-box" id="hyrox-box">
+    <div>
+      <strong id="hyrox-title" style="font-size:15px;">HYROX SIM (Apple Watch 전용)</strong>
+      <p id="hyrox-desc">8개 스테이션 + 1km 러닝 구간 목표 페이스 시뮬레이터</p>
+    </div>
+    <a id="hyrox-cta" href="https://apps.apple.com/app/id6761739707">스토어 보기</a>
+  </aside>
 </main>
+
 <script>
 (function () {
-  var links = window.fitboostStoreLinks;
-  if (!links) return;
-  document.getElementById('go-appstore').href = links.appStore;
-  document.getElementById('go-play').href = links.play;
+  var b = window.fitboostBridge;
+  if (!b) return;
+
+  var navLang = (navigator.language || 'en').toLowerCase();
+  var isKo = b.langParam ? b.langParam.indexOf('ko') === 0 : navLang.indexOf('ko') === 0;
+
+  var COPY = {
+    coach: {
+      tier: 'FITBOOST PRO',
+      ko: ['PRO · 운동 중 RIR 중량 코치', '방금 세트 강도 한 번으로 다음 무게를 자동 계산합니다', '논문 기준 1-2 RIR 유효 강도를 지키도록 세트 직후 다음 목표 중량(+2.5kg)을 즉시 제안합니다.'],
+      en: ['PRO · IN-WORKOUT RIR COACH', 'Tap how hard the set felt. Get your exact next load.', 'Locks every working set into the 1-2 RIR hypertrophy zone without burning out on junk failure reps.']
+    },
+    bar_speed: {
+      tier: 'FITBOOST PRO',
+      ko: ['PRO · 카메라 바 속도(VBT) 분석', '바벨 속도가 20% 느려지는 정확한 멈춤 지점을 잡습니다', '고가 장비 없이 휴대폰 카메라만으로 반복별 바 속도와 근신경 피로 컷오프를 추적합니다.'],
+      en: ['PRO · CAMERA BAR-SPEED VBT', 'Catch the exact 20% velocity drop before junk fatigue.', 'Track rep-by-rep barbell speed with your phone camera based on Pareja-Blanco (2017) VBT cutoffs.']
+    },
+    live_activity: {
+      tier: 'FITBOOST PRO',
+      ko: ['PRO · 잠금화면·다이내믹 아일랜드 타이머', '잠금을 풀지 않고 3분 칼휴식과 세트 완료를 기록합니다', 'Schoenfeld (2016) 3분 휴식 프로토콜을 잠금화면과 워치 미러링으로 흔들림 없이 지킵니다.'],
+      en: ['PRO · LIVE ACTIVITY & WATCH SYNC', 'Nail 3-minute compound rest straight from your Lock Screen.', 'Log sets and track ATP-PCr recovery timers on Dynamic Island, Apple Watch, Galaxy Watch, and Garmin.']
+    },
+    goal_pace: {
+      tier: 'FITBOOST PRO',
+      ko: ['PRO · 80/20 러닝 & 목표 페이스 블록', '무료 2km×3 측정 후 내 역치에 맞춘 인터벌·대회 페이서를 켭니다', '경사 보정 페이스(GAP)와 심박 부하 분석으로 80/20 러닝 강도를 정확히 통제합니다.'],
+      en: ['PRO · 80/20 PACE BLOCK & RACE PACER', 'Turn one test run into structured threshold blocks & race splits.', 'Includes Grade-Adjusted Pace (GAP), HR load tracking, and live marathon / 10K pacing alerts.']
+    },
+    hybrid_plan: {
+      tier: 'FITBOOST PRO+',
+      ko: ['PRO+ · 러닝·웨이트 통합 피로 자동 조절', '어제 10km를 뛰었거나 수면이 부족한 날 하체 중량을 자동 보정합니다', '러닝 마일리지와 근력 주간 볼륨(MEV/MRV), 반응형 디로딩을 하나의 코치 플랜으로 묶습니다.'],
+      en: ['PRO+ · HYBRID RUN + LIFT AUTOREGULATION', 'Auto-adjusts leg day loads after hard runs or short sleep.', 'Unifies weekly lifting volume, 80/20 running mileage, readiness check-ins, and reactive deloads.']
+    }
+  };
+
+  var entry = COPY[b.feature] || (b.tier.toLowerCase().indexOf('plus') >= 0 ? COPY.hybrid_plan : COPY.coach);
+  var lines = isKo ? entry.ko : entry.en;
+
+  document.getElementById('tier-pill').textContent = entry.tier;
+  document.getElementById('feat-kicker').textContent = lines[0];
+  document.getElementById('hero-title').textContent = lines[1];
+  document.getElementById('hero-lead').textContent = lines[2];
+
+  if (!isKo) {
+    document.documentElement.lang = 'en';
+    document.title = 'FitBoost - Start Free PRO Coach Trial';
+    document.getElementById('hero-checks').innerHTML =
+      '<li><b>✓</b><span>$0 due today - instant full access to PRO Coach</span></li>' +
+      '<li><b>✓</b><span>Reminder notification 2 days before trial ends</span></li>' +
+      '<li><b>✓</b><span>Core workout &amp; GPS run logging stays free forever</span></li>';
+    document.getElementById('primary-cta').textContent = 'Get App & Start Free PRO Trial';
+    document.getElementById('open-app-cta').textContent = 'Already installed? Open PRO Coach in App';
+    document.getElementById('trial-note').textContent = 'Works on iPhone · Android · Apple Watch · Galaxy Watch · Garmin';
+    document.getElementById('hyrox-title').textContent = 'HYROX SIM (Apple Watch Simulator)';
+    document.getElementById('hyrox-desc').textContent = 'Dedicated 8-station + 1km run split pacer ($2.99 one-time)';
+    document.getElementById('hyrox-cta').textContent = 'App Store';
+  }
+
+  var targetStore = b.isAndroid ? b.play : b.appStore;
+  document.getElementById('primary-cta').href = targetStore;
+  document.getElementById('open-app-cta').href = b.deepLink;
+  document.getElementById('go-appstore').href = b.appStore;
+  document.getElementById('go-play').href = b.play;
+  document.getElementById('go-playbook').href = 'playbook.html?c=' + encodeURIComponent(b.campaign) +
+    (b.feature ? '&preset=' + encodeURIComponent(b.feature) : '');
+
+  if (b.hyrox) {
+    document.getElementById('hyrox-box').style.display = 'flex';
+  }
 })();
 </script>
 </body>
