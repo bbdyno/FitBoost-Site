@@ -1,33 +1,33 @@
 <section id="cards" data-ask="I want to share my run|Post a run to my Instagram story|What share cards are there|Make a card for a strength workout|Copy a transparent sticker to paste on Instagram|1-tap transparent PNG sticker copy|Share a hybrid race result" data-keys="share sharing decorate card share card instagram story reels feed route splits photo sticker quick stickers transparent png clipboard copy paste run strength hybrid hyrox post">
-<h2>Share cards and 1-tap Quick Stickers</h2>
-<p class="lead">Tap {{> shareDecorate}} right under a run result, strength workout summary, or hybrid race result to open the share screen. Pick a share card or open <b>Quick Stickers</b> to copy a transparent PNG sticker to your clipboard in one tap for Instagram Stories, Reels, or chats.</p>
+<h2>Share a run or workout</h2>
+<p class="lead">On the finish screen, tap {{> shareToStory}} to send the ready-made card right away. To change it first, tap {{> studioTitle}} (this is how it looks from app version 2.5.0).</p>
 <ol class="steps">
-<li>On the result screen after a run, strength workout, or hybrid race, tap {{> shareDecorate}}. Past records opened from {{> tabRecord}} have the same button.</li>
-<li>Tap <b>Quick Stickers</b> to browse 85 borderless and Pro Coaching composite stickers. One tap copies a cropped 3x transparent PNG straight to your OS clipboard so you can paste directly into Instagram Stories, Reels, or messaging apps (tap the star or double-tap to pin favorites; press and hold to save or share the transparent PNG).</li>
-<li>To share a full card instead, pick a {{> runShareKindRoute}}, {{> runShareKindSplits}}, {{> runShareKindPhoto}}, or {{> runShareKindSticker}} card from the chips at the top, then choose {{> shareFormatStory}} or {{> shareFormatFeed}} and a background color. {{> shareCustom}}, at the front of the chips, opens the <a href="#studio">editor</a>.</li>
-<li>Tap {{> shareToInstagramStory}} to open your Instagram story right away. To send it elsewhere or save it to Photos, use {{> shareOtherApps}}.</li>
+<li>For strength workouts and hybrid races, use {{> shareToStory}}, {{> studioTitle}}, or {{> actionSave}} under the card. {{> actionSave}} puts the card in Photos.</li>
+<li>For runs, tap {{> shareDecorate}} on the result screen.</li>
+<li>For a past strength workout, open it from {{> tabRecord}} and tap {{> actionShare}}.</li>
+<li>In the editor, pick a card from the chips at the bottom and tap {{> shareToInstagramStory}}. If Instagram isn't installed, you'll see {{> actionShare}} instead.</li>
 </ol>
-<p>Both the {{> runShareKindSticker}} card and Quick Stickers are free and use a transparent background, so they paste into your story as movable overlays. Routes aren't clipped at start or finish; only the privacy zones you set in run settings are excluded, and cards carry no base map, coordinates, or clock time (the date is included). For strength workouts, open cards the same way from {{> shareDecorate}}, {{> shareWorkoutSummary}}, or {{> shareCardsTooltip}} in {{> tabRecord > recordsViewAnalysis}}.</p>
+<p>To use only a transparent sticker, tap the button at the far right of the editor's bottom row and choose <b>Pick a sticker to copy</b>. Tap a composite sticker and a transparent PNG is copied to your clipboard, ready to paste into Instagram Stories, Reels, or a chat. It's free. {{> shareOtherApps}} is in the same menu. To keep your weights private, turn on {{> shareHideWeights}} in {{> studioPanelTemplates}}; it stays on for later shares. Routes leave out the privacy zones you set in run settings, and cards carry no base map or coordinates. The date and start time may appear. To share a period, use {{> shareCardsTooltip}} in {{> tabRecord > recordsViewAnalysis}}.</p>
 </section>
 
 <section id="studio" data-ask="I want to decorate my share card|How to customize a share card|Where do I open the editor|Move and resize stickers|Delete a sticker with the bin|Make a square card|Edit on a wide screen in landscape|Add a camera or film frame preset" data-keys="customize decorate editor studio custom full screen story sticker add stickers pill transparent copy frame presets camera viewfinder 35mm film polaroid chat swiss poster magazine drag move resize rotate two fingers bin trash delete tap again color text type right tools canvas square story feed transparent export undo redo wide screen landscape foldable side by side">
 <h2>Opening the editor</h2>
-<p class="lead">Tap {{> shareCustom}} at the front of the chips on the share screen to open the full-screen editor for runs, strength workouts, and hybrid races. Like an Instagram story, you drag, type, and delete right on the canvas.</p>
+<p class="lead">Tap {{> studioTitle}} or {{> shareDecorate}} to open the full-screen editor for runs, strength workouts, and hybrid races. You drag, type, and delete right on the canvas (this is how it looks from app version 2.5.0).</p>
 <ol class="steps">
-<li>Open the share screen with {{> shareDecorate}} and tap {{> shareCustom}} at the front of the chips.</li>
-<li>Add elements with the bottom-center <b>+ Stickers</b> thumb pill or pick {{> studioText}}, {{> studioPanelStickers}}, {{> studioPanelTemplates}}, {{> studioPanelPhoto}}, or {{> studioPanelLayers}} from the tools on the right. {{> studioText}} lets you type straight on the canvas.</li>
-<li>Drag stickers with your finger to move them, and use two fingers to resize or rotate them. While you drag, drop a sticker on the bin that appears at the bottom to delete it.</li>
-<li>Tap a selected sticker again to cycle its color, layout variant (3 per composite sticker), or font pack. Tapping a selected text sticker again edits the text.</li>
-<li>When you're done, save to Photos from the bottom bar, tap the transparent sticker clipboard copy button to copy just the overlay, or send it with {{> shareToInstagramStory}} or {{> shareOtherApps}}.</li>
+<li>Add {{> studioPanelStickers}}, {{> studioText}}, or {{> studioPanelPhoto}} with the buttons at the top. {{> studioPanelLayers}} is under ⋯.</li>
+<li>Tap {{> studioPanelTemplates}} below the canvas to choose what the card shows, its background, or a ready-made template.</li>
+<li>{{> studioText}} lets you type straight on the canvas. The font and size you see while typing are what lands on the card.</li>
+<li>Drag stickers with your finger to move them, and use two fingers to resize or rotate them. Drop a sticker on the bin that appears at the bottom to delete it.</li>
+<li>When you're done, post it, save it to Photos, or tap the far-right button in the bottom row for other ways to share.</li>
 </ol>
-<p>When a sticker is selected, a row of colors and the {{> studioPanelFonts}}, {{> studioShadow}}, {{> actionDelete}}, and ⋯ buttons appear at the bottom. {{> actionUndo}} and {{> studioRedo}} at the top are free, so a deleted or moved sticker comes right back. In {{> studioPanelTemplates}}, you can also apply <b>6 full-canvas Frame Presets</b> (Camera HUD, 35mm Film, Instant Print, Chat Thread, Swiss Poster, and Magazine Cover — all free). With PRO, tapping a selected route again cycles solid, pace, and grade coloring. Choose the canvas {{> studioCanvasSize}} ({{> shareFormatStory}}, {{> shareFormatFeed}}, or {{> studioSquare}}) in {{> studioPanelLayers}}. On the inner screen of a foldable iPhone or an iPad held sideways, the canvas sits on the left and the tool panel on the right.</p>
+<p>When a sticker is selected, a row of colors and the {{> studioPanelFonts}}, {{> actionDelete}}, and ⋯ buttons appear at the bottom. {{> actionUndo}} at the top takes back your last change (free). In {{> studioPanelTemplates}}, you can also apply <b>6 full-canvas Frame Presets</b> (Camera HUD, 35mm Film, Instant Print, Chat Thread, Swiss Poster, and Magazine Cover — all free). With PRO, a route cycles through solid, pace, and grade coloring. Choose the canvas {{> studioCanvasSize}} ({{> shareFormatStory}}, {{> shareFormatFeed}}, or {{> studioSquare}}) in {{> studioPanelLayers}}. On the inner screen of a foldable iPhone or an iPad held sideways, the canvas sits on the left and the tool panel on the right.</p>
 </section>
 
 <section id="presets" data-ask="I want to use a ready-made layout|Finish a share card in one tap|Does changing the layout change my photo|What layouts are there|Why do I see a different number of layouts|Hybrid race templates in Studio" data-keys="layout layouts templates ready-made preset presets frame presets design arrangement one tap finish preview pick run strength hybrid 30 17 9 4 6">
 <h2>Ready-made templates and frame presets</h2>
-<p class="lead">In {{> studioPanelTemplates}} on the right of the editor, tap any of 30 ready-made templates or 6 full-canvas frame presets to fill the canvas with this record's live values right away. All of them are free.</p>
+<p class="lead">In {{> studioPanelTemplates}} below the editor canvas, tap any of 30 ready-made templates or 6 full-canvas frame presets to fill the canvas with this record's live values right away. All of them are free.</p>
 <ol class="steps">
-<li>Open the editor and tap {{> studioPanelTemplates}} in the tools on the right.</li>
+<li>Open the editor and tap {{> studioPanelTemplates}} below the canvas.</li>
 <li>In the {{" studioPresets}} row, preview arrangements filled with this record's values and tap one, and optionally pair it with a <b>Frame Preset</b> (Camera HUD, 35mm Film, Instant Print, Chat Thread, Swiss Poster, or Magazine Cover).</li>
 <li>Drag stickers to fine-tune it or add more. You can tap another template to swap just the arrangement.</li>
 </ol>
@@ -63,13 +63,13 @@
 
 <section id="save" data-ask="I want to save my card to Photos|Save to the gallery|It says it couldn't save|Why does it ask for photo access when saving" data-keys="save photos photo library album gallery camera roll permission access download high quality fitboost album">
 <h2>Saving to Photos</h2>
-<p class="lead">Tap the bottom-left button ({{> studioSaveToPhotos}}) in the editor to save your card to Photos at its current size. It's free.</p>
+<p class="lead">Tap the download button ({{> studioSaveToPhotos}}) in the editor's bottom row to save your card to Photos at its current size. It's free.</p>
 <ol class="steps">
-<li>When you're done, tap the bottom-left button in the editor.</li>
+<li>When you're done, tap the download button in the bottom row.</li>
 <li>The first time you save, the app asks for photo access. On iPhone it asks only for permission to add photos.</li>
 <li>When you see {{" studioSaved}}, you're done.</li>
 </ol>
-<p>On Android, cards are saved to the FitBoost album. If you didn't allow access, you'll see {{" studioSaveFailed}} Turn on photo access in your device settings. To send the card to another app, use {{> shareOtherApps}} in the same row.</p>
+<p>On Android, cards are saved to the FitBoost album. If you didn't allow access, you'll see {{" studioSaveFailed}} Turn on photo access in your device settings. To send the card to another app, tap the far-right button in the same row and choose {{> shareOtherApps}}.</p>
 </section>
 
 <section id="fonts-colors" data-ask="Change the font on a share card|Use a different font just for the numbers|Pick colors from my photo|Pick a color with the eyedropper|Make the photo black and white or film style|Analog film filters|Color the route by pace" data-keys="font fonts 30 sil ofl number unit label size letter spacing tabular color colour eyedropper hex code contrast shadow analog film filters warm film soft daylight carbon noir high mono grayscale black white blur brightness warmth bottom shade adjust route color pace grade layers undo redo free safe area">

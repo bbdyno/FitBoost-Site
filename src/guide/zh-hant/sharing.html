@@ -1,33 +1,33 @@
 <section id="cards" data-ask="想分享跑步紀錄|把跑步發到 Instagram 限時動態|有哪些分享卡片|製作力量訓練紀錄卡片|複製透明貼紙貼上到 Instagram|一鍵複製透明 PNG 貼紙到剪貼簿|分享混合健身比賽成績" data-keys="分享 紀錄分享 裝飾並分享紀錄 卡片 分享卡片 instagram 限時動態 reels 動態 路線 分段 照片 貼紙 貼圖 透明 透明貼紙 剪貼簿 複製 貼上 跑步 力量 混合賽事 hyrox 發布">
-<h2>分享卡片與一鍵複製透明貼紙</h2>
-<p class="lead">在跑步結果、力量訓練總結或混合賽事成績正下方點 {{> shareDecorate}}，即可開啟分享頁面。選擇分享卡片，或點<b>複製透明貼紙</b>一鍵將透明 PNG 貼紙複製到剪貼簿，直接貼上至 Instagram 限時動態、Reels 或聊天軟體。</p>
+<h2>分享訓練紀錄</h2>
+<p class="lead">在訓練結束頁面點 {{> shareToStory}}，做好的卡片會直接送出。想先修改卡片，請點 {{> studioTitle}}（以下為 App 2.5.0 起的畫面）。</p>
 <ol class="steps">
-<li>在跑步、力量訓練或混合賽事結束後的結果頁面點 {{> shareDecorate}}。在 {{> tabRecord}} 中開啟過去的紀錄也有同樣的按鈕。</li>
-<li>點<b>複製透明貼紙</b>即可瀏覽 85 款無邊框與專業教練複合貼紙。輕點任意貼紙一下，裁好邊緣的 3 倍高畫質透明 PNG 就會直接複製到系統剪貼簿，可直接貼上至 Instagram 限時動態、Reels 或聊天視窗（點星標或雙擊可收藏，長按可儲存或分享透明 PNG）。</li>
-<li>要產生完整卡片，可在上方標籤列中選擇 {{> runShareKindRoute}}、{{> runShareKindSplits}}、{{> runShareKindPhoto}} 或 {{> runShareKindSticker}} 卡片，並選擇 {{> shareFormatStory}}、{{> shareFormatFeed}} 尺寸與背景色。最前面的 {{> shareCustom}} 會開啟<a href="#studio">裝飾</a>。</li>
-<li>點 {{> shareToInstagramStory}} 會直接開啟 Instagram 限時動態。要傳到別處或儲存到相簿，請用 {{> shareOtherApps}}。</li>
+<li>力量訓練和混合賽事：在卡片下方選擇 {{> shareToStory}}、{{> studioTitle}} 或 {{> actionSave}}。{{> actionSave}} 會把卡片存入相簿。</li>
+<li>跑步：在結果頁面點 {{> shareDecorate}}。</li>
+<li>過去的力量訓練：從 {{> tabRecord}} 開啟後點 {{> actionShare}}。</li>
+<li>在編輯器中，從下方標籤列選擇卡片，再點 {{> shareToInstagramStory}}。未安裝 Instagram 的裝置會顯示 {{> actionShare}}。</li>
 </ol>
-<p>{{> runShareKindSticker}} 卡片和複製透明貼紙均免費且背景透明，可在限時動態中自由移動疊加。路線不裁掉起點和終點附近，只去除在跑步設定中設定的隱私區域後來畫，卡片上沒有底圖、座標和時刻（有日期）。力量訓練也可從總結頁面的 {{> shareDecorate}}、上方的 {{> shareWorkoutSummary}} 或 {{> tabRecord > recordsViewAnalysis}} 的 {{> shareCardsTooltip}} 開啟。</p>
+<p>只想用透明貼紙時，點編輯器底部一列最右邊的按鈕，選擇<b>挑選透明貼紙複製</b>。點一款複合貼紙，透明 PNG 就會複製到剪貼簿，可貼到 Instagram 限時動態、Reels 或聊天軟體。免費。同一選單裡還有 {{> shareOtherApps}}。不想顯示重量時，在 {{> studioPanelTemplates}} 中開啟 {{> shareHideWeights}}，之後分享也會保持。路線會去除在跑步設定中設定的隱私區域，卡片上沒有底圖和座標，可能會有日期和開始時間。要分享一段期間的紀錄，請用 {{> tabRecord > recordsViewAnalysis}} 的 {{> shareCardsTooltip}}。</p>
 </section>
 
 <section id="studio" data-ask="想裝飾分享卡片|怎麼裝飾分享卡片|裝飾編輯器在哪裡開啟|移動貼紙並調整大小|用垃圾桶刪除貼紙|做成正方形卡片|在 iPad 橫向畫面上裝飾|加入觀景窗或底片畫框預設" data-keys="裝飾 編輯器 自訂 全螢幕 限時動態 貼紙 新增貼紙 透明貼紙 畫框預設 觀景窗 35mm 底片 拍立得 訊息對話 瑞士海報 雜誌封面 拖曳 移動 大小 旋轉 雙指 垃圾桶 刪除 再點一次 換顏色 文字 寫字 右側 工具 畫布 正方形 動態 透明 匯出 復原 重做 寬螢幕 橫向 ipad 摺疊">
 <h2>開啟裝飾</h2>
-<p class="lead">點分享頁面標籤列最前面的 {{> shareCustom}}，跑步、力量訓練與混合賽事都能開啟全螢幕裝飾編輯器。像 Instagram 限時動態一樣，直接在畫布上拖曳、寫字和刪除。</p>
+<p class="lead">點 {{> studioTitle}} 或 {{> shareDecorate}}，跑步、力量訓練與混合賽事都會開啟全螢幕編輯器。直接在畫布上拖曳、寫字和刪除（以下為 App 2.5.0 起的畫面）。</p>
 <ol class="steps">
-<li>用 {{> shareDecorate}} 開啟分享頁面，點標籤列最前面的 {{> shareCustom}}。</li>
-<li>點底部中央的<b>+ 新增貼紙</b>膠囊按鈕，或在右側工具列中選擇 {{> studioText}}、{{> studioPanelStickers}}、{{> studioPanelTemplates}}、{{> studioPanelPhoto}}、{{> studioPanelLayers}} 加入元素。點 {{> studioText}} 可直接在畫布上寫字。</li>
+<li>用上方按鈕加入 {{> studioPanelStickers}}、{{> studioText}}、{{> studioPanelPhoto}}。{{> studioPanelLayers}} 在 ⋯ 裡。</li>
+<li>點畫布下方的 {{> studioPanelTemplates}}，選擇卡片顯示的項目、背景或現成範本。</li>
+<li>點 {{> studioText}} 可直接在畫布上寫字。輸入時看到的字型和大小會原樣放到卡片上。</li>
 <li>用手指拖曳貼紙來移動，用雙指改變大小和旋轉。拖曳時放到下方出現的垃圾桶上即可刪除。</li>
-<li>再點一次已選取的貼紙，可切換顏色、版式變體（每款複合貼紙 3 種）或字體包。含文字的貼紙再點一次可修改文字。</li>
-<li>完成後，在底部列儲存到相簿，或點複製透明貼紙按鈕僅將貼紙複製到剪貼簿，或用 {{> shareToInstagramStory}}、{{> shareOtherApps}} 傳送。</li>
+<li>完成後，在底部一列發布、儲存到相簿，或點最右邊的按鈕選擇其他分享方式。</li>
 </ol>
-<p>選取貼紙後，下方會出現顏色列和 {{> studioPanelFonts}}、{{> studioShadow}}、{{> actionDelete}}、⋯ 按鈕。上方的 {{> actionUndo}} 與 {{> studioRedo}} 免費開放，隨時可復原刪除或移動操作。在 {{> studioPanelTemplates}} 中還可疊加 <b>6 款全畫幅畫框預設</b>（觀景窗 HUD、35mm 底片、拍立得相紙、訊息對話、瑞士網格海報、雜誌封面，全部免費）。跑步路線在 PRO 下再點一次會依序切換單色、配速和坡度著色。畫布的 {{> studioCanvasSize}}（{{> shareFormatStory}}、{{> shareFormatFeed}}、{{> studioSquare}}）在 {{> studioPanelLayers}} 中選擇。在摺疊 iPhone 的內螢幕或橫放的 iPad 上，畫布在左、工具面板在右並排顯示。</p>
+<p>選取貼紙後，下方會出現顏色列和 {{> studioPanelFonts}}、{{> actionDelete}}、⋯ 按鈕。上方的 {{> actionUndo}} 可復原上一步（免費）。在 {{> studioPanelTemplates}} 中還可疊加 <b>6 款全畫幅畫框預設</b>（觀景窗 HUD、35mm 底片、拍立得相紙、訊息對話、瑞士網格海報、雜誌封面，全部免費）。跑步路線在 PRO 下可依序切換單色、配速和坡度著色。畫布的 {{> studioCanvasSize}}（{{> shareFormatStory}}、{{> shareFormatFeed}}、{{> studioSquare}}）在 {{> studioPanelLayers}} 中選擇。在摺疊 iPhone 的內螢幕或橫放的 iPad 上，畫布在左、工具面板在右並排顯示。</p>
 </section>
 
 <section id="presets" data-ask="想用現成範本|一鍵完成分享卡片|換範本會換掉照片嗎|有哪些範本|每次紀錄看到的範本數量不同|混合賽事裝飾範本" data-keys="範本 現成範本 預設 畫框預設 設計 版面 排版 一鍵 完成 預覽 直接 選擇 跑步 力量 混合賽事 30 17 9 4 6">
 <h2>用現成範本與畫框預設直接製作</h2>
-<p class="lead">在編輯器右側工具列的 {{> studioPanelTemplates}} 中點選 30 款現成範本或 6 款全畫幅畫框預設，即可直接填入本次紀錄數值完成卡片。全部免費。</p>
+<p class="lead">在編輯器畫布下方的 {{> studioPanelTemplates}} 中點選 30 款現成範本或 6 款全畫幅畫框預設，即可直接填入本次紀錄數值完成卡片。全部免費。</p>
 <ol class="steps">
-<li>開啟編輯器，點右側工具列的 {{> studioPanelTemplates}}。</li>
+<li>開啟編輯器，點畫布下方的 {{> studioPanelTemplates}}。</li>
 <li>在 {{" studioPresets}} 一列中查看用這次紀錄數值填好的預覽並點選其一，也可搭配<b>畫框預設</b>（觀景窗 HUD、35mm 底片、拍立得相紙、訊息對話、瑞士網格海報、雜誌封面）。</li>
 <li>拖曳貼紙微調，或再加貼紙。也可以點別的範本，只更換版面。</li>
 </ol>
@@ -63,13 +63,13 @@
 
 <section id="save" data-ask="想把卡片儲存到相簿|儲存到圖庫|提示無法儲存|儲存到相簿時為什麼要權限" data-keys="儲存到相簿 儲存 相簿 照片 圖庫 相冊 權限 存取 下載 高畫質 fitboost相簿">
 <h2>儲存到相簿</h2>
-<p class="lead">點編輯器最下方左邊的按鈕（{{> studioSaveToPhotos}}），會把做好的卡片依目前尺寸儲存到相簿。免費。</p>
+<p class="lead">點編輯器底部一列的下載按鈕（{{> studioSaveToPhotos}}），會把做好的卡片依目前尺寸儲存到相簿。免費。</p>
 <ol class="steps">
-<li>完成後，點編輯器最下方左邊的按鈕。</li>
+<li>完成後，點底部一列的下載按鈕。</li>
 <li>第一次儲存時會要求照片權限。iPhone 只要求加入照片的權限。</li>
 <li>顯示 {{" studioSaved}} 就完成了。</li>
 </ol>
-<p>Android 會儲存到相簿中的 FitBoost 相簿。如果沒有允許權限，會顯示 {{" studioSaveFailed}} 到裝置設定中開啟照片權限即可。要傳到其他 App，請用同一列的 {{> shareOtherApps}}。</p>
+<p>Android 會儲存到相簿中的 FitBoost 相簿。如果沒有允許權限，會顯示 {{" studioSaveFailed}} 到裝置設定中開啟照片權限即可。要傳到其他 App，請點同一列最右邊的按鈕，選擇 {{> shareOtherApps}}。</p>
 </section>
 
 <section id="fonts-colors" data-ask="更換分享卡片字體|只想把數字換成另一種字體|從照片中取色|用滴管選顏色|把照片變成黑白或底片質感|底片濾鏡|依配速為路線上色" data-keys="字體 30種 數字 單位 名稱 大小 字距 等寬 顏色 滴管 色碼 hex 對比 陰影 底片濾鏡 暖調底片 柔和日光 暗房炭調 高反差黑白 黑白 模糊 亮度 暖色 底部變暗 調整 路線顏色 配速 坡度 圖層 復原 重做 免費 遮擋區域">
